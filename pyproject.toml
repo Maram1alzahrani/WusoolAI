@@ -1,0 +1,11 @@
+[project]
+name = "wusool"
+version = "1.0.0"
+description = "Healthcare access intelligence and robust facility siting for Saudi Arabia"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+filterwarnings = ["ignore::DeprecationWarning"]

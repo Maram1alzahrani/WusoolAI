@@ -1,0 +1,7750 @@
+{
+ "hospital/riyadh": {
+  "1": {
+   "region": "riyadh",
+   "service": "hospital",
+   "standard_min": 30,
+   "k": 1,
+   "uncovered_visits": 870154,
+   "uncovered_population": 384984,
+   "candidates": 350,
+   "greedy_visits": 97234,
+   "robust": {
+    "scenarios": 24,
+    "expected_visits_nominal_plan": 76482,
+    "expected_visits_robust_plan": 91041,
+    "p05_visits_nominal_plan": 42781,
+    "p05_visits_robust_plan": 79915,
+    "mean_regret_nominal": 0.1899,
+    "mean_regret_robust": 0.0302,
+    "max_regret_robust": 0.099
+   },
+   "sites": [
+    {
+     "rank": 1,
+     "lon": 46.7918,
+     "lat": 23.5253,
+     "governorate": "Hawtat Bani Tamim",
+     "added_visits": 88708,
+     "added_population": 38914,
+     "selection_frequency": 0.417,
+     "in_nominal_plan": false
+    }
+   ],
+   "robust_visits_nominal_scenario": 88708,
+   "share_of_uncovered_closed": 0.1019,
+   "seconds": 0.1
+  },
+  "3": {
+   "region": "riyadh",
+   "service": "hospital",
+   "standard_min": 30,
+   "k": 3,
+   "uncovered_visits": 870154,
+   "uncovered_population": 384984,
+   "candidates": 350,
+   "greedy_visits": 260906,
+   "robust": {
+    "scenarios": 24,
+    "expected_visits_nominal_plan": 228588,
+    "expected_visits_robust_plan": 247603,
+    "p05_visits_nominal_plan": 172443,
+    "p05_visits_robust_plan": 227715,
+    "mean_regret_nominal": 0.0964,
+    "mean_regret_robust": 0.0159,
+    "max_regret_robust": 0.0483
+   },
+   "sites": [
+    {
+     "rank": 1,
+     "lon": 46.7918,
+     "lat": 23.5253,
+     "governorate": "Hawtat Bani Tamim",
+     "added_visits": 88708,
+     "added_population": 38914,
+     "selection_frequency": 0.542,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 2,
+     "lon": 46.1104,
+     "lat": 24.4617,
+     "governorate": "Al Muzahimiyah",
+     "added_visits": 86327,
+     "added_population": 38949,
+     "selection_frequency": 1.0,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 3,
+     "lon": 43.7002,
+     "lat": 24.6848,
+     "governorate": "Ad Duwadimi",
+     "added_visits": 73889,
+     "added_population": 31918,
+     "selection_frequency": 0.208,
+     "in_nominal_plan": false
+    }
+   ],
+   "robust_visits_nominal_scenario": 248924,
+   "share_of_uncovered_closed": 0.2861,
+   "seconds": 0.1
+  },
+  "5": {
+   "region": "riyadh",
+   "service": "hospital",
+   "standard_min": 30,
+   "k": 5,
+   "uncovered_visits": 870154,
+   "uncovered_population": 384984,
+   "candidates": 350,
+   "greedy_visits": 361194,
+   "exact_visits": 361194,
+   "exact_status": "Optimal",
+   "greedy_gap": 0.0,
+   "robust": {
+    "scenarios": 24,
+    "expected_visits_nominal_plan": 320886,
+    "expected_visits_robust_plan": 344862,
+    "p05_visits_nominal_plan": 255676,
+    "p05_visits_robust_plan": 316714,
+    "mean_regret_nominal": 0.0852,
+    "mean_regret_robust": 0.0126,
+    "max_regret_robust": 0.0449
+   },
+   "sites": [
+    {
+     "rank": 1,
+     "lon": 46.7918,
+     "lat": 23.5253,
+     "governorate": "Hawtat Bani Tamim",
+     "added_visits": 88708,
+     "added_population": 38914,
+     "selection_frequency": 0.542,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 2,
+     "lon": 46.1104,
+     "lat": 24.4617,
+     "governorate": "Al Muzahimiyah",
+     "added_visits": 86327,
+     "added_population": 38949,
+     "selection_frequency": 1.0,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 3,
+     "lon": 43.7002,
+     "lat": 24.6848,
+     "governorate": "Ad Duwadimi",
+     "added_visits": 73889,
+     "added_population": 31918,
+     "selection_frequency": 0.208,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 4,
+     "lon": 44.6036,
+     "lat": 23.7089,
+     "governorate": "Al Quwayiyah",
+     "added_visits": 53098,
+     "added_population": 22478,
+     "selection_frequency": 0.583,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 5,
+     "lon": 47.5595,
+     "lat": 24.0518,
+     "governorate": "Al Kharj",
+     "added_visits": 45600,
+     "added_population": 20836,
+     "selection_frequency": 0.875,
+     "in_nominal_plan": true
+    }
+   ],
+   "robust_visits_nominal_scenario": 347622,
+   "share_of_uncovered_closed": 0.3995,
+   "seconds": 1.2
+  },
+  "10": {
+   "region": "riyadh",
+   "service": "hospital",
+   "standard_min": 30,
+   "k": 10,
+   "uncovered_visits": 870154,
+   "uncovered_population": 384984,
+   "candidates": 350,
+   "greedy_visits": 510500,
+   "exact_visits": 512009,
+   "exact_status": "Optimal",
+   "greedy_gap": 0.0029,
+   "robust": {
+    "scenarios": 24,
+    "expected_visits_nominal_plan": 456589,
+    "expected_visits_robust_plan": 481595,
+    "p05_visits_nominal_plan": 386121,
+    "p05_visits_robust_plan": 445297,
+    "mean_regret_nominal": 0.0669,
+    "mean_regret_robust": 0.0123,
+    "max_regret_robust": 0.0304
+   },
+   "sites": [
+    {
+     "rank": 1,
+     "lon": 46.7918,
+     "lat": 23.5253,
+     "governorate": "Hawtat Bani Tamim",
+     "added_visits": 88708,
+     "added_population": 38914,
+     "selection_frequency": 0.542,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 2,
+     "lon": 46.1104,
+     "lat": 24.4617,
+     "governorate": "Al Muzahimiyah",
+     "added_visits": 86327,
+     "added_population": 38949,
+     "selection_frequency": 1.0,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 3,
+     "lon": 43.7002,
+     "lat": 24.6848,
+     "governorate": "Ad Duwadimi",
+     "added_visits": 73889,
+     "added_population": 31918,
+     "selection_frequency": 0.208,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 4,
+     "lon": 44.6036,
+     "lat": 23.7089,
+     "governorate": "Al Quwayiyah",
+     "added_visits": 53098,
+     "added_population": 22478,
+     "selection_frequency": 0.583,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 5,
+     "lon": 47.5595,
+     "lat": 24.0518,
+     "governorate": "Al Kharj",
+     "added_visits": 45600,
+     "added_population": 20836,
+     "selection_frequency": 1.0,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 6,
+     "lon": 47.8082,
+     "lat": 24.2482,
+     "governorate": "Al Kharj",
+     "added_visits": 44844,
+     "added_population": 20491,
+     "selection_frequency": 1.0,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 7,
+     "lon": 47.5502,
+     "lat": 25.1607,
+     "governorate": "Rumah",
+     "added_visits": 34652,
+     "added_population": 15852,
+     "selection_frequency": 0.792,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 8,
+     "lon": 44.5769,
+     "lat": 25.1651,
+     "governorate": "Ad Duwadimi",
+     "added_visits": 31944,
+     "added_population": 13799,
+     "selection_frequency": 0.5,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 9,
+     "lon": 44.153,
+     "lat": 25.2923,
+     "governorate": "Ad Duwadimi",
+     "added_visits": 21151,
+     "added_population": 9137,
+     "selection_frequency": 0.917,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 10,
+     "lon": 46.4645,
+     "lat": 23.6207,
+     "governorate": "Al Hariq",
+     "added_visits": 17028,
+     "added_population": 6813,
+     "selection_frequency": 0.458,
+     "in_nominal_plan": false
+    }
+   ],
+   "robust_visits_nominal_scenario": 497241,
+   "share_of_uncovered_closed": 0.5714,
+   "seconds": 0.5
+  }
+ },
+ "hospital/makkah": {
+  "1": {
+   "region": "makkah",
+   "service": "hospital",
+   "standard_min": 30,
+   "k": 1,
+   "uncovered_visits": 1711012,
+   "uncovered_population": 780101,
+   "candidates": 350,
+   "greedy_visits": 389715,
+   "robust": {
+    "scenarios": 24,
+    "expected_visits_nominal_plan": 293517,
+    "expected_visits_robust_plan": 293517,
+    "p05_visits_nominal_plan": 200586,
+    "p05_visits_robust_plan": 200586,
+    "mean_regret_nominal": 0.0372,
+    "mean_regret_robust": 0.0372,
+    "max_regret_robust": 0.1998
+   },
+   "sites": [
+    {
+     "rank": 1,
+     "lon": 39.1316,
+     "lat": 21.8943,
+     "governorate": "Jeddah",
+     "added_visits": 389715,
+     "added_population": 198229,
+     "selection_frequency": 0.542,
+     "in_nominal_plan": true
+    }
+   ],
+   "robust_visits_nominal_scenario": 389715,
+   "share_of_uncovered_closed": 0.2278,
+   "seconds": 0.1
+  },
+  "3": {
+   "region": "makkah",
+   "service": "hospital",
+   "standard_min": 30,
+   "k": 3,
+   "uncovered_visits": 1711012,
+   "uncovered_population": 780101,
+   "candidates": 350,
+   "greedy_visits": 709657,
+   "robust": {
+    "scenarios": 24,
+    "expected_visits_nominal_plan": 623300,
+    "expected_visits_robust_plan": 624060,
+    "p05_visits_nominal_plan": 500121,
+    "p05_visits_robust_plan": 504077,
+    "mean_regret_nominal": 0.02,
+    "mean_regret_robust": 0.0185,
+    "max_regret_robust": 0.0901
+   },
+   "sites": [
+    {
+     "rank": 1,
+     "lon": 39.1316,
+     "lat": 21.8943,
+     "governorate": "Jeddah",
+     "added_visits": 389715,
+     "added_population": 198229,
+     "selection_frequency": 0.542,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 2,
+     "lon": 39.2654,
+     "lat": 22.185,
+     "governorate": "Jeddah",
+     "added_visits": 179931,
+     "added_population": 81463,
+     "selection_frequency": 1.0,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 3,
+     "lon": 40.9925,
+     "lat": 21.0614,
+     "governorate": "Al Taif",
+     "added_visits": 137918,
+     "added_population": 59272,
+     "selection_frequency": 0.208,
+     "in_nominal_plan": false
+    }
+   ],
+   "robust_visits_nominal_scenario": 707564,
+   "share_of_uncovered_closed": 0.4135,
+   "seconds": 0.1
+  },
+  "5": {
+   "region": "makkah",
+   "service": "hospital",
+   "standard_min": 30,
+   "k": 5,
+   "uncovered_visits": 1711012,
+   "uncovered_population": 780101,
+   "candidates": 350,
+   "greedy_visits": 932293,
+   "exact_visits": 932293,
+   "exact_status": "Optimal",
+   "greedy_gap": 0.0,
+   "robust": {
+    "scenarios": 24,
+    "expected_visits_nominal_plan": 844566,
+    "expected_visits_robust_plan": 845326,
+    "p05_visits_nominal_plan": 698495,
+    "p05_visits_robust_plan": 702452,
+    "mean_regret_nominal": 0.0175,
+    "mean_regret_robust": 0.0165,
+    "max_regret_robust": 0.0827
+   },
+   "sites": [
+    {
+     "rank": 1,
+     "lon": 39.1316,
+     "lat": 21.8943,
+     "governorate": "Jeddah",
+     "added_visits": 389715,
+     "added_population": 198229,
+     "selection_frequency": 0.542,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 2,
+     "lon": 39.2654,
+     "lat": 22.185,
+     "governorate": "Jeddah",
+     "added_visits": 179931,
+     "added_population": 81463,
+     "selection_frequency": 1.0,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 3,
+     "lon": 40.9925,
+     "lat": 21.0614,
+     "governorate": "Al Taif",
+     "added_visits": 137918,
+     "added_population": 59272,
+     "selection_frequency": 0.208,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 4,
+     "lon": 39.231,
+     "lat": 21.1246,
+     "governorate": "Jeddah",
+     "added_visits": 115440,
+     "added_population": 58737,
+     "selection_frequency": 0.958,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 5,
+     "lon": 42.8441,
+     "lat": 21.2443,
+     "governorate": "Ranyah",
+     "added_visits": 107197,
+     "added_population": 44237,
+     "selection_frequency": 0.833,
+     "in_nominal_plan": true
+    }
+   ],
+   "robust_visits_nominal_scenario": 930201,
+   "share_of_uncovered_closed": 0.5437,
+   "seconds": 1.1
+  },
+  "10": {
+   "region": "makkah",
+   "service": "hospital",
+   "standard_min": 30,
+   "k": 10,
+   "uncovered_visits": 1711012,
+   "uncovered_population": 780101,
+   "candidates": 350,
+   "greedy_visits": 1191109,
+   "exact_visits": 1194153,
+   "exact_status": "Optimal",
+   "greedy_gap": 0.0025,
+   "robust": {
+    "scenarios": 24,
+    "expected_visits_nominal_plan": 1085305,
+    "expected_visits_robust_plan": 1107140,
+    "p05_visits_nominal_plan": 911535,
+    "p05_visits_robust_plan": 988732,
+    "mean_regret_nominal": 0.0487,
+    "mean_regret_robust": 0.0277,
+    "max_regret_robust": 0.0657
+   },
+   "sites": [
+    {
+     "rank": 1,
+     "lon": 39.1316,
+     "lat": 21.8943,
+     "governorate": "Jeddah",
+     "added_visits": 389715,
+     "added_population": 198229,
+     "selection_frequency": 0.542,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 2,
+     "lon": 39.2654,
+     "lat": 22.185,
+     "governorate": "Jeddah",
+     "added_visits": 179931,
+     "added_population": 81463,
+     "selection_frequency": 1.0,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 3,
+     "lon": 40.9925,
+     "lat": 21.0614,
+     "governorate": "Al Taif",
+     "added_visits": 137918,
+     "added_population": 59272,
+     "selection_frequency": 0.208,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 4,
+     "lon": 39.231,
+     "lat": 21.1246,
+     "governorate": "Jeddah",
+     "added_visits": 115440,
+     "added_population": 58737,
+     "selection_frequency": 1.0,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 5,
+     "lon": 42.8441,
+     "lat": 21.2443,
+     "governorate": "Ranyah",
+     "added_visits": 107197,
+     "added_population": 44237,
+     "selection_frequency": 1.0,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 6,
+     "lon": 40.5152,
+     "lat": 22.5055,
+     "governorate": "Al Taif",
+     "added_visits": 67618,
+     "added_population": 29126,
+     "selection_frequency": 0.125,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 7,
+     "lon": 40.8533,
+     "lat": 20.3823,
+     "governorate": "Adam",
+     "added_visits": 64896,
+     "added_population": 25671,
+     "selection_frequency": 0.958,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 8,
+     "lon": 39.0515,
+     "lat": 21.7851,
+     "governorate": "Jeddah",
+     "added_visits": 538,
+     "added_population": 274,
+     "selection_frequency": 0.708,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 9,
+     "lon": 40.7893,
+     "lat": 21.3033,
+     "governorate": "Al Taif",
+     "added_visits": 47978,
+     "added_population": 20666,
+     "selection_frequency": 0.958,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 10,
+     "lon": 41.4262,
+     "lat": 19.2855,
+     "governorate": "Al Qunfudhah",
+     "added_visits": 44963,
+     "added_population": 18827,
+     "selection_frequency": 0.5,
+     "in_nominal_plan": true
+    }
+   ],
+   "robust_visits_nominal_scenario": 1156194,
+   "share_of_uncovered_closed": 0.6757,
+   "seconds": 0.6
+  }
+ },
+ "hospital/madinah": {
+  "1": {
+   "region": "madinah",
+   "service": "hospital",
+   "standard_min": 30,
+   "k": 1,
+   "uncovered_visits": 632324,
+   "uncovered_population": 264592,
+   "candidates": 350,
+   "greedy_visits": 103874,
+   "robust": {
+    "scenarios": 24,
+    "expected_visits_nominal_plan": 100312,
+    "expected_visits_robust_plan": 100312,
+    "p05_visits_nominal_plan": 90615,
+    "p05_visits_robust_plan": 90615,
+    "mean_regret_nominal": 0.0,
+    "mean_regret_robust": 0.0,
+    "max_regret_robust": 0.0
+   },
+   "sites": [
+    {
+     "rank": 1,
+     "lon": 39.2945,
+     "lat": 25.7037,
+     "governorate": "Khaybar",
+     "added_visits": 103874,
+     "added_population": 41496,
+     "selection_frequency": 1.0,
+     "in_nominal_plan": true
+    }
+   ],
+   "robust_visits_nominal_scenario": 103874,
+   "share_of_uncovered_closed": 0.1643,
+   "seconds": 0.0
+  },
+  "3": {
+   "region": "madinah",
+   "service": "hospital",
+   "standard_min": 30,
+   "k": 3,
+   "uncovered_visits": 632324,
+   "uncovered_population": 264592,
+   "candidates": 350,
+   "greedy_visits": 253788,
+   "robust": {
+    "scenarios": 24,
+    "expected_visits_nominal_plan": 227935,
+    "expected_visits_robust_plan": 237291,
+    "p05_visits_nominal_plan": 206506,
+    "p05_visits_robust_plan": 217423,
+    "mean_regret_nominal": 0.043,
+    "mean_regret_robust": 0.0032,
+    "max_regret_robust": 0.0129
+   },
+   "sites": [
+    {
+     "rank": 1,
+     "lon": 39.2945,
+     "lat": 25.7037,
+     "governorate": "Khaybar",
+     "added_visits": 103874,
+     "added_population": 41496,
+     "selection_frequency": 1.0,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 2,
+     "lon": 40.5049,
+     "lat": 24.986,
+     "governorate": "Al Hinakiyah",
+     "added_visits": 78360,
+     "added_population": 30761,
+     "selection_frequency": 0.542,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 3,
+     "lon": 39.1586,
+     "lat": 24.8248,
+     "governorate": "Al Madinah Al Munawwarah",
+     "added_visits": 66876,
+     "added_population": 31303,
+     "selection_frequency": 1.0,
+     "in_nominal_plan": true
+    }
+   ],
+   "robust_visits_nominal_scenario": 249110,
+   "share_of_uncovered_closed": 0.394,
+   "seconds": 0.1
+  },
+  "5": {
+   "region": "madinah",
+   "service": "hospital",
+   "standard_min": 30,
+   "k": 5,
+   "uncovered_visits": 632324,
+   "uncovered_population": 264592,
+   "candidates": 350,
+   "greedy_visits": 319020,
+   "exact_visits": 319020,
+   "exact_status": "Optimal",
+   "greedy_gap": 0.0,
+   "robust": {
+    "scenarios": 24,
+    "expected_visits_nominal_plan": 277435,
+    "expected_visits_robust_plan": 292624,
+    "p05_visits_nominal_plan": 239856,
+    "p05_visits_robust_plan": 270201,
+    "mean_regret_nominal": 0.0659,
+    "mean_regret_robust": 0.0125,
+    "max_regret_robust": 0.0384
+   },
+   "sites": [
+    {
+     "rank": 1,
+     "lon": 39.2945,
+     "lat": 25.7037,
+     "governorate": "Khaybar",
+     "added_visits": 103874,
+     "added_population": 41496,
+     "selection_frequency": 1.0,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 2,
+     "lon": 40.5049,
+     "lat": 24.986,
+     "governorate": "Al Hinakiyah",
+     "added_visits": 78360,
+     "added_population": 30761,
+     "selection_frequency": 0.542,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 3,
+     "lon": 39.1586,
+     "lat": 24.8248,
+     "governorate": "Al Madinah Al Munawwarah",
+     "added_visits": 66876,
+     "added_population": 31303,
+     "selection_frequency": 1.0,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 4,
+     "lon": 39.0933,
+     "lat": 23.9473,
+     "governorate": "Badr",
+     "added_visits": 31726,
+     "added_population": 12999,
+     "selection_frequency": 0.792,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 5,
+     "lon": 39.6456,
+     "lat": 23.8091,
+     "governorate": "Wadi Al Fara",
+     "added_visits": 27256,
+     "added_population": 11176,
+     "selection_frequency": 0.167,
+     "in_nominal_plan": false
+    }
+   ],
+   "robust_visits_nominal_scenario": 308092,
+   "share_of_uncovered_closed": 0.4872,
+   "seconds": 1.1
+  },
+  "10": {
+   "region": "madinah",
+   "service": "hospital",
+   "standard_min": 30,
+   "k": 10,
+   "uncovered_visits": 632324,
+   "uncovered_population": 264592,
+   "candidates": 350,
+   "greedy_visits": 414623,
+   "exact_visits": 416006,
+   "exact_status": "Optimal",
+   "greedy_gap": 0.0033,
+   "robust": {
+    "scenarios": 24,
+    "expected_visits_nominal_plan": 366495,
+    "expected_visits_robust_plan": 393522,
+    "p05_visits_nominal_plan": 318672,
+    "p05_visits_robust_plan": 360012,
+    "mean_regret_nominal": 0.079,
+    "mean_regret_robust": 0.0097,
+    "max_regret_robust": 0.0307
+   },
+   "sites": [
+    {
+     "rank": 1,
+     "lon": 39.2945,
+     "lat": 25.7037,
+     "governorate": "Khaybar",
+     "added_visits": 103874,
+     "added_population": 41496,
+     "selection_frequency": 1.0,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 2,
+     "lon": 40.5049,
+     "lat": 24.986,
+     "governorate": "Al Hinakiyah",
+     "added_visits": 78360,
+     "added_population": 30761,
+     "selection_frequency": 0.542,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 3,
+     "lon": 39.1586,
+     "lat": 24.8248,
+     "governorate": "Al Madinah Al Munawwarah",
+     "added_visits": 66876,
+     "added_population": 31303,
+     "selection_frequency": 1.0,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 4,
+     "lon": 39.0933,
+     "lat": 23.9473,
+     "governorate": "Badr",
+     "added_visits": 31726,
+     "added_population": 12999,
+     "selection_frequency": 0.833,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 5,
+     "lon": 39.6456,
+     "lat": 23.8091,
+     "governorate": "Wadi Al Fara",
+     "added_visits": 27256,
+     "added_population": 11176,
+     "selection_frequency": 0.5,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 6,
+     "lon": 40.2917,
+     "lat": 23.3205,
+     "governorate": "Al Mahd",
+     "added_visits": 24771,
+     "added_population": 9938,
+     "selection_frequency": 1.0,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 7,
+     "lon": 37.6119,
+     "lat": 24.3476,
+     "governorate": "Yanbu",
+     "added_visits": 19849,
+     "added_population": 9291,
+     "selection_frequency": 1.0,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 8,
+     "lon": 40.1399,
+     "lat": 24.7143,
+     "governorate": "Al Madinah Al Munawwarah",
+     "added_visits": 19922,
+     "added_population": 9083,
+     "selection_frequency": 0.292,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 9,
+     "lon": 39.7654,
+     "lat": 23.3995,
+     "governorate": "Wadi Al Fara",
+     "added_visits": 19923,
+     "added_population": 7701,
+     "selection_frequency": 0.292,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 10,
+     "lon": 40.3139,
+     "lat": 23.0822,
+     "governorate": "Al Mahd",
+     "added_visits": 20828,
+     "added_population": 8356,
+     "selection_frequency": 0.542,
+     "in_nominal_plan": true
+    }
+   ],
+   "robust_visits_nominal_scenario": 413385,
+   "share_of_uncovered_closed": 0.6538,
+   "seconds": 0.5
+  }
+ },
+ "hospital/qassim": {
+  "1": {
+   "region": "qassim",
+   "service": "hospital",
+   "standard_min": 30,
+   "k": 1,
+   "uncovered_visits": 356926,
+   "uncovered_population": 152226,
+   "candidates": 187,
+   "greedy_visits": 93942,
+   "robust": {
+    "scenarios": 24,
+    "expected_visits_nominal_plan": 61550,
+    "expected_visits_robust_plan": 81033,
+    "p05_visits_nominal_plan": 12975,
+    "p05_visits_robust_plan": 70615,
+    "mean_regret_nominal": 0.281,
+    "mean_regret_robust": 0.0496,
+    "max_regret_robust": 0.1986
+   },
+   "sites": [
+    {
+     "rank": 1,
+     "lon": 43.6168,
+     "lat": 25.3507,
+     "governorate": "Ar Rass",
+     "added_visits": 81140,
+     "added_population": 35493,
+     "selection_frequency": 0.333,
+     "in_nominal_plan": false
+    }
+   ],
+   "robust_visits_nominal_scenario": 81140,
+   "share_of_uncovered_closed": 0.2273,
+   "seconds": 0.0
+  },
+  "3": {
+   "region": "qassim",
+   "service": "hospital",
+   "standard_min": 30,
+   "k": 3,
+   "uncovered_visits": 356926,
+   "uncovered_population": 152226,
+   "candidates": 187,
+   "greedy_visits": 185863,
+   "robust": {
+    "scenarios": 24,
+    "expected_visits_nominal_plan": 149164,
+    "expected_visits_robust_plan": 169956,
+    "p05_visits_nominal_plan": 91431,
+    "p05_visits_robust_plan": 153017,
+    "mean_regret_nominal": 0.1519,
+    "mean_regret_robust": 0.0298,
+    "max_regret_robust": 0.0983
+   },
+   "sites": [
+    {
+     "rank": 1,
+     "lon": 43.6168,
+     "lat": 25.3507,
+     "governorate": "Ar Rass",
+     "added_visits": 81140,
+     "added_population": 35493,
+     "selection_frequency": 0.333,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 2,
+     "lon": 42.8932,
+     "lat": 25.5146,
+     "governorate": "An Nabhaniyah",
+     "added_visits": 68432,
+     "added_population": 27226,
+     "selection_frequency": 0.208,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 3,
+     "lon": 42.5518,
+     "lat": 25.1537,
+     "governorate": "Dariyah",
+     "added_visits": 23286,
+     "added_population": 9586,
+     "selection_frequency": 0.583,
+     "in_nominal_plan": true
+    }
+   ],
+   "robust_visits_nominal_scenario": 172858,
+   "share_of_uncovered_closed": 0.4843,
+   "seconds": 0.0
+  },
+  "5": {
+   "region": "qassim",
+   "service": "hospital",
+   "standard_min": 30,
+   "k": 5,
+   "uncovered_visits": 356926,
+   "uncovered_population": 152226,
+   "candidates": 187,
+   "greedy_visits": 221579,
+   "exact_visits": 221579,
+   "exact_status": "Optimal",
+   "greedy_gap": 0.0,
+   "robust": {
+    "scenarios": 24,
+    "expected_visits_nominal_plan": 181175,
+    "expected_visits_robust_plan": 205830,
+    "p05_visits_nominal_plan": 119925,
+    "p05_visits_robust_plan": 189410,
+    "mean_regret_nominal": 0.146,
+    "mean_regret_robust": 0.0265,
+    "max_regret_robust": 0.0802
+   },
+   "sites": [
+    {
+     "rank": 1,
+     "lon": 43.6168,
+     "lat": 25.3507,
+     "governorate": "Ar Rass",
+     "added_visits": 81140,
+     "added_population": 35493,
+     "selection_frequency": 0.333,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 2,
+     "lon": 42.8932,
+     "lat": 25.5146,
+     "governorate": "An Nabhaniyah",
+     "added_visits": 68432,
+     "added_population": 27226,
+     "selection_frequency": 0.208,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 3,
+     "lon": 42.5518,
+     "lat": 25.1537,
+     "governorate": "Dariyah",
+     "added_visits": 23286,
+     "added_population": 9586,
+     "selection_frequency": 0.917,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 4,
+     "lon": 43.3554,
+     "lat": 25.5621,
+     "governorate": "Buraydah",
+     "added_visits": 16596,
+     "added_population": 7522,
+     "selection_frequency": 0.5,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 5,
+     "lon": 41.5554,
+     "lat": 25.6146,
+     "governorate": "Uqlat As Suqur",
+     "added_visits": 17604,
+     "added_population": 7260,
+     "selection_frequency": 0.375,
+     "in_nominal_plan": true
+    }
+   ],
+   "robust_visits_nominal_scenario": 207058,
+   "share_of_uncovered_closed": 0.5801,
+   "seconds": 1.2
+  },
+  "10": {
+   "region": "qassim",
+   "service": "hospital",
+   "standard_min": 30,
+   "k": 10,
+   "uncovered_visits": 356926,
+   "uncovered_population": 152226,
+   "candidates": 187,
+   "greedy_visits": 283239,
+   "exact_visits": 285726,
+   "exact_status": "Optimal",
+   "greedy_gap": 0.0087,
+   "robust": {
+    "scenarios": 24,
+    "expected_visits_nominal_plan": 239507,
+    "expected_visits_robust_plan": 270253,
+    "p05_visits_nominal_plan": 171024,
+    "p05_visits_robust_plan": 251463,
+    "mean_regret_nominal": 0.126,
+    "mean_regret_robust": 0.0123,
+    "max_regret_robust": 0.0374
+   },
+   "sites": [
+    {
+     "rank": 1,
+     "lon": 43.6168,
+     "lat": 25.3507,
+     "governorate": "Ar Rass",
+     "added_visits": 81140,
+     "added_population": 35493,
+     "selection_frequency": 0.333,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 2,
+     "lon": 42.8932,
+     "lat": 25.5146,
+     "governorate": "An Nabhaniyah",
+     "added_visits": 68432,
+     "added_population": 27226,
+     "selection_frequency": 0.208,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 3,
+     "lon": 42.5518,
+     "lat": 25.1537,
+     "governorate": "Dariyah",
+     "added_visits": 23286,
+     "added_population": 9586,
+     "selection_frequency": 1.0,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 4,
+     "lon": 43.3554,
+     "lat": 25.5621,
+     "governorate": "Buraydah",
+     "added_visits": 16596,
+     "added_population": 7522,
+     "selection_frequency": 0.625,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 5,
+     "lon": 41.5554,
+     "lat": 25.6146,
+     "governorate": "Uqlat As Suqur",
+     "added_visits": 17604,
+     "added_population": 7260,
+     "selection_frequency": 0.542,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 6,
+     "lon": 44.0626,
+     "lat": 25.6059,
+     "governorate": "Al Midhnab",
+     "added_visits": 16841,
+     "added_population": 7264,
+     "selection_frequency": 0.875,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 7,
+     "lon": 43.2492,
+     "lat": 26.4426,
+     "governorate": "Al Bukayriyah",
+     "added_visits": 14553,
+     "added_population": 6465,
+     "selection_frequency": 0.792,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 8,
+     "lon": 43.4054,
+     "lat": 25.3046,
+     "governorate": "Buraydah",
+     "added_visits": 12401,
+     "added_population": 5621,
+     "selection_frequency": 1.0,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 9,
+     "lon": 43.5854,
+     "lat": 27.1546,
+     "governorate": "Buraydah",
+     "added_visits": 13148,
+     "added_population": 5959,
+     "selection_frequency": 0.625,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 10,
+     "lon": 42.4154,
+     "lat": 25.0646,
+     "governorate": "Dariyah",
+     "added_visits": 8125,
+     "added_population": 3382,
+     "selection_frequency": 0.375,
+     "in_nominal_plan": false
+    }
+   ],
+   "robust_visits_nominal_scenario": 272127,
+   "share_of_uncovered_closed": 0.7624,
+   "seconds": 0.7
+  }
+ },
+ "hospital/eastern": {
+  "1": {
+   "region": "eastern",
+   "service": "hospital",
+   "standard_min": 30,
+   "k": 1,
+   "uncovered_visits": 892688,
+   "uncovered_population": 408583,
+   "candidates": 350,
+   "greedy_visits": 104706,
+   "robust": {
+    "scenarios": 24,
+    "expected_visits_nominal_plan": 84842,
+    "expected_visits_robust_plan": 89162,
+    "p05_visits_nominal_plan": 66359,
+    "p05_visits_robust_plan": 59512,
+    "mean_regret_nominal": 0.0828,
+    "mean_regret_robust": 0.0429,
+    "max_regret_robust": 0.3086
+   },
+   "sites": [
+    {
+     "rank": 1,
+     "lon": 49.2741,
+     "lat": 25.0449,
+     "governorate": "Al Ahsa",
+     "added_visits": 104425,
+     "added_population": 44565,
+     "selection_frequency": 0.583,
+     "in_nominal_plan": false
+    }
+   ],
+   "robust_visits_nominal_scenario": 104425,
+   "share_of_uncovered_closed": 0.117,
+   "seconds": 0.0
+  },
+  "3": {
+   "region": "eastern",
+   "service": "hospital",
+   "standard_min": 30,
+   "k": 3,
+   "uncovered_visits": 892688,
+   "uncovered_population": 408583,
+   "candidates": 350,
+   "greedy_visits": 261607,
+   "robust": {
+    "scenarios": 24,
+    "expected_visits_nominal_plan": 219145,
+    "expected_visits_robust_plan": 223521,
+    "p05_visits_nominal_plan": 168052,
+    "p05_visits_robust_plan": 177083,
+    "mean_regret_nominal": 0.0544,
+    "mean_regret_robust": 0.0328,
+    "max_regret_robust": 0.0894
+   },
+   "sites": [
+    {
+     "rank": 1,
+     "lon": 49.2741,
+     "lat": 25.0449,
+     "governorate": "Al Ahsa",
+     "added_visits": 104425,
+     "added_population": 44565,
+     "selection_frequency": 0.75,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 2,
+     "lon": 49.0871,
+     "lat": 24.136,
+     "governorate": "Al Ahsa",
+     "added_visits": 93475,
+     "added_population": 39893,
+     "selection_frequency": 0.667,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 3,
+     "lon": 49.2253,
+     "lat": 27.0985,
+     "governorate": "Al Jubayl",
+     "added_visits": 47455,
+     "added_population": 26260,
+     "selection_frequency": 0.208,
+     "in_nominal_plan": false
+    }
+   ],
+   "robust_visits_nominal_scenario": 245355,
+   "share_of_uncovered_closed": 0.2748,
+   "seconds": 0.1
+  },
+  "5": {
+   "region": "eastern",
+   "service": "hospital",
+   "standard_min": 30,
+   "k": 5,
+   "uncovered_visits": 892688,
+   "uncovered_population": 408583,
+   "candidates": 350,
+   "greedy_visits": 358089,
+   "exact_visits": 358089,
+   "exact_status": "Optimal",
+   "greedy_gap": 0.0,
+   "robust": {
+    "scenarios": 24,
+    "expected_visits_nominal_plan": 308360,
+    "expected_visits_robust_plan": 315853,
+    "p05_visits_nominal_plan": 240995,
+    "p05_visits_robust_plan": 261080,
+    "mean_regret_nominal": 0.0509,
+    "mean_regret_robust": 0.0245,
+    "max_regret_robust": 0.0842
+   },
+   "sites": [
+    {
+     "rank": 1,
+     "lon": 49.2741,
+     "lat": 25.0449,
+     "governorate": "Al Ahsa",
+     "added_visits": 104425,
+     "added_population": 44565,
+     "selection_frequency": 0.75,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 2,
+     "lon": 49.0871,
+     "lat": 24.136,
+     "governorate": "Al Ahsa",
+     "added_visits": 93475,
+     "added_population": 39893,
+     "selection_frequency": 0.667,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 3,
+     "lon": 49.2253,
+     "lat": 27.0985,
+     "governorate": "Al Jubayl",
+     "added_visits": 47455,
+     "added_population": 26260,
+     "selection_frequency": 0.5,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 4,
+     "lon": 49.5791,
+     "lat": 25.8975,
+     "governorate": "Buqayq",
+     "added_visits": 48519,
+     "added_population": 24565,
+     "selection_frequency": 0.542,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 5,
+     "lon": 49.3372,
+     "lat": 24.8143,
+     "governorate": "Al Ahsa",
+     "added_visits": 45438,
+     "added_population": 19392,
+     "selection_frequency": 0.875,
+     "in_nominal_plan": true
+    }
+   ],
+   "robust_visits_nominal_scenario": 339312,
+   "share_of_uncovered_closed": 0.3801,
+   "seconds": 1.0
+  },
+  "10": {
+   "region": "eastern",
+   "service": "hospital",
+   "standard_min": 30,
+   "k": 10,
+   "uncovered_visits": 892688,
+   "uncovered_population": 408583,
+   "candidates": 350,
+   "greedy_visits": 512286,
+   "exact_visits": 516764,
+   "exact_status": "Optimal",
+   "greedy_gap": 0.0087,
+   "robust": {
+    "scenarios": 24,
+    "expected_visits_nominal_plan": 453508,
+    "expected_visits_robust_plan": 475853,
+    "p05_visits_nominal_plan": 377950,
+    "p05_visits_robust_plan": 407550,
+    "mean_regret_nominal": 0.0639,
+    "mean_regret_robust": 0.0157,
+    "max_regret_robust": 0.0663
+   },
+   "sites": [
+    {
+     "rank": 1,
+     "lon": 49.2741,
+     "lat": 25.0449,
+     "governorate": "Al Ahsa",
+     "added_visits": 104425,
+     "added_population": 44565,
+     "selection_frequency": 0.75,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 2,
+     "lon": 49.0871,
+     "lat": 24.136,
+     "governorate": "Al Ahsa",
+     "added_visits": 93475,
+     "added_population": 39893,
+     "selection_frequency": 0.667,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 3,
+     "lon": 49.2253,
+     "lat": 27.0985,
+     "governorate": "Al Jubayl",
+     "added_visits": 47455,
+     "added_population": 26260,
+     "selection_frequency": 0.542,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 4,
+     "lon": 49.5791,
+     "lat": 25.8975,
+     "governorate": "Buqayq",
+     "added_visits": 48519,
+     "added_population": 24565,
+     "selection_frequency": 0.625,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 5,
+     "lon": 49.3372,
+     "lat": 24.8143,
+     "governorate": "Al Ahsa",
+     "added_visits": 45438,
+     "added_population": 19392,
+     "selection_frequency": 0.958,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 6,
+     "lon": 49.104,
+     "lat": 24.6643,
+     "governorate": "Al Ahsa",
+     "added_visits": 47328,
+     "added_population": 20198,
+     "selection_frequency": 0.333,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 7,
+     "lon": 47.5096,
+     "lat": 27.8255,
+     "governorate": "Hafar Al Batin",
+     "added_visits": 33698,
+     "added_population": 14729,
+     "selection_frequency": 1.0,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 8,
+     "lon": 48.8727,
+     "lat": 27.796,
+     "governorate": "Al Khafji",
+     "added_visits": 33050,
+     "added_population": 15045,
+     "selection_frequency": 0.625,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 9,
+     "lon": 49.3502,
+     "lat": 25.664,
+     "governorate": "Buqayq",
+     "added_visits": 28524,
+     "added_population": 14046,
+     "selection_frequency": 0.542,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 10,
+     "lon": 50.1452,
+     "lat": 26.0928,
+     "governorate": "Al Khubar",
+     "added_visits": 25425,
+     "added_population": 14421,
+     "selection_frequency": 0.542,
+     "in_nominal_plan": false
+    }
+   ],
+   "robust_visits_nominal_scenario": 507337,
+   "share_of_uncovered_closed": 0.5683,
+   "seconds": 0.3
+  }
+ },
+ "hospital/asir": {
+  "1": {
+   "region": "asir",
+   "service": "hospital",
+   "standard_min": 30,
+   "k": 1,
+   "uncovered_visits": 1161130,
+   "uncovered_population": 500973,
+   "candidates": 350,
+   "greedy_visits": 120145,
+   "robust": {
+    "scenarios": 24,
+    "expected_visits_nominal_plan": 105671,
+    "expected_visits_robust_plan": 112215,
+    "p05_visits_nominal_plan": 74521,
+    "p05_visits_robust_plan": 90270,
+    "mean_regret_nominal": 0.074,
+    "mean_regret_robust": 0.0103,
+    "max_regret_robust": 0.1862
+   },
+   "sites": [
+    {
+     "rank": 1,
+     "lon": 42.9034,
+     "lat": 18.6983,
+     "governorate": "Khamis Mushayt",
+     "added_visits": 117346,
+     "added_population": 54083,
+     "selection_frequency": 0.875,
+     "in_nominal_plan": false
+    }
+   ],
+   "robust_visits_nominal_scenario": 117346,
+   "share_of_uncovered_closed": 0.1011,
+   "seconds": 0.1
+  },
+  "3": {
+   "region": "asir",
+   "service": "hospital",
+   "standard_min": 30,
+   "k": 3,
+   "uncovered_visits": 1161130,
+   "uncovered_population": 500973,
+   "candidates": 350,
+   "greedy_visits": 328958,
+   "robust": {
+    "scenarios": 24,
+    "expected_visits_nominal_plan": 292039,
+    "expected_visits_robust_plan": 298584,
+    "p05_visits_nominal_plan": 217662,
+    "p05_visits_robust_plan": 232485,
+    "mean_regret_nominal": 0.047,
+    "mean_regret_robust": 0.0236,
+    "max_regret_robust": 0.0888
+   },
+   "sites": [
+    {
+     "rank": 1,
+     "lon": 42.9034,
+     "lat": 18.6983,
+     "governorate": "Khamis Mushayt",
+     "added_visits": 117346,
+     "added_population": 54083,
+     "selection_frequency": 0.917,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 2,
+     "lon": 42.1928,
+     "lat": 18.9266,
+     "governorate": "Tanumah",
+     "added_visits": 115152,
+     "added_population": 51911,
+     "selection_frequency": 0.333,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 3,
+     "lon": 41.9093,
+     "lat": 18.3114,
+     "governorate": "Muhayil",
+     "added_visits": 93660,
+     "added_population": 39430,
+     "selection_frequency": 0.583,
+     "in_nominal_plan": true
+    }
+   ],
+   "robust_visits_nominal_scenario": 326158,
+   "share_of_uncovered_closed": 0.2809,
+   "seconds": 0.1
+  },
+  "5": {
+   "region": "asir",
+   "service": "hospital",
+   "standard_min": 30,
+   "k": 5,
+   "uncovered_visits": 1161130,
+   "uncovered_population": 500973,
+   "candidates": 350,
+   "greedy_visits": 470800,
+   "exact_visits": 487013,
+   "exact_status": "Optimal",
+   "greedy_gap": 0.0333,
+   "robust": {
+    "scenarios": 24,
+    "expected_visits_nominal_plan": 420046,
+    "expected_visits_robust_plan": 434641,
+    "p05_visits_nominal_plan": 325711,
+    "p05_visits_robust_plan": 361509,
+    "mean_regret_nominal": 0.0778,
+    "mean_regret_robust": 0.0438,
+    "max_regret_robust": 0.08
+   },
+   "sites": [
+    {
+     "rank": 1,
+     "lon": 42.9034,
+     "lat": 18.6983,
+     "governorate": "Khamis Mushayt",
+     "added_visits": 117346,
+     "added_population": 54083,
+     "selection_frequency": 0.917,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 2,
+     "lon": 42.1928,
+     "lat": 18.9266,
+     "governorate": "Tanumah",
+     "added_visits": 115152,
+     "added_population": 51911,
+     "selection_frequency": 0.333,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 3,
+     "lon": 41.9093,
+     "lat": 18.3114,
+     "governorate": "Muhayil",
+     "added_visits": 93660,
+     "added_population": 39430,
+     "selection_frequency": 0.792,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 4,
+     "lon": 43.505,
+     "lat": 17.664,
+     "governorate": "Zahran Al Janub",
+     "added_visits": 72940,
+     "added_population": 31308,
+     "selection_frequency": 1.0,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 5,
+     "lon": 42.3293,
+     "lat": 18.629,
+     "governorate": "Abha",
+     "added_visits": 61058,
+     "added_population": 27289,
+     "selection_frequency": 0.792,
+     "in_nominal_plan": false
+    }
+   ],
+   "robust_visits_nominal_scenario": 460156,
+   "share_of_uncovered_closed": 0.3963,
+   "seconds": 0.7
+  },
+  "10": {
+   "region": "asir",
+   "service": "hospital",
+   "standard_min": 30,
+   "k": 10,
+   "uncovered_visits": 1161130,
+   "uncovered_population": 500973,
+   "candidates": 350,
+   "greedy_visits": 699475,
+   "exact_visits": 721727,
+   "exact_status": "Optimal",
+   "greedy_gap": 0.0308,
+   "robust": {
+    "scenarios": 24,
+    "expected_visits_nominal_plan": 639007,
+    "expected_visits_robust_plan": 667651,
+    "p05_visits_nominal_plan": 515623,
+    "p05_visits_robust_plan": 582804,
+    "mean_regret_nominal": 0.0726,
+    "mean_regret_robust": 0.0293,
+    "max_regret_robust": 0.0515
+   },
+   "sites": [
+    {
+     "rank": 1,
+     "lon": 42.9034,
+     "lat": 18.6983,
+     "governorate": "Khamis Mushayt",
+     "added_visits": 117346,
+     "added_population": 54083,
+     "selection_frequency": 0.917,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 2,
+     "lon": 42.1928,
+     "lat": 18.9266,
+     "governorate": "Tanumah",
+     "added_visits": 115152,
+     "added_population": 51911,
+     "selection_frequency": 0.333,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 3,
+     "lon": 41.9093,
+     "lat": 18.3114,
+     "governorate": "Muhayil",
+     "added_visits": 93660,
+     "added_population": 39430,
+     "selection_frequency": 0.792,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 4,
+     "lon": 43.505,
+     "lat": 17.664,
+     "governorate": "Zahran Al Janub",
+     "added_visits": 72940,
+     "added_population": 31308,
+     "selection_frequency": 1.0,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 5,
+     "lon": 42.3293,
+     "lat": 18.629,
+     "governorate": "Abha",
+     "added_visits": 61058,
+     "added_population": 27289,
+     "selection_frequency": 0.792,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 6,
+     "lon": 43.5129,
+     "lat": 19.5088,
+     "governorate": "Tathlith",
+     "added_visits": 56930,
+     "added_population": 23149,
+     "selection_frequency": 0.958,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 7,
+     "lon": 41.6731,
+     "lat": 18.0266,
+     "governorate": "Abha",
+     "added_visits": 55522,
+     "added_population": 24440,
+     "selection_frequency": 1.0,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 8,
+     "lon": 43.241,
+     "lat": 18.8429,
+     "governorate": "Tarib",
+     "added_visits": 41126,
+     "added_population": 16492,
+     "selection_frequency": 0.708,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 9,
+     "lon": 42.7949,
+     "lat": 19.3702,
+     "governorate": "Bishah",
+     "added_visits": 41652,
+     "added_population": 17764,
+     "selection_frequency": 0.667,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 10,
+     "lon": 42.1218,
+     "lat": 19.165,
+     "governorate": "An Namas",
+     "added_visits": 29029,
+     "added_population": 13271,
+     "selection_frequency": 0.083,
+     "in_nominal_plan": false
+    }
+   ],
+   "robust_visits_nominal_scenario": 684414,
+   "share_of_uncovered_closed": 0.5894,
+   "seconds": 0.5
+  }
+ },
+ "hospital/tabuk": {
+  "1": {
+   "region": "tabuk",
+   "service": "hospital",
+   "standard_min": 30,
+   "k": 1,
+   "uncovered_visits": 303765,
+   "uncovered_population": 134073,
+   "candidates": 289,
+   "greedy_visits": 43277,
+   "robust": {
+    "scenarios": 24,
+    "expected_visits_nominal_plan": 29461,
+    "expected_visits_robust_plan": 35512,
+    "p05_visits_nominal_plan": 15196,
+    "p05_visits_robust_plan": 31458,
+    "mean_regret_nominal": 0.212,
+    "mean_regret_robust": 0.0345,
+    "max_regret_robust": 0.2756
+   },
+   "sites": [
+    {
+     "rank": 1,
+     "lon": 35.8293,
+     "lat": 27.2205,
+     "governorate": "Duba",
+     "added_visits": 34072,
+     "added_population": 16108,
+     "selection_frequency": 0.667,
+     "in_nominal_plan": false
+    }
+   ],
+   "robust_visits_nominal_scenario": 34072,
+   "share_of_uncovered_closed": 0.1122,
+   "seconds": 0.0
+  },
+  "3": {
+   "region": "tabuk",
+   "service": "hospital",
+   "standard_min": 30,
+   "k": 3,
+   "uncovered_visits": 303765,
+   "uncovered_population": 134073,
+   "candidates": 289,
+   "greedy_visits": 104523,
+   "robust": {
+    "scenarios": 24,
+    "expected_visits_nominal_plan": 85841,
+    "expected_visits_robust_plan": 92601,
+    "p05_visits_nominal_plan": 70794,
+    "p05_visits_robust_plan": 85315,
+    "mean_regret_nominal": 0.111,
+    "mean_regret_robust": 0.0363,
+    "max_regret_robust": 0.1454
+   },
+   "sites": [
+    {
+     "rank": 1,
+     "lon": 35.8293,
+     "lat": 27.2205,
+     "governorate": "Duba",
+     "added_visits": 34072,
+     "added_population": 16108,
+     "selection_frequency": 0.708,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 2,
+     "lon": 36.2238,
+     "lat": 29.0546,
+     "governorate": "Tabuk",
+     "added_visits": 35366,
+     "added_population": 15524,
+     "selection_frequency": 0.292,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 3,
+     "lon": 34.9374,
+     "lat": 28.467,
+     "governorate": "Al Bad",
+     "added_visits": 25877,
+     "added_population": 11072,
+     "selection_frequency": 0.583,
+     "in_nominal_plan": false
+    }
+   ],
+   "robust_visits_nominal_scenario": 95316,
+   "share_of_uncovered_closed": 0.3138,
+   "seconds": 0.1
+  },
+  "5": {
+   "region": "tabuk",
+   "service": "hospital",
+   "standard_min": 30,
+   "k": 5,
+   "uncovered_visits": 303765,
+   "uncovered_population": 134073,
+   "candidates": 289,
+   "greedy_visits": 148430,
+   "exact_visits": 148430,
+   "exact_status": "Optimal",
+   "greedy_gap": 0.0,
+   "robust": {
+    "scenarios": 24,
+    "expected_visits_nominal_plan": 129337,
+    "expected_visits_robust_plan": 137419,
+    "p05_visits_nominal_plan": 110597,
+    "p05_visits_robust_plan": 129363,
+    "mean_regret_nominal": 0.0802,
+    "mean_regret_robust": 0.0201,
+    "max_regret_robust": 0.0985
+   },
+   "sites": [
+    {
+     "rank": 1,
+     "lon": 35.8293,
+     "lat": 27.2205,
+     "governorate": "Duba",
+     "added_visits": 34072,
+     "added_population": 16108,
+     "selection_frequency": 0.708,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 2,
+     "lon": 36.2238,
+     "lat": 29.0546,
+     "governorate": "Tabuk",
+     "added_visits": 35366,
+     "added_population": 15524,
+     "selection_frequency": 0.292,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 3,
+     "lon": 34.9374,
+     "lat": 28.467,
+     "governorate": "Al Bad",
+     "added_visits": 25877,
+     "added_population": 11072,
+     "selection_frequency": 0.958,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 4,
+     "lon": 35.5857,
+     "lat": 27.4877,
+     "governorate": "Duba",
+     "added_visits": 24180,
+     "added_population": 11432,
+     "selection_frequency": 0.708,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 5,
+     "lon": 36.8508,
+     "lat": 26.8277,
+     "governorate": "Al Wajh",
+     "added_visits": 19683,
+     "added_population": 8386,
+     "selection_frequency": 0.917,
+     "in_nominal_plan": true
+    }
+   ],
+   "robust_visits_nominal_scenario": 139179,
+   "share_of_uncovered_closed": 0.4582,
+   "seconds": 0.9
+  },
+  "10": {
+   "region": "tabuk",
+   "service": "hospital",
+   "standard_min": 30,
+   "k": 10,
+   "uncovered_visits": 303765,
+   "uncovered_population": 134073,
+   "candidates": 289,
+   "greedy_visits": 196361,
+   "exact_visits": 196361,
+   "exact_status": "Optimal",
+   "greedy_gap": 0.0,
+   "robust": {
+    "scenarios": 24,
+    "expected_visits_nominal_plan": 178018,
+    "expected_visits_robust_plan": 195071,
+    "p05_visits_nominal_plan": 158769,
+    "p05_visits_robust_plan": 186098,
+    "mean_regret_nominal": 0.0918,
+    "mean_regret_robust": 0.0041,
+    "max_regret_robust": 0.0185
+   },
+   "sites": [
+    {
+     "rank": 1,
+     "lon": 35.8293,
+     "lat": 27.2205,
+     "governorate": "Duba",
+     "added_visits": 34072,
+     "added_population": 16108,
+     "selection_frequency": 0.708,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 2,
+     "lon": 36.2238,
+     "lat": 29.0546,
+     "governorate": "Tabuk",
+     "added_visits": 35366,
+     "added_population": 15524,
+     "selection_frequency": 0.292,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 3,
+     "lon": 34.9374,
+     "lat": 28.467,
+     "governorate": "Al Bad",
+     "added_visits": 25877,
+     "added_population": 11072,
+     "selection_frequency": 0.958,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 4,
+     "lon": 35.5857,
+     "lat": 27.4877,
+     "governorate": "Duba",
+     "added_visits": 24180,
+     "added_population": 11432,
+     "selection_frequency": 0.708,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 5,
+     "lon": 36.8508,
+     "lat": 26.8277,
+     "governorate": "Al Wajh",
+     "added_visits": 19683,
+     "added_population": 8386,
+     "selection_frequency": 1.0,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 6,
+     "lon": 37.218,
+     "lat": 25.9522,
+     "governorate": "Al Wajh",
+     "added_visits": 17262,
+     "added_population": 7355,
+     "selection_frequency": 1.0,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 7,
+     "lon": 36.2624,
+     "lat": 28.859,
+     "governorate": "Tabuk",
+     "added_visits": 10943,
+     "added_population": 4803,
+     "selection_frequency": 0.75,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 8,
+     "lon": 36.9094,
+     "lat": 26.5546,
+     "governorate": "Al Wajh",
+     "added_visits": 11437,
+     "added_population": 4873,
+     "selection_frequency": 0.625,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 9,
+     "lon": 35.4787,
+     "lat": 27.7022,
+     "governorate": "Duba",
+     "added_visits": 6625,
+     "added_population": 3132,
+     "selection_frequency": 0.708,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 10,
+     "lon": 37.6266,
+     "lat": 28.5066,
+     "governorate": "Tabuk",
+     "added_visits": 6365,
+     "added_population": 2794,
+     "selection_frequency": 0.0,
+     "in_nominal_plan": true
+    }
+   ],
+   "robust_visits_nominal_scenario": 191810,
+   "share_of_uncovered_closed": 0.6314,
+   "seconds": 0.2
+  }
+ },
+ "hospital/hail": {
+  "1": {
+   "region": "hail",
+   "service": "hospital",
+   "standard_min": 30,
+   "k": 1,
+   "uncovered_visits": 469999,
+   "uncovered_population": 202344,
+   "candidates": 273,
+   "greedy_visits": 88361,
+   "robust": {
+    "scenarios": 24,
+    "expected_visits_nominal_plan": 90359,
+    "expected_visits_robust_plan": 90694,
+    "p05_visits_nominal_plan": 81472,
+    "p05_visits_robust_plan": 82343,
+    "mean_regret_nominal": 0.0038,
+    "mean_regret_robust": 0.0001,
+    "max_regret_robust": 0.0012
+   },
+   "sites": [
+    {
+     "rank": 1,
+     "lon": 40.9809,
+     "lat": 28.0263,
+     "governorate": "Hail",
+     "added_visits": 88361,
+     "added_population": 40063,
+     "selection_frequency": 0.375,
+     "in_nominal_plan": false
+    }
+   ],
+   "robust_visits_nominal_scenario": 88361,
+   "share_of_uncovered_closed": 0.188,
+   "seconds": 0.0
+  },
+  "3": {
+   "region": "hail",
+   "service": "hospital",
+   "standard_min": 30,
+   "k": 3,
+   "uncovered_visits": 469999,
+   "uncovered_population": 202344,
+   "candidates": 273,
+   "greedy_visits": 208473,
+   "robust": {
+    "scenarios": 24,
+    "expected_visits_nominal_plan": 189838,
+    "expected_visits_robust_plan": 203478,
+    "p05_visits_nominal_plan": 156775,
+    "p05_visits_robust_plan": 188478,
+    "mean_regret_nominal": 0.0741,
+    "mean_regret_robust": 0.0064,
+    "max_regret_robust": 0.0367
+   },
+   "sites": [
+    {
+     "rank": 1,
+     "lon": 40.9809,
+     "lat": 28.0263,
+     "governorate": "Hail",
+     "added_visits": 88361,
+     "added_population": 40063,
+     "selection_frequency": 0.375,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 2,
+     "lon": 41.7323,
+     "lat": 27.9719,
+     "governorate": "Hail",
+     "added_visits": 69177,
+     "added_population": 31365,
+     "selection_frequency": 1.0,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 3,
+     "lon": 40.3321,
+     "lat": 26.8517,
+     "governorate": "Ash Shamli",
+     "added_visits": 44929,
+     "added_population": 18667,
+     "selection_frequency": 0.208,
+     "in_nominal_plan": false
+    }
+   ],
+   "robust_visits_nominal_scenario": 202467,
+   "share_of_uncovered_closed": 0.4308,
+   "seconds": 0.1
+  },
+  "5": {
+   "region": "hail",
+   "service": "hospital",
+   "standard_min": 30,
+   "k": 5,
+   "uncovered_visits": 469999,
+   "uncovered_population": 202344,
+   "candidates": 273,
+   "greedy_visits": 247936,
+   "exact_visits": 251128,
+   "exact_status": "Optimal",
+   "greedy_gap": 0.0127,
+   "robust": {
+    "scenarios": 24,
+    "expected_visits_nominal_plan": 217213,
+    "expected_visits_robust_plan": 251478,
+    "p05_visits_nominal_plan": 178472,
+    "p05_visits_robust_plan": 234109,
+    "mean_regret_nominal": 0.1363,
+    "mean_regret_robust": -0.001,
+    "max_regret_robust": 0.0096
+   },
+   "sites": [
+    {
+     "rank": 1,
+     "lon": 40.9809,
+     "lat": 28.0263,
+     "governorate": "Hail",
+     "added_visits": 88361,
+     "added_population": 40063,
+     "selection_frequency": 0.375,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 2,
+     "lon": 41.7323,
+     "lat": 27.9719,
+     "governorate": "Hail",
+     "added_visits": 69177,
+     "added_population": 31365,
+     "selection_frequency": 1.0,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 3,
+     "lon": 40.3321,
+     "lat": 26.8517,
+     "governorate": "Ash Shamli",
+     "added_visits": 44929,
+     "added_population": 18667,
+     "selection_frequency": 0.208,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 4,
+     "lon": 40.6,
+     "lat": 26.489,
+     "governorate": "Al Hait",
+     "added_visits": 27699,
+     "added_population": 10990,
+     "selection_frequency": 0.75,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 5,
+     "lon": 41.2754,
+     "lat": 26.3446,
+     "governorate": "As Sulaymi",
+     "added_visits": 20081,
+     "added_population": 7765,
+     "selection_frequency": 0.333,
+     "in_nominal_plan": true
+    }
+   ],
+   "robust_visits_nominal_scenario": 250247,
+   "share_of_uncovered_closed": 0.5324,
+   "seconds": 0.3
+  },
+  "10": {
+   "region": "hail",
+   "service": "hospital",
+   "standard_min": 30,
+   "k": 10,
+   "uncovered_visits": 469999,
+   "uncovered_population": 202344,
+   "candidates": 273,
+   "greedy_visits": 330049,
+   "exact_visits": 334735,
+   "exact_status": "Optimal",
+   "greedy_gap": 0.014,
+   "robust": {
+    "scenarios": 24,
+    "expected_visits_nominal_plan": 305042,
+    "expected_visits_robust_plan": 330060,
+    "p05_visits_nominal_plan": 263655,
+    "p05_visits_robust_plan": 309249,
+    "mean_regret_nominal": 0.0783,
+    "mean_regret_robust": 0.0019,
+    "max_regret_robust": 0.0117
+   },
+   "sites": [
+    {
+     "rank": 1,
+     "lon": 40.9809,
+     "lat": 28.0263,
+     "governorate": "Hail",
+     "added_visits": 88361,
+     "added_population": 40063,
+     "selection_frequency": 0.375,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 2,
+     "lon": 41.7323,
+     "lat": 27.9719,
+     "governorate": "Hail",
+     "added_visits": 69177,
+     "added_population": 31365,
+     "selection_frequency": 1.0,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 3,
+     "lon": 40.3321,
+     "lat": 26.8517,
+     "governorate": "Ash Shamli",
+     "added_visits": 44929,
+     "added_population": 18667,
+     "selection_frequency": 0.208,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 4,
+     "lon": 40.6,
+     "lat": 26.489,
+     "governorate": "Al Hait",
+     "added_visits": 27699,
+     "added_population": 10990,
+     "selection_frequency": 0.75,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 5,
+     "lon": 41.2754,
+     "lat": 26.3446,
+     "governorate": "As Sulaymi",
+     "added_visits": 20081,
+     "added_population": 7765,
+     "selection_frequency": 0.458,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 6,
+     "lon": 42.9249,
+     "lat": 28.2581,
+     "governorate": "Baqa",
+     "added_visits": 16879,
+     "added_population": 7544,
+     "selection_frequency": 1.0,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 7,
+     "lon": 41.7199,
+     "lat": 26.7075,
+     "governorate": "Al Ghazalah",
+     "added_visits": 17568,
+     "added_population": 7693,
+     "selection_frequency": 0.5,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 8,
+     "lon": 42.1754,
+     "lat": 26.9119,
+     "governorate": "Ash Shinan",
+     "added_visits": 16774,
+     "added_population": 7185,
+     "selection_frequency": 0.875,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 9,
+     "lon": 41.4754,
+     "lat": 27.7746,
+     "governorate": "Hail",
+     "added_visits": 15534,
+     "added_population": 7017,
+     "selection_frequency": 0.792,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 10,
+     "lon": 41.389,
+     "lat": 25.941,
+     "governorate": "As Sulaymi",
+     "added_visits": 11595,
+     "added_population": 4483,
+     "selection_frequency": 0.25,
+     "in_nominal_plan": false
+    }
+   ],
+   "robust_visits_nominal_scenario": 328596,
+   "share_of_uncovered_closed": 0.6991,
+   "seconds": 0.2
+  }
+ },
+ "hospital/northern": {
+  "1": {
+   "region": "northern",
+   "service": "hospital",
+   "standard_min": 30,
+   "k": 1,
+   "uncovered_visits": 236198,
+   "uncovered_population": 103883,
+   "candidates": 96,
+   "greedy_visits": 56318,
+   "robust": {
+    "scenarios": 24,
+    "expected_visits_nominal_plan": 45145,
+    "expected_visits_robust_plan": 53221,
+    "p05_visits_nominal_plan": 33589,
+    "p05_visits_robust_plan": 46360,
+    "mean_regret_nominal": 0.1581,
+    "mean_regret_robust": 0.0,
+    "max_regret_robust": 0.001
+   },
+   "sites": [
+    {
+     "rank": 1,
+     "lon": 38.6787,
+     "lat": 31.6459,
+     "governorate": "Turayf",
+     "added_visits": 55381,
+     "added_population": 24996,
+     "selection_frequency": 0.958,
+     "in_nominal_plan": false
+    }
+   ],
+   "robust_visits_nominal_scenario": 55381,
+   "share_of_uncovered_closed": 0.2345,
+   "seconds": 0.0
+  },
+  "3": {
+   "region": "northern",
+   "service": "hospital",
+   "standard_min": 30,
+   "k": 3,
+   "uncovered_visits": 236198,
+   "uncovered_population": 103883,
+   "candidates": 96,
+   "greedy_visits": 119709,
+   "robust": {
+    "scenarios": 24,
+    "expected_visits_nominal_plan": 100363,
+    "expected_visits_robust_plan": 114238,
+    "p05_visits_nominal_plan": 87316,
+    "p05_visits_robust_plan": 102757,
+    "mean_regret_nominal": 0.125,
+    "mean_regret_robust": 0.001,
+    "max_regret_robust": 0.0205
+   },
+   "sites": [
+    {
+     "rank": 1,
+     "lon": 38.6787,
+     "lat": 31.6459,
+     "governorate": "Turayf",
+     "added_visits": 55381,
+     "added_population": 24996,
+     "selection_frequency": 0.958,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 2,
+     "lon": 43.7378,
+     "lat": 28.7697,
+     "governorate": "Rafha",
+     "added_visits": 36563,
+     "added_population": 15372,
+     "selection_frequency": 0.708,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 3,
+     "lon": 44.6054,
+     "lat": 28.9746,
+     "governorate": "Rafha",
+     "added_visits": 26828,
+     "added_population": 11279,
+     "selection_frequency": 0.958,
+     "in_nominal_plan": false
+    }
+   ],
+   "robust_visits_nominal_scenario": 118772,
+   "share_of_uncovered_closed": 0.5028,
+   "seconds": 0.0
+  },
+  "5": {
+   "region": "northern",
+   "service": "hospital",
+   "standard_min": 30,
+   "k": 5,
+   "uncovered_visits": 236198,
+   "uncovered_population": 103883,
+   "candidates": 96,
+   "greedy_visits": 142250,
+   "exact_visits": 142250,
+   "exact_status": "Optimal",
+   "greedy_gap": 0.0,
+   "robust": {
+    "scenarios": 24,
+    "expected_visits_nominal_plan": 120639,
+    "expected_visits_robust_plan": 134409,
+    "p05_visits_nominal_plan": 105397,
+    "p05_visits_robust_plan": 122486,
+    "mean_regret_nominal": 0.1207,
+    "mean_regret_robust": 0.0176,
+    "max_regret_robust": 0.0784
+   },
+   "sites": [
+    {
+     "rank": 1,
+     "lon": 38.6787,
+     "lat": 31.6459,
+     "governorate": "Turayf",
+     "added_visits": 55381,
+     "added_population": 24996,
+     "selection_frequency": 0.958,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 2,
+     "lon": 43.7378,
+     "lat": 28.7697,
+     "governorate": "Rafha",
+     "added_visits": 36563,
+     "added_population": 15372,
+     "selection_frequency": 0.708,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 3,
+     "lon": 44.6054,
+     "lat": 28.9746,
+     "governorate": "Rafha",
+     "added_visits": 26828,
+     "added_population": 11279,
+     "selection_frequency": 1.0,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 4,
+     "lon": 38.6817,
+     "lat": 31.4141,
+     "governorate": "Turayf",
+     "added_visits": 10318,
+     "added_population": 4657,
+     "selection_frequency": 0.875,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 5,
+     "lon": 38.5806,
+     "lat": 31.8223,
+     "governorate": "Turayf",
+     "added_visits": 10112,
+     "added_population": 4564,
+     "selection_frequency": 0.125,
+     "in_nominal_plan": false
+    }
+   ],
+   "robust_visits_nominal_scenario": 139202,
+   "share_of_uncovered_closed": 0.5893,
+   "seconds": 0.2
+  },
+  "10": {
+   "region": "northern",
+   "service": "hospital",
+   "standard_min": 30,
+   "k": 10,
+   "uncovered_visits": 236198,
+   "uncovered_population": 103883,
+   "candidates": 96,
+   "greedy_visits": 182187,
+   "exact_visits": 183477,
+   "exact_status": "Optimal",
+   "greedy_gap": 0.007,
+   "robust": {
+    "scenarios": 24,
+    "expected_visits_nominal_plan": 155863,
+    "expected_visits_robust_plan": 175724,
+    "p05_visits_nominal_plan": 136442,
+    "p05_visits_robust_plan": 166931,
+    "mean_regret_nominal": 0.1203,
+    "mean_regret_robust": 0.0055,
+    "max_regret_robust": 0.014
+   },
+   "sites": [
+    {
+     "rank": 1,
+     "lon": 38.6787,
+     "lat": 31.6459,
+     "governorate": "Turayf",
+     "added_visits": 55381,
+     "added_population": 24996,
+     "selection_frequency": 0.958,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 2,
+     "lon": 43.7378,
+     "lat": 28.7697,
+     "governorate": "Rafha",
+     "added_visits": 36563,
+     "added_population": 15372,
+     "selection_frequency": 0.708,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 3,
+     "lon": 44.6054,
+     "lat": 28.9746,
+     "governorate": "Rafha",
+     "added_visits": 26828,
+     "added_population": 11279,
+     "selection_frequency": 1.0,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 4,
+     "lon": 38.6817,
+     "lat": 31.4141,
+     "governorate": "Turayf",
+     "added_visits": 10318,
+     "added_population": 4657,
+     "selection_frequency": 1.0,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 5,
+     "lon": 38.5806,
+     "lat": 31.8223,
+     "governorate": "Turayf",
+     "added_visits": 10112,
+     "added_population": 4564,
+     "selection_frequency": 1.0,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 6,
+     "lon": 39.3263,
+     "lat": 31.4989,
+     "governorate": "Turayf",
+     "added_visits": 11664,
+     "added_population": 5265,
+     "selection_frequency": 0.583,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 7,
+     "lon": 43.1415,
+     "lat": 29.8507,
+     "governorate": "Rafha",
+     "added_visits": 8505,
+     "added_population": 3576,
+     "selection_frequency": 1.0,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 8,
+     "lon": 39.9153,
+     "lat": 31.493,
+     "governorate": "Arar",
+     "added_visits": 8508,
+     "added_population": 3705,
+     "selection_frequency": 0.542,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 9,
+     "lon": 44.3139,
+     "lat": 29.1544,
+     "governorate": "Rafha",
+     "added_visits": 5031,
+     "added_population": 2115,
+     "selection_frequency": 0.125,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 10,
+     "lon": 38.2617,
+     "lat": 31.4603,
+     "governorate": "Turayf",
+     "added_visits": 9247,
+     "added_population": 4174,
+     "selection_frequency": 1.0,
+     "in_nominal_plan": true
+    }
+   ],
+   "robust_visits_nominal_scenario": 182158,
+   "share_of_uncovered_closed": 0.7712,
+   "seconds": 0.1
+  }
+ },
+ "hospital/jazan": {
+  "1": {
+   "region": "jazan",
+   "service": "hospital",
+   "standard_min": 30,
+   "k": 1,
+   "uncovered_visits": 258188,
+   "uncovered_population": 109590,
+   "candidates": 53,
+   "greedy_visits": 146816,
+   "robust": {
+    "scenarios": 24,
+    "expected_visits_nominal_plan": 136496,
+    "expected_visits_robust_plan": 136496,
+    "p05_visits_nominal_plan": 112320,
+    "p05_visits_robust_plan": 112320,
+    "mean_regret_nominal": 0.0,
+    "mean_regret_robust": 0.0,
+    "max_regret_robust": 0.0
+   },
+   "sites": [
+    {
+     "rank": 1,
+     "lon": 42.2241,
+     "lat": 17.7209,
+     "governorate": "Ad Darb",
+     "added_visits": 146816,
+     "added_population": 63162,
+     "selection_frequency": 1.0,
+     "in_nominal_plan": true
+    }
+   ],
+   "robust_visits_nominal_scenario": 146816,
+   "share_of_uncovered_closed": 0.5686,
+   "seconds": 0.0
+  },
+  "3": {
+   "region": "jazan",
+   "service": "hospital",
+   "standard_min": 30,
+   "k": 3,
+   "uncovered_visits": 258188,
+   "uncovered_population": 109590,
+   "candidates": 53,
+   "greedy_visits": 190902,
+   "robust": {
+    "scenarios": 24,
+    "expected_visits_nominal_plan": 167796,
+    "expected_visits_robust_plan": 167796,
+    "p05_visits_nominal_plan": 134993,
+    "p05_visits_robust_plan": 134993,
+    "mean_regret_nominal": 0.0134,
+    "mean_regret_robust": 0.0134,
+    "max_regret_robust": 0.0461
+   },
+   "sites": [
+    {
+     "rank": 1,
+     "lon": 42.2241,
+     "lat": 17.7209,
+     "governorate": "Ad Darb",
+     "added_visits": 146816,
+     "added_population": 63162,
+     "selection_frequency": 1.0,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 2,
+     "lon": 42.6986,
+     "lat": 17.5246,
+     "governorate": "Baysh",
+     "added_visits": 33030,
+     "added_population": 13594,
+     "selection_frequency": 0.5,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 3,
+     "lon": 43.0001,
+     "lat": 17.5398,
+     "governorate": "Harub",
+     "added_visits": 11057,
+     "added_population": 4373,
+     "selection_frequency": 0.625,
+     "in_nominal_plan": true
+    }
+   ],
+   "robust_visits_nominal_scenario": 190902,
+   "share_of_uncovered_closed": 0.7394,
+   "seconds": 0.0
+  },
+  "5": {
+   "region": "jazan",
+   "service": "hospital",
+   "standard_min": 30,
+   "k": 5,
+   "uncovered_visits": 258188,
+   "uncovered_population": 109590,
+   "candidates": 53,
+   "greedy_visits": 204485,
+   "exact_visits": 204485,
+   "exact_status": "Optimal",
+   "greedy_gap": 0.0,
+   "robust": {
+    "scenarios": 24,
+    "expected_visits_nominal_plan": 181025,
+    "expected_visits_robust_plan": 184221,
+    "p05_visits_nominal_plan": 149772,
+    "p05_visits_robust_plan": 153473,
+    "mean_regret_nominal": 0.0419,
+    "mean_regret_robust": 0.0239,
+    "max_regret_robust": 0.0875
+   },
+   "sites": [
+    {
+     "rank": 1,
+     "lon": 42.2241,
+     "lat": 17.7209,
+     "governorate": "Ad Darb",
+     "added_visits": 146816,
+     "added_population": 63162,
+     "selection_frequency": 1.0,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 2,
+     "lon": 42.6986,
+     "lat": 17.5246,
+     "governorate": "Baysh",
+     "added_visits": 33030,
+     "added_population": 13594,
+     "selection_frequency": 0.5,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 3,
+     "lon": 43.0001,
+     "lat": 17.5398,
+     "governorate": "Harub",
+     "added_visits": 11057,
+     "added_population": 4373,
+     "selection_frequency": 1.0,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 4,
+     "lon": 42.3374,
+     "lat": 17.7331,
+     "governorate": "Ad Darb",
+     "added_visits": 3498,
+     "added_population": 1634,
+     "selection_frequency": 0.458,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 5,
+     "lon": 42.8383,
+     "lat": 17.4125,
+     "governorate": "Sabya",
+     "added_visits": 8298,
+     "added_population": 3438,
+     "selection_frequency": 0.417,
+     "in_nominal_plan": true
+    }
+   ],
+   "robust_visits_nominal_scenario": 202699,
+   "share_of_uncovered_closed": 0.7851,
+   "seconds": 0.1
+  },
+  "10": {
+   "region": "jazan",
+   "service": "hospital",
+   "standard_min": 30,
+   "k": 10,
+   "uncovered_visits": 258188,
+   "uncovered_population": 109590,
+   "candidates": 53,
+   "greedy_visits": 221075,
+   "exact_visits": 221075,
+   "exact_status": "Optimal",
+   "greedy_gap": 0.0,
+   "robust": {
+    "scenarios": 24,
+    "expected_visits_nominal_plan": 196503,
+    "expected_visits_robust_plan": 206304,
+    "p05_visits_nominal_plan": 163746,
+    "p05_visits_robust_plan": 185194,
+    "mean_regret_nominal": 0.0704,
+    "mean_regret_robust": 0.0201,
+    "max_regret_robust": 0.059
+   },
+   "sites": [
+    {
+     "rank": 1,
+     "lon": 42.2241,
+     "lat": 17.7209,
+     "governorate": "Ad Darb",
+     "added_visits": 146816,
+     "added_population": 63162,
+     "selection_frequency": 1.0,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 2,
+     "lon": 42.6986,
+     "lat": 17.5246,
+     "governorate": "Baysh",
+     "added_visits": 33030,
+     "added_population": 13594,
+     "selection_frequency": 0.5,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 3,
+     "lon": 43.0001,
+     "lat": 17.5398,
+     "governorate": "Harub",
+     "added_visits": 11057,
+     "added_population": 4373,
+     "selection_frequency": 1.0,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 4,
+     "lon": 42.3374,
+     "lat": 17.7331,
+     "governorate": "Ad Darb",
+     "added_visits": 3498,
+     "added_population": 1634,
+     "selection_frequency": 0.792,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 5,
+     "lon": 42.8383,
+     "lat": 17.4125,
+     "governorate": "Sabya",
+     "added_visits": 8298,
+     "added_population": 3438,
+     "selection_frequency": 0.458,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 6,
+     "lon": 42.0998,
+     "lat": 17.7268,
+     "governorate": "Ad Darb",
+     "added_visits": 27,
+     "added_population": 12,
+     "selection_frequency": 0.375,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 7,
+     "lon": 43.2754,
+     "lat": 17.3257,
+     "governorate": "Ad Dair",
+     "added_visits": 5285,
+     "added_population": 2101,
+     "selection_frequency": 1.0,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 8,
+     "lon": 42.9754,
+     "lat": 17.637,
+     "governorate": "Ar Rayth",
+     "added_visits": 4617,
+     "added_population": 1766,
+     "selection_frequency": 0.75,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 9,
+     "lon": 42.6099,
+     "lat": 17.5613,
+     "governorate": "Jazan",
+     "added_visits": 2272,
+     "added_population": 1077,
+     "selection_frequency": 0.833,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 10,
+     "lon": 42.1115,
+     "lat": 17.6426,
+     "governorate": "Ad Darb",
+     "added_visits": 0,
+     "added_population": 0,
+     "selection_frequency": 0.542,
+     "in_nominal_plan": false
+    }
+   ],
+   "robust_visits_nominal_scenario": 214900,
+   "share_of_uncovered_closed": 0.8323,
+   "seconds": 0.1
+  }
+ },
+ "hospital/najran": {
+  "1": {
+   "region": "najran",
+   "service": "hospital",
+   "standard_min": 30,
+   "k": 1,
+   "uncovered_visits": 134209,
+   "uncovered_population": 57584,
+   "candidates": 97,
+   "greedy_visits": 33790,
+   "robust": {
+    "scenarios": 24,
+    "expected_visits_nominal_plan": 28075,
+    "expected_visits_robust_plan": 28075,
+    "p05_visits_nominal_plan": 18594,
+    "p05_visits_robust_plan": 18594,
+    "mean_regret_nominal": 0.0312,
+    "mean_regret_robust": 0.0312,
+    "max_regret_robust": 0.241
+   },
+   "sites": [
+    {
+     "rank": 1,
+     "lon": 43.8283,
+     "lat": 17.5308,
+     "governorate": "Badr Al Janub",
+     "added_visits": 33790,
+     "added_population": 14935,
+     "selection_frequency": 0.667,
+     "in_nominal_plan": true
+    }
+   ],
+   "robust_visits_nominal_scenario": 33790,
+   "share_of_uncovered_closed": 0.2518,
+   "seconds": 0.0
+  },
+  "3": {
+   "region": "najran",
+   "service": "hospital",
+   "standard_min": 30,
+   "k": 3,
+   "uncovered_visits": 134209,
+   "uncovered_population": 57584,
+   "candidates": 97,
+   "greedy_visits": 68349,
+   "robust": {
+    "scenarios": 24,
+    "expected_visits_nominal_plan": 62289,
+    "expected_visits_robust_plan": 63496,
+    "p05_visits_nominal_plan": 49502,
+    "p05_visits_robust_plan": 54235,
+    "mean_regret_nominal": 0.0258,
+    "mean_regret_robust": 0.0048,
+    "max_regret_robust": 0.0354
+   },
+   "sites": [
+    {
+     "rank": 1,
+     "lon": 43.8283,
+     "lat": 17.5308,
+     "governorate": "Badr Al Janub",
+     "added_visits": 33790,
+     "added_population": 14935,
+     "selection_frequency": 0.917,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 2,
+     "lon": 47.1324,
+     "lat": 17.0777,
+     "governorate": "Sharurah",
+     "added_visits": 20497,
+     "added_population": 9032,
+     "selection_frequency": 1.0,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 3,
+     "lon": 43.718,
+     "lat": 17.8219,
+     "governorate": "Badr Al Janub",
+     "added_visits": 13914,
+     "added_population": 5540,
+     "selection_frequency": 0.667,
+     "in_nominal_plan": false
+    }
+   ],
+   "robust_visits_nominal_scenario": 68201,
+   "share_of_uncovered_closed": 0.5082,
+   "seconds": 0.0
+  },
+  "5": {
+   "region": "najran",
+   "service": "hospital",
+   "standard_min": 30,
+   "k": 5,
+   "uncovered_visits": 134209,
+   "uncovered_population": 57584,
+   "candidates": 97,
+   "greedy_visits": 90368,
+   "exact_visits": 90368,
+   "exact_status": "Optimal",
+   "greedy_gap": 0.0,
+   "robust": {
+    "scenarios": 24,
+    "expected_visits_nominal_plan": 84124,
+    "expected_visits_robust_plan": 84124,
+    "p05_visits_nominal_plan": 70784,
+    "p05_visits_robust_plan": 70784,
+    "mean_regret_nominal": 0.0169,
+    "mean_regret_robust": 0.0169,
+    "max_regret_robust": 0.0865
+   },
+   "sites": [
+    {
+     "rank": 1,
+     "lon": 43.8283,
+     "lat": 17.5308,
+     "governorate": "Badr Al Janub",
+     "added_visits": 33790,
+     "added_population": 14935,
+     "selection_frequency": 0.917,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 2,
+     "lon": 47.1324,
+     "lat": 17.0777,
+     "governorate": "Sharurah",
+     "added_visits": 20497,
+     "added_population": 9032,
+     "selection_frequency": 1.0,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 3,
+     "lon": 43.718,
+     "lat": 17.8219,
+     "governorate": "Badr Al Janub",
+     "added_visits": 13914,
+     "added_population": 5540,
+     "selection_frequency": 0.958,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 4,
+     "lon": 44.1007,
+     "lat": 17.9783,
+     "governorate": "Thar",
+     "added_visits": 14062,
+     "added_population": 5756,
+     "selection_frequency": 0.875,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 5,
+     "lon": 44.3355,
+     "lat": 17.824,
+     "governorate": "Najran",
+     "added_visits": 8105,
+     "added_population": 3652,
+     "selection_frequency": 0.417,
+     "in_nominal_plan": true
+    }
+   ],
+   "robust_visits_nominal_scenario": 90368,
+   "share_of_uncovered_closed": 0.6733,
+   "seconds": 0.1
+  },
+  "10": {
+   "region": "najran",
+   "service": "hospital",
+   "standard_min": 30,
+   "k": 10,
+   "uncovered_visits": 134209,
+   "uncovered_population": 57584,
+   "candidates": 97,
+   "greedy_visits": 117980,
+   "exact_visits": 117980,
+   "exact_status": "Optimal",
+   "greedy_gap": 0.0,
+   "robust": {
+    "scenarios": 24,
+    "expected_visits_nominal_plan": 111851,
+    "expected_visits_robust_plan": 113281,
+    "p05_visits_nominal_plan": 97003,
+    "p05_visits_robust_plan": 102865,
+    "mean_regret_nominal": 0.0361,
+    "mean_regret_robust": 0.0226,
+    "max_regret_robust": 0.0804
+   },
+   "sites": [
+    {
+     "rank": 1,
+     "lon": 43.8283,
+     "lat": 17.5308,
+     "governorate": "Badr Al Janub",
+     "added_visits": 33790,
+     "added_population": 14935,
+     "selection_frequency": 0.917,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 2,
+     "lon": 47.1324,
+     "lat": 17.0777,
+     "governorate": "Sharurah",
+     "added_visits": 20497,
+     "added_population": 9032,
+     "selection_frequency": 1.0,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 3,
+     "lon": 43.718,
+     "lat": 17.8219,
+     "governorate": "Badr Al Janub",
+     "added_visits": 13914,
+     "added_population": 5540,
+     "selection_frequency": 0.958,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 4,
+     "lon": 44.1007,
+     "lat": 17.9783,
+     "governorate": "Thar",
+     "added_visits": 14062,
+     "added_population": 5756,
+     "selection_frequency": 0.875,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 5,
+     "lon": 44.3355,
+     "lat": 17.824,
+     "governorate": "Najran",
+     "added_visits": 8105,
+     "added_population": 3652,
+     "selection_frequency": 1.0,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 6,
+     "lon": 51.1283,
+     "lat": 18.8592,
+     "governorate": "Sharurah",
+     "added_visits": 7287,
+     "added_population": 3211,
+     "selection_frequency": 1.0,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 7,
+     "lon": 45.1083,
+     "lat": 18.8628,
+     "governorate": "Yadamah",
+     "added_visits": 7086,
+     "added_population": 2884,
+     "selection_frequency": 1.0,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 8,
+     "lon": 43.9605,
+     "lat": 17.6895,
+     "governorate": "Hubuna",
+     "added_visits": 809,
+     "added_population": 361,
+     "selection_frequency": 0.375,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 9,
+     "lon": 45.3654,
+     "lat": 18.5754,
+     "governorate": "Yadamah",
+     "added_visits": 4361,
+     "added_population": 1775,
+     "selection_frequency": 0.125,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 10,
+     "lon": 44.0641,
+     "lat": 17.4328,
+     "governorate": "Najran",
+     "added_visits": 4265,
+     "added_population": 1937,
+     "selection_frequency": 0.542,
+     "in_nominal_plan": true
+    }
+   ],
+   "robust_visits_nominal_scenario": 114176,
+   "share_of_uncovered_closed": 0.8507,
+   "seconds": 0.1
+  }
+ },
+ "hospital/bahah": {
+  "1": {
+   "region": "bahah",
+   "service": "hospital",
+   "standard_min": 30,
+   "k": 1,
+   "uncovered_visits": 306291,
+   "uncovered_population": 125497,
+   "candidates": 85,
+   "greedy_visits": 121275,
+   "robust": {
+    "scenarios": 24,
+    "expected_visits_nominal_plan": 97247,
+    "expected_visits_robust_plan": 97247,
+    "p05_visits_nominal_plan": 80158,
+    "p05_visits_robust_plan": 80158,
+    "mean_regret_nominal": 0.0309,
+    "mean_regret_robust": 0.0309,
+    "max_regret_robust": 0.0927
+   },
+   "sites": [
+    {
+     "rank": 1,
+     "lon": 41.4253,
+     "lat": 19.8,
+     "governorate": "Al Mukhwah",
+     "added_visits": 121275,
+     "added_population": 49897,
+     "selection_frequency": 0.417,
+     "in_nominal_plan": true
+    }
+   ],
+   "robust_visits_nominal_scenario": 121275,
+   "share_of_uncovered_closed": 0.3959,
+   "seconds": 0.0
+  },
+  "3": {
+   "region": "bahah",
+   "service": "hospital",
+   "standard_min": 30,
+   "k": 3,
+   "uncovered_visits": 306291,
+   "uncovered_population": 125497,
+   "candidates": 85,
+   "greedy_visits": 222161,
+   "robust": {
+    "scenarios": 24,
+    "expected_visits_nominal_plan": 194860,
+    "expected_visits_robust_plan": 204703,
+    "p05_visits_nominal_plan": 174810,
+    "p05_visits_robust_plan": 192390,
+    "mean_regret_nominal": 0.0569,
+    "mean_regret_robust": 0.007,
+    "max_regret_robust": 0.0637
+   },
+   "sites": [
+    {
+     "rank": 1,
+     "lon": 41.4253,
+     "lat": 19.8,
+     "governorate": "Al Mukhwah",
+     "added_visits": 121275,
+     "added_population": 49897,
+     "selection_frequency": 0.625,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 2,
+     "lon": 41.6545,
+     "lat": 20.266,
+     "governorate": "Al Aqiq",
+     "added_visits": 68441,
+     "added_population": 28348,
+     "selection_frequency": 0.833,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 3,
+     "lon": 41.2478,
+     "lat": 19.9445,
+     "governorate": "Qilwah",
+     "added_visits": 18043,
+     "added_population": 7333,
+     "selection_frequency": 0.292,
+     "in_nominal_plan": false
+    }
+   ],
+   "robust_visits_nominal_scenario": 207759,
+   "share_of_uncovered_closed": 0.6783,
+   "seconds": 0.0
+  },
+  "5": {
+   "region": "bahah",
+   "service": "hospital",
+   "standard_min": 30,
+   "k": 5,
+   "uncovered_visits": 306291,
+   "uncovered_population": 125497,
+   "candidates": 85,
+   "greedy_visits": 263782,
+   "exact_visits": 263782,
+   "exact_status": "Optimal",
+   "greedy_gap": 0.0,
+   "robust": {
+    "scenarios": 24,
+    "expected_visits_nominal_plan": 230729,
+    "expected_visits_robust_plan": 253525,
+    "p05_visits_nominal_plan": 202033,
+    "p05_visits_robust_plan": 240088,
+    "mean_regret_nominal": 0.0942,
+    "mean_regret_robust": 0.0032,
+    "max_regret_robust": 0.0202
+   },
+   "sites": [
+    {
+     "rank": 1,
+     "lon": 41.4253,
+     "lat": 19.8,
+     "governorate": "Al Mukhwah",
+     "added_visits": 121275,
+     "added_population": 49897,
+     "selection_frequency": 0.75,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 2,
+     "lon": 41.6545,
+     "lat": 20.266,
+     "governorate": "Al Aqiq",
+     "added_visits": 68441,
+     "added_population": 28348,
+     "selection_frequency": 0.833,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 3,
+     "lon": 41.2478,
+     "lat": 19.9445,
+     "governorate": "Qilwah",
+     "added_visits": 18043,
+     "added_population": 7333,
+     "selection_frequency": 0.292,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 4,
+     "lon": 41.0165,
+     "lat": 20.1384,
+     "governorate": "Al Hajrah",
+     "added_visits": 29173,
+     "added_population": 11484,
+     "selection_frequency": 0.375,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 5,
+     "lon": 41.2297,
+     "lat": 20.2018,
+     "governorate": "Al Mandaq",
+     "added_visits": 22078,
+     "added_population": 9155,
+     "selection_frequency": 0.458,
+     "in_nominal_plan": false
+    }
+   ],
+   "robust_visits_nominal_scenario": 259010,
+   "share_of_uncovered_closed": 0.8456,
+   "seconds": 0.1
+  },
+  "10": {
+   "region": "bahah",
+   "service": "hospital",
+   "standard_min": 30,
+   "k": 10,
+   "uncovered_visits": 306291,
+   "uncovered_population": 125497,
+   "candidates": 85,
+   "greedy_visits": 290270,
+   "exact_visits": 291235,
+   "exact_status": "Optimal",
+   "greedy_gap": 0.0033,
+   "robust": {
+    "scenarios": 24,
+    "expected_visits_nominal_plan": 281536,
+    "expected_visits_robust_plan": 285750,
+    "p05_visits_nominal_plan": 261795,
+    "p05_visits_robust_plan": 269723,
+    "mean_regret_nominal": 0.0173,
+    "mean_regret_robust": 0.0023,
+    "max_regret_robust": 0.0094
+   },
+   "sites": [
+    {
+     "rank": 1,
+     "lon": 41.4253,
+     "lat": 19.8,
+     "governorate": "Al Mukhwah",
+     "added_visits": 121275,
+     "added_population": 49897,
+     "selection_frequency": 0.75,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 2,
+     "lon": 41.6545,
+     "lat": 20.266,
+     "governorate": "Al Aqiq",
+     "added_visits": 68441,
+     "added_population": 28348,
+     "selection_frequency": 0.833,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 3,
+     "lon": 41.2478,
+     "lat": 19.9445,
+     "governorate": "Qilwah",
+     "added_visits": 18043,
+     "added_population": 7333,
+     "selection_frequency": 0.417,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 4,
+     "lon": 41.0165,
+     "lat": 20.1384,
+     "governorate": "Al Hajrah",
+     "added_visits": 29173,
+     "added_population": 11484,
+     "selection_frequency": 0.458,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 5,
+     "lon": 41.2297,
+     "lat": 20.2018,
+     "governorate": "Al Mandaq",
+     "added_visits": 22078,
+     "added_population": 9155,
+     "selection_frequency": 0.458,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 6,
+     "lon": 41.324,
+     "lat": 20.5229,
+     "governorate": "Al Qara",
+     "added_visits": 19120,
+     "added_population": 7751,
+     "selection_frequency": 0.708,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 7,
+     "lon": 41.71,
+     "lat": 19.9603,
+     "governorate": "Biljurashi",
+     "added_visits": 3427,
+     "added_population": 1509,
+     "selection_frequency": 0.833,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 8,
+     "lon": 41.0982,
+     "lat": 20.1056,
+     "governorate": "Al Hajrah",
+     "added_visits": 2320,
+     "added_population": 942,
+     "selection_frequency": 0.792,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 9,
+     "lon": 41.6083,
+     "lat": 20.4548,
+     "governorate": "Al Aqiq",
+     "added_visits": 2128,
+     "added_population": 882,
+     "selection_frequency": 0.5,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 10,
+     "lon": 41.9375,
+     "lat": 20.445,
+     "governorate": "Al Aqiq",
+     "added_visits": 3247,
+     "added_population": 1367,
+     "selection_frequency": 0.75,
+     "in_nominal_plan": true
+    }
+   ],
+   "robust_visits_nominal_scenario": 289252,
+   "share_of_uncovered_closed": 0.9444,
+   "seconds": 0.3
+  }
+ },
+ "hospital/jawf": {
+  "1": {
+   "region": "jawf",
+   "service": "hospital",
+   "standard_min": 30,
+   "k": 1,
+   "uncovered_visits": 413180,
+   "uncovered_population": 173245,
+   "candidates": 91,
+   "greedy_visits": 244150,
+   "robust": {
+    "scenarios": 24,
+    "expected_visits_nominal_plan": 221873,
+    "expected_visits_robust_plan": 221873,
+    "p05_visits_nominal_plan": 192309,
+    "p05_visits_robust_plan": 192309,
+    "mean_regret_nominal": 0.0,
+    "mean_regret_robust": 0.0,
+    "max_regret_robust": 0.0
+   },
+   "sites": [
+    {
+     "rank": 1,
+     "lon": 38.1052,
+     "lat": 30.5982,
+     "governorate": "Tubarjal",
+     "added_visits": 244150,
+     "added_population": 101563,
+     "selection_frequency": 1.0,
+     "in_nominal_plan": true
+    }
+   ],
+   "robust_visits_nominal_scenario": 244150,
+   "share_of_uncovered_closed": 0.5909,
+   "seconds": 0.0
+  },
+  "3": {
+   "region": "jawf",
+   "service": "hospital",
+   "standard_min": 30,
+   "k": 3,
+   "uncovered_visits": 413180,
+   "uncovered_population": 173245,
+   "candidates": 91,
+   "greedy_visits": 343319,
+   "robust": {
+    "scenarios": 24,
+    "expected_visits_nominal_plan": 276468,
+    "expected_visits_robust_plan": 302970,
+    "p05_visits_nominal_plan": 231774,
+    "p05_visits_robust_plan": 267556,
+    "mean_regret_nominal": 0.0977,
+    "mean_regret_robust": 0.0084,
+    "max_regret_robust": 0.0491
+   },
+   "sites": [
+    {
+     "rank": 1,
+     "lon": 38.1052,
+     "lat": 30.5982,
+     "governorate": "Tubarjal",
+     "added_visits": 244150,
+     "added_population": 101563,
+     "selection_frequency": 1.0,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 2,
+     "lon": 38.9186,
+     "lat": 29.8238,
+     "governorate": "Tubarjal",
+     "added_visits": 54990,
+     "added_population": 22875,
+     "selection_frequency": 0.958,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 3,
+     "lon": 39.5716,
+     "lat": 29.8293,
+     "governorate": "Dawamat Al Jandal",
+     "added_visits": 28466,
+     "added_population": 12339,
+     "selection_frequency": 0.417,
+     "in_nominal_plan": false
+    }
+   ],
+   "robust_visits_nominal_scenario": 327606,
+   "share_of_uncovered_closed": 0.7929,
+   "seconds": 0.0
+  },
+  "5": {
+   "region": "jawf",
+   "service": "hospital",
+   "standard_min": 30,
+   "k": 5,
+   "uncovered_visits": 413180,
+   "uncovered_population": 173245,
+   "candidates": 91,
+   "greedy_visits": 368260,
+   "exact_visits": 372695,
+   "exact_status": "Optimal",
+   "greedy_gap": 0.0119,
+   "robust": {
+    "scenarios": 24,
+    "expected_visits_nominal_plan": 313054,
+    "expected_visits_robust_plan": 350957,
+    "p05_visits_nominal_plan": 276794,
+    "p05_visits_robust_plan": 315130,
+    "mean_regret_nominal": 0.1135,
+    "mean_regret_robust": 0.005,
+    "max_regret_robust": 0.0305
+   },
+   "sites": [
+    {
+     "rank": 1,
+     "lon": 38.1052,
+     "lat": 30.5982,
+     "governorate": "Tubarjal",
+     "added_visits": 244150,
+     "added_population": 101563,
+     "selection_frequency": 1.0,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 2,
+     "lon": 38.9186,
+     "lat": 29.8238,
+     "governorate": "Tubarjal",
+     "added_visits": 54990,
+     "added_population": 22875,
+     "selection_frequency": 1.0,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 3,
+     "lon": 39.5716,
+     "lat": 29.8293,
+     "governorate": "Dawamat Al Jandal",
+     "added_visits": 28466,
+     "added_population": 12339,
+     "selection_frequency": 0.625,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 4,
+     "lon": 38.1222,
+     "lat": 31.4681,
+     "governorate": "Al Qurayyat",
+     "added_visits": 31003,
+     "added_population": 13217,
+     "selection_frequency": 1.0,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 5,
+     "lon": 38.4071,
+     "lat": 30.4223,
+     "governorate": "Tubarjal",
+     "added_visits": 11102,
+     "added_population": 4583,
+     "selection_frequency": 0.542,
+     "in_nominal_plan": true
+    }
+   ],
+   "robust_visits_nominal_scenario": 369712,
+   "share_of_uncovered_closed": 0.8948,
+   "seconds": 0.1
+  },
+  "10": {
+   "region": "jawf",
+   "service": "hospital",
+   "standard_min": 30,
+   "k": 10,
+   "uncovered_visits": 413180,
+   "uncovered_population": 173245,
+   "candidates": 91,
+   "greedy_visits": 400466,
+   "exact_visits": 401916,
+   "exact_status": "Optimal",
+   "greedy_gap": 0.0036,
+   "robust": {
+    "scenarios": 24,
+    "expected_visits_nominal_plan": 394239,
+    "expected_visits_robust_plan": 394732,
+    "p05_visits_nominal_plan": 357770,
+    "p05_visits_robust_plan": 358108,
+    "mean_regret_nominal": 0.0116,
+    "mean_regret_robust": 0.0103,
+    "max_regret_robust": 0.0433
+   },
+   "sites": [
+    {
+     "rank": 1,
+     "lon": 38.1052,
+     "lat": 30.5982,
+     "governorate": "Tubarjal",
+     "added_visits": 244150,
+     "added_population": 101563,
+     "selection_frequency": 1.0,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 2,
+     "lon": 38.9186,
+     "lat": 29.8238,
+     "governorate": "Tubarjal",
+     "added_visits": 54990,
+     "added_population": 22875,
+     "selection_frequency": 1.0,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 3,
+     "lon": 39.5716,
+     "lat": 29.8293,
+     "governorate": "Dawamat Al Jandal",
+     "added_visits": 28466,
+     "added_population": 12339,
+     "selection_frequency": 0.625,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 4,
+     "lon": 38.1222,
+     "lat": 31.4681,
+     "governorate": "Al Qurayyat",
+     "added_visits": 31003,
+     "added_population": 13217,
+     "selection_frequency": 1.0,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 5,
+     "lon": 38.4071,
+     "lat": 30.4223,
+     "governorate": "Tubarjal",
+     "added_visits": 11102,
+     "added_population": 4583,
+     "selection_frequency": 0.875,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 6,
+     "lon": 40.5554,
+     "lat": 30.6565,
+     "governorate": "Sakaka",
+     "added_visits": 13838,
+     "added_population": 6199,
+     "selection_frequency": 0.708,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 7,
+     "lon": 37.6999,
+     "lat": 30.9837,
+     "governorate": "Al Qurayyat",
+     "added_visits": 4482,
+     "added_population": 1911,
+     "selection_frequency": 0.667,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 8,
+     "lon": 38.3866,
+     "lat": 29.8074,
+     "governorate": "Tubarjal",
+     "added_visits": 7055,
+     "added_population": 2912,
+     "selection_frequency": 1.0,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 9,
+     "lon": 39.6674,
+     "lat": 29.6648,
+     "governorate": "Dawamat Al Jandal",
+     "added_visits": 0,
+     "added_population": 0,
+     "selection_frequency": 0.208,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 10,
+     "lon": 38.5354,
+     "lat": 29.9146,
+     "governorate": "Tubarjal",
+     "added_visits": 4381,
+     "added_population": 1808,
+     "selection_frequency": 0.042,
+     "in_nominal_plan": false
+    }
+   ],
+   "robust_visits_nominal_scenario": 399467,
+   "share_of_uncovered_closed": 0.9668,
+   "seconds": 0.1
+  }
+ },
+ "phc/riyadh": {
+  "1": {
+   "region": "riyadh",
+   "service": "phc",
+   "standard_min": 15,
+   "k": 1,
+   "uncovered_visits": 4651308,
+   "uncovered_population": 2179316,
+   "candidates": 350,
+   "greedy_visits": 930468,
+   "robust": {
+    "scenarios": 24,
+    "expected_visits_nominal_plan": 854814,
+    "expected_visits_robust_plan": 854814,
+    "p05_visits_nominal_plan": 684557,
+    "p05_visits_robust_plan": 684557,
+    "mean_regret_nominal": 0.0,
+    "mean_regret_robust": 0.0,
+    "max_regret_robust": 0.0
+   },
+   "sites": [
+    {
+     "rank": 1,
+     "lon": 46.8459,
+     "lat": 24.5605,
+     "governorate": "Ar Riyadh",
+     "added_visits": 930468,
+     "added_population": 474047,
+     "selection_frequency": 1.0,
+     "in_nominal_plan": true
+    }
+   ],
+   "robust_visits_nominal_scenario": 930468,
+   "share_of_uncovered_closed": 0.2,
+   "seconds": 0.1
+  },
+  "3": {
+   "region": "riyadh",
+   "service": "phc",
+   "standard_min": 15,
+   "k": 3,
+   "uncovered_visits": 4651308,
+   "uncovered_population": 2179316,
+   "candidates": 350,
+   "greedy_visits": 1754446,
+   "robust": {
+    "scenarios": 24,
+    "expected_visits_nominal_plan": 1663775,
+    "expected_visits_robust_plan": 1663775,
+    "p05_visits_nominal_plan": 1450128,
+    "p05_visits_robust_plan": 1450128,
+    "mean_regret_nominal": 0.0,
+    "mean_regret_robust": 0.0,
+    "max_regret_robust": 0.0
+   },
+   "sites": [
+    {
+     "rank": 1,
+     "lon": 46.8459,
+     "lat": 24.5605,
+     "governorate": "Ar Riyadh",
+     "added_visits": 930468,
+     "added_population": 474047,
+     "selection_frequency": 1.0,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 2,
+     "lon": 47.2971,
+     "lat": 24.1645,
+     "governorate": "Al Kharj",
+     "added_visits": 573659,
+     "added_population": 262011,
+     "selection_frequency": 1.0,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 3,
+     "lon": 46.8116,
+     "lat": 24.462,
+     "governorate": "Ar Riyadh",
+     "added_visits": 250318,
+     "added_population": 127530,
+     "selection_frequency": 1.0,
+     "in_nominal_plan": true
+    }
+   ],
+   "robust_visits_nominal_scenario": 1754446,
+   "share_of_uncovered_closed": 0.3772,
+   "seconds": 0.1
+  },
+  "5": {
+   "region": "riyadh",
+   "service": "phc",
+   "standard_min": 15,
+   "k": 5,
+   "uncovered_visits": 4651308,
+   "uncovered_population": 2179316,
+   "candidates": 350,
+   "greedy_visits": 2050375,
+   "exact_visits": 2069747,
+   "exact_status": "Optimal",
+   "greedy_gap": 0.0094,
+   "robust": {
+    "scenarios": 24,
+    "expected_visits_nominal_plan": 1965991,
+    "expected_visits_robust_plan": 1985151,
+    "p05_visits_nominal_plan": 1754903,
+    "p05_visits_robust_plan": 1776247,
+    "mean_regret_nominal": 0.0122,
+    "mean_regret_robust": 0.0024,
+    "max_regret_robust": 0.0124
+   },
+   "sites": [
+    {
+     "rank": 1,
+     "lon": 46.8459,
+     "lat": 24.5605,
+     "governorate": "Ar Riyadh",
+     "added_visits": 930468,
+     "added_population": 474047,
+     "selection_frequency": 1.0,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 2,
+     "lon": 47.2971,
+     "lat": 24.1645,
+     "governorate": "Al Kharj",
+     "added_visits": 573659,
+     "added_population": 262011,
+     "selection_frequency": 1.0,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 3,
+     "lon": 46.8116,
+     "lat": 24.462,
+     "governorate": "Ar Riyadh",
+     "added_visits": 250318,
+     "added_population": 127530,
+     "selection_frequency": 1.0,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 4,
+     "lon": 44.8326,
+     "lat": 26.296,
+     "governorate": "Az Zulfi",
+     "added_visits": 160283,
+     "added_population": 70718,
+     "selection_frequency": 0.5,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 5,
+     "lon": 46.9988,
+     "lat": 24.4342,
+     "governorate": "Ar Riyadh",
+     "added_visits": 134335,
+     "added_population": 68384,
+     "selection_frequency": 0.625,
+     "in_nominal_plan": false
+    }
+   ],
+   "robust_visits_nominal_scenario": 2049064,
+   "share_of_uncovered_closed": 0.4405,
+   "seconds": 1.2
+  },
+  "10": {
+   "region": "riyadh",
+   "service": "phc",
+   "standard_min": 15,
+   "k": 10,
+   "uncovered_visits": 4651308,
+   "uncovered_population": 2179316,
+   "candidates": 350,
+   "greedy_visits": 2583363,
+   "exact_visits": 2604047,
+   "exact_status": "Optimal",
+   "greedy_gap": 0.0079,
+   "robust": {
+    "scenarios": 24,
+    "expected_visits_nominal_plan": 2512145,
+    "expected_visits_robust_plan": 2538945,
+    "p05_visits_nominal_plan": 2271418,
+    "p05_visits_robust_plan": 2361257,
+    "mean_regret_nominal": 0.0167,
+    "mean_regret_robust": 0.0054,
+    "max_regret_robust": 0.0139
+   },
+   "sites": [
+    {
+     "rank": 1,
+     "lon": 46.8459,
+     "lat": 24.5605,
+     "governorate": "Ar Riyadh",
+     "added_visits": 930468,
+     "added_population": 474047,
+     "selection_frequency": 1.0,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 2,
+     "lon": 47.2971,
+     "lat": 24.1645,
+     "governorate": "Al Kharj",
+     "added_visits": 573659,
+     "added_population": 262011,
+     "selection_frequency": 1.0,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 3,
+     "lon": 46.8116,
+     "lat": 24.462,
+     "governorate": "Ar Riyadh",
+     "added_visits": 250318,
+     "added_population": 127530,
+     "selection_frequency": 1.0,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 4,
+     "lon": 44.8326,
+     "lat": 26.296,
+     "governorate": "Az Zulfi",
+     "added_visits": 160283,
+     "added_population": 70718,
+     "selection_frequency": 0.5,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 5,
+     "lon": 46.9988,
+     "lat": 24.4342,
+     "governorate": "Ar Riyadh",
+     "added_visits": 134335,
+     "added_population": 68384,
+     "selection_frequency": 0.75,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 6,
+     "lon": 42.9115,
+     "lat": 23.8963,
+     "governorate": "Afif",
+     "added_visits": 135647,
+     "added_population": 56839,
+     "selection_frequency": 0.583,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 7,
+     "lon": 45.375,
+     "lat": 25.8787,
+     "governorate": "Al Majmaah",
+     "added_visits": 132879,
+     "added_population": 60835,
+     "selection_frequency": 0.833,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 8,
+     "lon": 46.874,
+     "lat": 24.5839,
+     "governorate": "Ar Riyadh",
+     "added_visits": 55338,
+     "added_population": 28193,
+     "selection_frequency": 0.417,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 9,
+     "lon": 47.15,
+     "lat": 24.0404,
+     "governorate": "Ad Dilam",
+     "added_visits": 87564,
+     "added_population": 39315,
+     "selection_frequency": 0.792,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 10,
+     "lon": 44.386,
+     "lat": 24.4981,
+     "governorate": "Ad Duwadimi",
+     "added_visits": 89379,
+     "added_population": 38609,
+     "selection_frequency": 0.75,
+     "in_nominal_plan": true
+    }
+   ],
+   "robust_visits_nominal_scenario": 2549870,
+   "share_of_uncovered_closed": 0.5482,
+   "seconds": 1.1
+  }
+ },
+ "phc/makkah": {
+  "1": {
+   "region": "makkah",
+   "service": "phc",
+   "standard_min": 15,
+   "k": 1,
+   "uncovered_visits": 4611327,
+   "uncovered_population": 2166638,
+   "candidates": 350,
+   "greedy_visits": 649392,
+   "robust": {
+    "scenarios": 24,
+    "expected_visits_nominal_plan": 591772,
+    "expected_visits_robust_plan": 620593,
+    "p05_visits_nominal_plan": 499309,
+    "p05_visits_robust_plan": 536599,
+    "mean_regret_nominal": 0.0491,
+    "mean_regret_robust": 0.001,
+    "max_regret_robust": 0.0136
+   },
+   "sites": [
+    {
+     "rank": 1,
+     "lon": 39.1966,
+     "lat": 21.3455,
+     "governorate": "Jeddah",
+     "added_visits": 638694,
+     "added_population": 324976,
+     "selection_frequency": 0.875,
+     "in_nominal_plan": false
+    }
+   ],
+   "robust_visits_nominal_scenario": 638694,
+   "share_of_uncovered_closed": 0.1385,
+   "seconds": 0.1
+  },
+  "3": {
+   "region": "makkah",
+   "service": "phc",
+   "standard_min": 15,
+   "k": 3,
+   "uncovered_visits": 4611327,
+   "uncovered_population": 2166638,
+   "candidates": 350,
+   "greedy_visits": 1285638,
+   "robust": {
+    "scenarios": 24,
+    "expected_visits_nominal_plan": 1119005,
+    "expected_visits_robust_plan": 1158800,
+    "p05_visits_nominal_plan": 905264,
+    "p05_visits_robust_plan": 970218,
+    "mean_regret_nominal": 0.0593,
+    "mean_regret_robust": 0.0236,
+    "max_regret_robust": 0.0754
+   },
+   "sites": [
+    {
+     "rank": 1,
+     "lon": 39.1966,
+     "lat": 21.3455,
+     "governorate": "Jeddah",
+     "added_visits": 638694,
+     "added_population": 324976,
+     "selection_frequency": 0.875,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 2,
+     "lon": 39.1365,
+     "lat": 21.7957,
+     "governorate": "Jeddah",
+     "added_visits": 511043,
+     "added_population": 259963,
+     "selection_frequency": 0.667,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 3,
+     "lon": 40.1883,
+     "lat": 21.3521,
+     "governorate": "Makkah Al Mukarramah",
+     "added_visits": 121456,
+     "added_population": 62763,
+     "selection_frequency": 0.25,
+     "in_nominal_plan": false
+    }
+   ],
+   "robust_visits_nominal_scenario": 1271192,
+   "share_of_uncovered_closed": 0.2757,
+   "seconds": 0.1
+  },
+  "5": {
+   "region": "makkah",
+   "service": "phc",
+   "standard_min": 15,
+   "k": 5,
+   "uncovered_visits": 4611327,
+   "uncovered_population": 2166638,
+   "candidates": 350,
+   "greedy_visits": 1531952,
+   "exact_visits": 1535057,
+   "exact_status": "Optimal",
+   "greedy_gap": 0.002,
+   "robust": {
+    "scenarios": 24,
+    "expected_visits_nominal_plan": 1342226,
+    "expected_visits_robust_plan": 1392209,
+    "p05_visits_nominal_plan": 1107188,
+    "p05_visits_robust_plan": 1208521,
+    "mean_regret_nominal": 0.06,
+    "mean_regret_robust": 0.0223,
+    "max_regret_robust": 0.0642
+   },
+   "sites": [
+    {
+     "rank": 1,
+     "lon": 39.1966,
+     "lat": 21.3455,
+     "governorate": "Jeddah",
+     "added_visits": 638694,
+     "added_population": 324976,
+     "selection_frequency": 0.875,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 2,
+     "lon": 39.1365,
+     "lat": 21.7957,
+     "governorate": "Jeddah",
+     "added_visits": 511043,
+     "added_population": 259963,
+     "selection_frequency": 0.667,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 3,
+     "lon": 40.1883,
+     "lat": 21.3521,
+     "governorate": "Makkah Al Mukarramah",
+     "added_visits": 121456,
+     "added_population": 62763,
+     "selection_frequency": 0.667,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 4,
+     "lon": 39.197,
+     "lat": 21.7746,
+     "governorate": "Jeddah",
+     "added_visits": 98706,
+     "added_population": 50181,
+     "selection_frequency": 0.458,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 5,
+     "lon": 41.326,
+     "lat": 18.9402,
+     "governorate": "Al Qunfudhah",
+     "added_visits": 124063,
+     "added_population": 51957,
+     "selection_frequency": 0.583,
+     "in_nominal_plan": true
+    }
+   ],
+   "robust_visits_nominal_scenario": 1493961,
+   "share_of_uncovered_closed": 0.324,
+   "seconds": 1.1
+  },
+  "10": {
+   "region": "makkah",
+   "service": "phc",
+   "standard_min": 15,
+   "k": 10,
+   "uncovered_visits": 4611327,
+   "uncovered_population": 2166638,
+   "candidates": 350,
+   "greedy_visits": 2030980,
+   "exact_visits": 2056046,
+   "exact_status": "Optimal",
+   "greedy_gap": 0.0122,
+   "robust": {
+    "scenarios": 24,
+    "expected_visits_nominal_plan": 1841816,
+    "expected_visits_robust_plan": 1875674,
+    "p05_visits_nominal_plan": 1566309,
+    "p05_visits_robust_plan": 1647250,
+    "mean_regret_nominal": 0.0368,
+    "mean_regret_robust": 0.0176,
+    "max_regret_robust": 0.046
+   },
+   "sites": [
+    {
+     "rank": 1,
+     "lon": 39.1966,
+     "lat": 21.3455,
+     "governorate": "Jeddah",
+     "added_visits": 638694,
+     "added_population": 324976,
+     "selection_frequency": 0.875,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 2,
+     "lon": 39.1365,
+     "lat": 21.7957,
+     "governorate": "Jeddah",
+     "added_visits": 511043,
+     "added_population": 259963,
+     "selection_frequency": 0.667,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 3,
+     "lon": 40.1883,
+     "lat": 21.3521,
+     "governorate": "Makkah Al Mukarramah",
+     "added_visits": 121456,
+     "added_population": 62763,
+     "selection_frequency": 0.708,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 4,
+     "lon": 39.197,
+     "lat": 21.7746,
+     "governorate": "Jeddah",
+     "added_visits": 98706,
+     "added_population": 50181,
+     "selection_frequency": 0.458,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 5,
+     "lon": 41.326,
+     "lat": 18.9402,
+     "governorate": "Al Qunfudhah",
+     "added_visits": 124063,
+     "added_population": 51957,
+     "selection_frequency": 1.0,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 6,
+     "lon": 39.2918,
+     "lat": 21.3946,
+     "governorate": "Jeddah",
+     "added_visits": 110348,
+     "added_population": 56140,
+     "selection_frequency": 1.0,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 7,
+     "lon": 40.9412,
+     "lat": 21.0797,
+     "governorate": "Al Taif",
+     "added_visits": 122251,
+     "added_population": 52659,
+     "selection_frequency": 0.458,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 8,
+     "lon": 39.1384,
+     "lat": 22.3316,
+     "governorate": "Rabigh",
+     "added_visits": 92526,
+     "added_population": 46102,
+     "selection_frequency": 0.917,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 9,
+     "lon": 42.8468,
+     "lat": 21.204,
+     "governorate": "Ranyah",
+     "added_visits": 92937,
+     "added_population": 38352,
+     "selection_frequency": 0.292,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 10,
+     "lon": 39.0434,
+     "lat": 22.7505,
+     "governorate": "Rabigh",
+     "added_visits": 91394,
+     "added_population": 43875,
+     "selection_frequency": 0.542,
+     "in_nominal_plan": false
+    }
+   ],
+   "robust_visits_nominal_scenario": 2003417,
+   "share_of_uncovered_closed": 0.4345,
+   "seconds": 0.5
+  }
+ },
+ "phc/madinah": {
+  "1": {
+   "region": "madinah",
+   "service": "phc",
+   "standard_min": 15,
+   "k": 1,
+   "uncovered_visits": 1300716,
+   "uncovered_population": 562824,
+   "candidates": 350,
+   "greedy_visits": 80585,
+   "robust": {
+    "scenarios": 24,
+    "expected_visits_nominal_plan": 66539,
+    "expected_visits_robust_plan": 70975,
+    "p05_visits_nominal_plan": 50723,
+    "p05_visits_robust_plan": 62714,
+    "mean_regret_nominal": 0.1198,
+    "mean_regret_robust": 0.0565,
+    "max_regret_robust": 0.1645
+   },
+   "sites": [
+    {
+     "rank": 1,
+     "lon": 37.9084,
+     "lat": 26.6551,
+     "governorate": "Al Ula",
+     "added_visits": 70441,
+     "added_population": 29834,
+     "selection_frequency": 0.375,
+     "in_nominal_plan": false
+    }
+   ],
+   "robust_visits_nominal_scenario": 70441,
+   "share_of_uncovered_closed": 0.0542,
+   "seconds": 0.1
+  },
+  "3": {
+   "region": "madinah",
+   "service": "phc",
+   "standard_min": 15,
+   "k": 3,
+   "uncovered_visits": 1300716,
+   "uncovered_population": 562824,
+   "candidates": 350,
+   "greedy_visits": 226539,
+   "robust": {
+    "scenarios": 24,
+    "expected_visits_nominal_plan": 201682,
+    "expected_visits_robust_plan": 205845,
+    "p05_visits_nominal_plan": 169576,
+    "p05_visits_robust_plan": 181437,
+    "mean_regret_nominal": 0.0441,
+    "mean_regret_robust": 0.0233,
+    "max_regret_robust": 0.0881
+   },
+   "sites": [
+    {
+     "rank": 1,
+     "lon": 37.9084,
+     "lat": 26.6551,
+     "governorate": "Al Ula",
+     "added_visits": 70441,
+     "added_population": 29834,
+     "selection_frequency": 0.792,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 2,
+     "lon": 38.7975,
+     "lat": 23.7761,
+     "governorate": "Badr",
+     "added_visits": 72743,
+     "added_population": 29777,
+     "selection_frequency": 0.5,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 3,
+     "lon": 39.3054,
+     "lat": 25.6686,
+     "governorate": "Khaybar",
+     "added_visits": 80585,
+     "added_population": 32192,
+     "selection_frequency": 0.5,
+     "in_nominal_plan": true
+    }
+   ],
+   "robust_visits_nominal_scenario": 223769,
+   "share_of_uncovered_closed": 0.172,
+   "seconds": 0.1
+  },
+  "5": {
+   "region": "madinah",
+   "service": "phc",
+   "standard_min": 15,
+   "k": 5,
+   "uncovered_visits": 1300716,
+   "uncovered_population": 562824,
+   "candidates": 350,
+   "greedy_visits": 357949,
+   "exact_visits": 357949,
+   "exact_status": "Optimal",
+   "greedy_gap": 0.0,
+   "robust": {
+    "scenarios": 24,
+    "expected_visits_nominal_plan": 291964,
+    "expected_visits_robust_plan": 325461,
+    "p05_visits_nominal_plan": 238909,
+    "p05_visits_robust_plan": 287264,
+    "mean_regret_nominal": 0.1174,
+    "mean_regret_robust": 0.0131,
+    "max_regret_robust": 0.038
+   },
+   "sites": [
+    {
+     "rank": 1,
+     "lon": 37.9084,
+     "lat": 26.6551,
+     "governorate": "Al Ula",
+     "added_visits": 70441,
+     "added_population": 29834,
+     "selection_frequency": 0.833,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 2,
+     "lon": 38.7975,
+     "lat": 23.7761,
+     "governorate": "Badr",
+     "added_visits": 72743,
+     "added_population": 29777,
+     "selection_frequency": 0.542,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 3,
+     "lon": 39.3054,
+     "lat": 25.6686,
+     "governorate": "Khaybar",
+     "added_visits": 80585,
+     "added_population": 32192,
+     "selection_frequency": 0.542,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 4,
+     "lon": 40.5105,
+     "lat": 24.9112,
+     "governorate": "Al Hinakiyah",
+     "added_visits": 63787,
+     "added_population": 25040,
+     "selection_frequency": 0.625,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 5,
+     "lon": 39.223,
+     "lat": 24.7371,
+     "governorate": "Al Madinah Al Munawwarah",
+     "added_visits": 62745,
+     "added_population": 29372,
+     "selection_frequency": 0.667,
+     "in_nominal_plan": false
+    }
+   ],
+   "robust_visits_nominal_scenario": 350301,
+   "share_of_uncovered_closed": 0.2693,
+   "seconds": 1.2
+  },
+  "10": {
+   "region": "madinah",
+   "service": "phc",
+   "standard_min": 15,
+   "k": 10,
+   "uncovered_visits": 1300716,
+   "uncovered_population": 562824,
+   "candidates": 350,
+   "greedy_visits": 579416,
+   "exact_visits": 587041,
+   "exact_status": "Optimal",
+   "greedy_gap": 0.013,
+   "robust": {
+    "scenarios": 24,
+    "expected_visits_nominal_plan": 508242,
+    "expected_visits_robust_plan": 537883,
+    "p05_visits_nominal_plan": 418180,
+    "p05_visits_robust_plan": 471653,
+    "mean_regret_nominal": 0.0671,
+    "mean_regret_robust": 0.0107,
+    "max_regret_robust": 0.0214
+   },
+   "sites": [
+    {
+     "rank": 1,
+     "lon": 37.9084,
+     "lat": 26.6551,
+     "governorate": "Al Ula",
+     "added_visits": 70441,
+     "added_population": 29834,
+     "selection_frequency": 0.833,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 2,
+     "lon": 38.7975,
+     "lat": 23.7761,
+     "governorate": "Badr",
+     "added_visits": 72743,
+     "added_population": 29777,
+     "selection_frequency": 0.583,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 3,
+     "lon": 39.3054,
+     "lat": 25.6686,
+     "governorate": "Khaybar",
+     "added_visits": 80585,
+     "added_population": 32192,
+     "selection_frequency": 0.583,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 4,
+     "lon": 40.5105,
+     "lat": 24.9112,
+     "governorate": "Al Hinakiyah",
+     "added_visits": 63787,
+     "added_population": 25040,
+     "selection_frequency": 0.708,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 5,
+     "lon": 39.223,
+     "lat": 24.7371,
+     "governorate": "Al Madinah Al Munawwarah",
+     "added_visits": 62745,
+     "added_population": 29372,
+     "selection_frequency": 0.917,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 6,
+     "lon": 39.4949,
+     "lat": 24.3735,
+     "governorate": "Al Madinah Al Munawwarah",
+     "added_visits": 62709,
+     "added_population": 29355,
+     "selection_frequency": 0.75,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 7,
+     "lon": 38.4246,
+     "lat": 24.3366,
+     "governorate": "Yanbu",
+     "added_visits": 44610,
+     "added_population": 20880,
+     "selection_frequency": 0.708,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 8,
+     "lon": 39.5597,
+     "lat": 24.1895,
+     "governorate": "Al Madinah Al Munawwarah",
+     "added_visits": 52523,
+     "added_population": 24587,
+     "selection_frequency": 0.625,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 9,
+     "lon": 38.0796,
+     "lat": 26.4504,
+     "governorate": "Al Ula",
+     "added_visits": 36071,
+     "added_population": 15277,
+     "selection_frequency": 0.792,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 10,
+     "lon": 40.8818,
+     "lat": 23.4996,
+     "governorate": "Al Mahd",
+     "added_visits": 33091,
+     "added_population": 13275,
+     "selection_frequency": 0.75,
+     "in_nominal_plan": false
+    }
+   ],
+   "robust_visits_nominal_scenario": 579304,
+   "share_of_uncovered_closed": 0.4454,
+   "seconds": 0.3
+  }
+ },
+ "phc/qassim": {
+  "1": {
+   "region": "qassim",
+   "service": "phc",
+   "standard_min": 15,
+   "k": 1,
+   "uncovered_visits": 908502,
+   "uncovered_population": 394857,
+   "candidates": 350,
+   "greedy_visits": 224142,
+   "robust": {
+    "scenarios": 24,
+    "expected_visits_nominal_plan": 181290,
+    "expected_visits_robust_plan": 199398,
+    "p05_visits_nominal_plan": 122312,
+    "p05_visits_robust_plan": 160658,
+    "mean_regret_nominal": 0.1335,
+    "mean_regret_robust": 0.0402,
+    "max_regret_robust": 0.1809
+   },
+   "sites": [
+    {
+     "rank": 1,
+     "lon": 43.6328,
+     "lat": 26.0621,
+     "governorate": "Buraydah",
+     "added_visits": 218260,
+     "added_population": 95604,
+     "selection_frequency": 0.208,
+     "in_nominal_plan": false
+    }
+   ],
+   "robust_visits_nominal_scenario": 218260,
+   "share_of_uncovered_closed": 0.2402,
+   "seconds": 0.0
+  },
+  "3": {
+   "region": "qassim",
+   "service": "phc",
+   "standard_min": 15,
+   "k": 3,
+   "uncovered_visits": 908502,
+   "uncovered_population": 394857,
+   "candidates": 350,
+   "greedy_visits": 430126,
+   "robust": {
+    "scenarios": 24,
+    "expected_visits_nominal_plan": 381688,
+    "expected_visits_robust_plan": 388079,
+    "p05_visits_nominal_plan": 319361,
+    "p05_visits_robust_plan": 357067,
+    "mean_regret_nominal": 0.0584,
+    "mean_regret_robust": 0.0397,
+    "max_regret_robust": 0.0991
+   },
+   "sites": [
+    {
+     "rank": 1,
+     "lon": 43.6328,
+     "lat": 26.0621,
+     "governorate": "Buraydah",
+     "added_visits": 218260,
+     "added_population": 95604,
+     "selection_frequency": 0.208,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 2,
+     "lon": 43.7277,
+     "lat": 25.9907,
+     "governorate": "Al Badai",
+     "added_visits": 96566,
+     "added_population": 40531,
+     "selection_frequency": 0.833,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 3,
+     "lon": 44.2047,
+     "lat": 25.8739,
+     "governorate": "Al Midhnab",
+     "added_visits": 86277,
+     "added_population": 37303,
+     "selection_frequency": 0.417,
+     "in_nominal_plan": true
+    }
+   ],
+   "robust_visits_nominal_scenario": 401102,
+   "share_of_uncovered_closed": 0.4415,
+   "seconds": 0.1
+  },
+  "5": {
+   "region": "qassim",
+   "service": "phc",
+   "standard_min": 15,
+   "k": 5,
+   "uncovered_visits": 908502,
+   "uncovered_population": 394857,
+   "candidates": 350,
+   "greedy_visits": 519490,
+   "exact_visits": 519490,
+   "exact_status": "Optimal",
+   "greedy_gap": 0.0,
+   "robust": {
+    "scenarios": 24,
+    "expected_visits_nominal_plan": 469267,
+    "expected_visits_robust_plan": 480489,
+    "p05_visits_nominal_plan": 394577,
+    "p05_visits_robust_plan": 453349,
+    "mean_regret_nominal": 0.0547,
+    "mean_regret_robust": 0.0298,
+    "max_regret_robust": 0.0653
+   },
+   "sites": [
+    {
+     "rank": 1,
+     "lon": 43.6328,
+     "lat": 26.0621,
+     "governorate": "Buraydah",
+     "added_visits": 218260,
+     "added_population": 95604,
+     "selection_frequency": 0.208,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 2,
+     "lon": 43.7277,
+     "lat": 25.9907,
+     "governorate": "Al Badai",
+     "added_visits": 96566,
+     "added_population": 40531,
+     "selection_frequency": 0.833,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 3,
+     "lon": 44.2047,
+     "lat": 25.8739,
+     "governorate": "Al Midhnab",
+     "added_visits": 86277,
+     "added_population": 37303,
+     "selection_frequency": 0.417,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 4,
+     "lon": 43.6916,
+     "lat": 26.5264,
+     "governorate": "Uyun Al Jiwa",
+     "added_visits": 50636,
+     "added_population": 23072,
+     "selection_frequency": 0.792,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 5,
+     "lon": 43.6554,
+     "lat": 26.2146,
+     "governorate": "Al Bukayriyah",
+     "added_visits": 36326,
+     "added_population": 16094,
+     "selection_frequency": 0.208,
+     "in_nominal_plan": false
+    }
+   ],
+   "robust_visits_nominal_scenario": 488065,
+   "share_of_uncovered_closed": 0.5372,
+   "seconds": 1.2
+  },
+  "10": {
+   "region": "qassim",
+   "service": "phc",
+   "standard_min": 15,
+   "k": 10,
+   "uncovered_visits": 908502,
+   "uncovered_population": 394857,
+   "candidates": 350,
+   "greedy_visits": 614815,
+   "exact_visits": 614815,
+   "exact_status": "Optimal",
+   "greedy_gap": 0.0,
+   "robust": {
+    "scenarios": 24,
+    "expected_visits_nominal_plan": 559189,
+    "expected_visits_robust_plan": 597355,
+    "p05_visits_nominal_plan": 466515,
+    "p05_visits_robust_plan": 561528,
+    "mean_regret_nominal": 0.0803,
+    "mean_regret_robust": 0.0163,
+    "max_regret_robust": 0.0557
+   },
+   "sites": [
+    {
+     "rank": 1,
+     "lon": 43.6328,
+     "lat": 26.0621,
+     "governorate": "Buraydah",
+     "added_visits": 218260,
+     "added_population": 95604,
+     "selection_frequency": 0.208,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 2,
+     "lon": 43.7277,
+     "lat": 25.9907,
+     "governorate": "Al Badai",
+     "added_visits": 96566,
+     "added_population": 40531,
+     "selection_frequency": 0.833,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 3,
+     "lon": 44.2047,
+     "lat": 25.8739,
+     "governorate": "Al Midhnab",
+     "added_visits": 86277,
+     "added_population": 37303,
+     "selection_frequency": 0.417,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 4,
+     "lon": 43.6916,
+     "lat": 26.5264,
+     "governorate": "Uyun Al Jiwa",
+     "added_visits": 50636,
+     "added_population": 23072,
+     "selection_frequency": 0.792,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 5,
+     "lon": 43.6554,
+     "lat": 26.2146,
+     "governorate": "Al Bukayriyah",
+     "added_visits": 36326,
+     "added_population": 16094,
+     "selection_frequency": 0.25,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 6,
+     "lon": 43.3051,
+     "lat": 26.0291,
+     "governorate": "Buraydah",
+     "added_visits": 38292,
+     "added_population": 17300,
+     "selection_frequency": 0.042,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 7,
+     "lon": 44.3301,
+     "lat": 25.5946,
+     "governorate": "Buraydah",
+     "added_visits": 22076,
+     "added_population": 10004,
+     "selection_frequency": 0.333,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 8,
+     "lon": 42.1733,
+     "lat": 25.8239,
+     "governorate": "Uqlat As Suqur",
+     "added_visits": 24308,
+     "added_population": 10025,
+     "selection_frequency": 0.5,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 9,
+     "lon": 42.9221,
+     "lat": 24.8046,
+     "governorate": "Dariyah",
+     "added_visits": 17064,
+     "added_population": 7124,
+     "selection_frequency": 0.75,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 10,
+     "lon": 41.4373,
+     "lat": 25.5765,
+     "governorate": "Uqlat As Suqur",
+     "added_visits": 16492,
+     "added_population": 6802,
+     "selection_frequency": 0.042,
+     "in_nominal_plan": false
+    }
+   ],
+   "robust_visits_nominal_scenario": 606297,
+   "share_of_uncovered_closed": 0.6674,
+   "seconds": 1.0
+  }
+ },
+ "phc/eastern": {
+  "1": {
+   "region": "eastern",
+   "service": "phc",
+   "standard_min": 15,
+   "k": 1,
+   "uncovered_visits": 3232741,
+   "uncovered_population": 1569994,
+   "candidates": 350,
+   "greedy_visits": 739212,
+   "robust": {
+    "scenarios": 24,
+    "expected_visits_nominal_plan": 658828,
+    "expected_visits_robust_plan": 672082,
+    "p05_visits_nominal_plan": 527902,
+    "p05_visits_robust_plan": 538599,
+    "mean_regret_nominal": 0.04,
+    "mean_regret_robust": 0.0177,
+    "max_regret_robust": 0.0615
+   },
+   "sites": [
+    {
+     "rank": 1,
+     "lon": 50.0554,
+     "lat": 26.4546,
+     "governorate": "Ad Dammam",
+     "added_visits": 717865,
+     "added_population": 342715,
+     "selection_frequency": 0.5,
+     "in_nominal_plan": false
+    }
+   ],
+   "robust_visits_nominal_scenario": 717865,
+   "share_of_uncovered_closed": 0.2221,
+   "seconds": 0.1
+  },
+  "3": {
+   "region": "eastern",
+   "service": "phc",
+   "standard_min": 15,
+   "k": 3,
+   "uncovered_visits": 3232741,
+   "uncovered_population": 1569994,
+   "candidates": 350,
+   "greedy_visits": 1250638,
+   "robust": {
+    "scenarios": 24,
+    "expected_visits_nominal_plan": 1133048,
+    "expected_visits_robust_plan": 1202754,
+    "p05_visits_nominal_plan": 869489,
+    "p05_visits_robust_plan": 942344,
+    "mean_regret_nominal": 0.0533,
+    "mean_regret_robust": -0.0067,
+    "max_regret_robust": 0.0503
+   },
+   "sites": [
+    {
+     "rank": 1,
+     "lon": 50.0554,
+     "lat": 26.4546,
+     "governorate": "Ad Dammam",
+     "added_visits": 717865,
+     "added_population": 342715,
+     "selection_frequency": 0.5,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 2,
+     "lon": 49.5682,
+     "lat": 26.9932,
+     "governorate": "Al Jubayl",
+     "added_visits": 321594,
+     "added_population": 177982,
+     "selection_frequency": 0.833,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 3,
+     "lon": 49.9901,
+     "lat": 26.2404,
+     "governorate": "Ad Dammam",
+     "added_visits": 255624,
+     "added_population": 129017,
+     "selection_frequency": 0.292,
+     "in_nominal_plan": false
+    }
+   ],
+   "robust_visits_nominal_scenario": 1295083,
+   "share_of_uncovered_closed": 0.4006,
+   "seconds": 0.1
+  },
+  "5": {
+   "region": "eastern",
+   "service": "phc",
+   "standard_min": 15,
+   "k": 5,
+   "uncovered_visits": 3232741,
+   "uncovered_population": 1569994,
+   "candidates": 350,
+   "greedy_visits": 1440893,
+   "exact_visits": 1496329,
+   "exact_status": "Optimal",
+   "greedy_gap": 0.037,
+   "robust": {
+    "scenarios": 24,
+    "expected_visits_nominal_plan": 1342126,
+    "expected_visits_robust_plan": 1382479,
+    "p05_visits_nominal_plan": 1053161,
+    "p05_visits_robust_plan": 1071244,
+    "mean_regret_nominal": 0.0333,
+    "mean_regret_robust": 0.004,
+    "max_regret_robust": 0.076
+   },
+   "sites": [
+    {
+     "rank": 1,
+     "lon": 50.0554,
+     "lat": 26.4546,
+     "governorate": "Ad Dammam",
+     "added_visits": 717865,
+     "added_population": 342715,
+     "selection_frequency": 0.875,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 2,
+     "lon": 49.5682,
+     "lat": 26.9932,
+     "governorate": "Al Jubayl",
+     "added_visits": 321594,
+     "added_population": 177982,
+     "selection_frequency": 0.833,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 3,
+     "lon": 49.9901,
+     "lat": 26.2404,
+     "governorate": "Ad Dammam",
+     "added_visits": 255624,
+     "added_population": 129017,
+     "selection_frequency": 0.292,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 4,
+     "lon": 50.1743,
+     "lat": 26.1764,
+     "governorate": "Al Khubar",
+     "added_visits": 102841,
+     "added_population": 58629,
+     "selection_frequency": 0.417,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 5,
+     "lon": 48.4433,
+     "lat": 28.4469,
+     "governorate": "Al Khafji",
+     "added_visits": 92095,
+     "added_population": 41923,
+     "selection_frequency": 0.417,
+     "in_nominal_plan": true
+    }
+   ],
+   "robust_visits_nominal_scenario": 1490019,
+   "share_of_uncovered_closed": 0.4609,
+   "seconds": 1.2
+  },
+  "10": {
+   "region": "eastern",
+   "service": "phc",
+   "standard_min": 15,
+   "k": 10,
+   "uncovered_visits": 3232741,
+   "uncovered_population": 1569994,
+   "candidates": 350,
+   "greedy_visits": 1783853,
+   "exact_visits": 1812320,
+   "exact_status": "Optimal",
+   "greedy_gap": 0.0157,
+   "robust": {
+    "scenarios": 24,
+    "expected_visits_nominal_plan": 1677072,
+    "expected_visits_robust_plan": 1709204,
+    "p05_visits_nominal_plan": 1338588,
+    "p05_visits_robust_plan": 1427054,
+    "mean_regret_nominal": 0.0282,
+    "mean_regret_robust": 0.0078,
+    "max_regret_robust": 0.0363
+   },
+   "sites": [
+    {
+     "rank": 1,
+     "lon": 50.0554,
+     "lat": 26.4546,
+     "governorate": "Ad Dammam",
+     "added_visits": 717865,
+     "added_population": 342715,
+     "selection_frequency": 0.875,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 2,
+     "lon": 49.5682,
+     "lat": 26.9932,
+     "governorate": "Al Jubayl",
+     "added_visits": 321594,
+     "added_population": 177982,
+     "selection_frequency": 0.833,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 3,
+     "lon": 49.9901,
+     "lat": 26.2404,
+     "governorate": "Ad Dammam",
+     "added_visits": 255624,
+     "added_population": 129017,
+     "selection_frequency": 0.292,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 4,
+     "lon": 50.1743,
+     "lat": 26.1764,
+     "governorate": "Al Khubar",
+     "added_visits": 102841,
+     "added_population": 58629,
+     "selection_frequency": 0.792,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 5,
+     "lon": 48.4433,
+     "lat": 28.4469,
+     "governorate": "Al Khafji",
+     "added_visits": 92095,
+     "added_population": 41923,
+     "selection_frequency": 1.0,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 6,
+     "lon": 45.5584,
+     "lat": 27.9974,
+     "governorate": "Hafar Al Batin",
+     "added_visits": 76913,
+     "added_population": 33617,
+     "selection_frequency": 0.417,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 7,
+     "lon": 50.02,
+     "lat": 26.3909,
+     "governorate": "Ad Dammam",
+     "added_visits": 25980,
+     "added_population": 13103,
+     "selection_frequency": 0.875,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 8,
+     "lon": 50.1496,
+     "lat": 26.1461,
+     "governorate": "Al Khubar",
+     "added_visits": 56078,
+     "added_population": 31840,
+     "selection_frequency": 0.417,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 9,
+     "lon": 49.3026,
+     "lat": 25.1332,
+     "governorate": "Al Ahsa",
+     "added_visits": 66746,
+     "added_population": 28485,
+     "selection_frequency": 0.417,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 10,
+     "lon": 48.5522,
+     "lat": 27.4419,
+     "governorate": "Al Nuayriyah",
+     "added_visits": 57235,
+     "added_population": 26940,
+     "selection_frequency": 0.583,
+     "in_nominal_plan": false
+    }
+   ],
+   "robust_visits_nominal_scenario": 1772971,
+   "share_of_uncovered_closed": 0.5484,
+   "seconds": 1.5
+  }
+ },
+ "phc/asir": {
+  "1": {
+   "region": "asir",
+   "service": "phc",
+   "standard_min": 15,
+   "k": 1,
+   "uncovered_visits": 4054068,
+   "uncovered_population": 1770032,
+   "candidates": 350,
+   "greedy_visits": 1066740,
+   "robust": {
+    "scenarios": 24,
+    "expected_visits_nominal_plan": 943368,
+    "expected_visits_robust_plan": 943368,
+    "p05_visits_nominal_plan": 821987,
+    "p05_visits_robust_plan": 821987,
+    "mean_regret_nominal": 0.0,
+    "mean_regret_robust": 0.0,
+    "max_regret_robust": 0.0
+   },
+   "sites": [
+    {
+     "rank": 1,
+     "lon": 42.7357,
+     "lat": 18.3132,
+     "governorate": "Khamis Mushayt",
+     "added_visits": 1066740,
+     "added_population": 490167,
+     "selection_frequency": 1.0,
+     "in_nominal_plan": true
+    }
+   ],
+   "robust_visits_nominal_scenario": 1066740,
+   "share_of_uncovered_closed": 0.2631,
+   "seconds": 0.1
+  },
+  "3": {
+   "region": "asir",
+   "service": "phc",
+   "standard_min": 15,
+   "k": 3,
+   "uncovered_visits": 4054068,
+   "uncovered_population": 1770032,
+   "candidates": 350,
+   "greedy_visits": 1613810,
+   "robust": {
+    "scenarios": 24,
+    "expected_visits_nominal_plan": 1431470,
+    "expected_visits_robust_plan": 1434758,
+    "p05_visits_nominal_plan": 1252608,
+    "p05_visits_robust_plan": 1278009,
+    "mean_regret_nominal": 0.0054,
+    "mean_regret_robust": 0.0028,
+    "max_regret_robust": 0.0133
+   },
+   "sites": [
+    {
+     "rank": 1,
+     "lon": 42.7357,
+     "lat": 18.3132,
+     "governorate": "Khamis Mushayt",
+     "added_visits": 1066740,
+     "added_population": 490167,
+     "selection_frequency": 1.0,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 2,
+     "lon": 42.6101,
+     "lat": 19.9973,
+     "governorate": "Bishah",
+     "added_visits": 271611,
+     "added_population": 115839,
+     "selection_frequency": 0.833,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 3,
+     "lon": 42.0448,
+     "lat": 18.5505,
+     "governorate": "Muhayil",
+     "added_visits": 265708,
+     "added_population": 111860,
+     "selection_frequency": 0.458,
+     "in_nominal_plan": false
+    }
+   ],
+   "robust_visits_nominal_scenario": 1604058,
+   "share_of_uncovered_closed": 0.3957,
+   "seconds": 0.1
+  },
+  "5": {
+   "region": "asir",
+   "service": "phc",
+   "standard_min": 15,
+   "k": 5,
+   "uncovered_visits": 4054068,
+   "uncovered_population": 1770032,
+   "candidates": 350,
+   "greedy_visits": 1905842,
+   "exact_visits": 1905842,
+   "exact_status": "Optimal",
+   "greedy_gap": 0.0,
+   "robust": {
+    "scenarios": 24,
+    "expected_visits_nominal_plan": 1740237,
+    "expected_visits_robust_plan": 1746502,
+    "p05_visits_nominal_plan": 1557653,
+    "p05_visits_robust_plan": 1595708,
+    "mean_regret_nominal": 0.0072,
+    "mean_regret_robust": 0.0031,
+    "max_regret_robust": 0.0103
+   },
+   "sites": [
+    {
+     "rank": 1,
+     "lon": 42.7357,
+     "lat": 18.3132,
+     "governorate": "Khamis Mushayt",
+     "added_visits": 1066740,
+     "added_population": 490167,
+     "selection_frequency": 1.0,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 2,
+     "lon": 42.6101,
+     "lat": 19.9973,
+     "governorate": "Bishah",
+     "added_visits": 271611,
+     "added_population": 115839,
+     "selection_frequency": 0.875,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 3,
+     "lon": 42.0448,
+     "lat": 18.5505,
+     "governorate": "Muhayil",
+     "added_visits": 265708,
+     "added_population": 111860,
+     "selection_frequency": 0.583,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 4,
+     "lon": 42.8244,
+     "lat": 18.1922,
+     "governorate": "Ahad Rufaydah",
+     "added_visits": 164071,
+     "added_population": 69503,
+     "selection_frequency": 0.25,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 5,
+     "lon": 41.9289,
+     "lat": 19.0989,
+     "governorate": "Bariq",
+     "added_visits": 126598,
+     "added_population": 51756,
+     "selection_frequency": 1.0,
+     "in_nominal_plan": true
+    }
+   ],
+   "robust_visits_nominal_scenario": 1894728,
+   "share_of_uncovered_closed": 0.4674,
+   "seconds": 1.3
+  },
+  "10": {
+   "region": "asir",
+   "service": "phc",
+   "standard_min": 15,
+   "k": 10,
+   "uncovered_visits": 4054068,
+   "uncovered_population": 1770032,
+   "candidates": 350,
+   "greedy_visits": 2261096,
+   "exact_visits": 2266841,
+   "exact_status": "Optimal",
+   "greedy_gap": 0.0025,
+   "robust": {
+    "scenarios": 24,
+    "expected_visits_nominal_plan": 2020613,
+    "expected_visits_robust_plan": 2073307,
+    "p05_visits_nominal_plan": 1768336,
+    "p05_visits_robust_plan": 1880960,
+    "mean_regret_nominal": 0.0338,
+    "mean_regret_robust": 0.0074,
+    "max_regret_robust": 0.0199
+   },
+   "sites": [
+    {
+     "rank": 1,
+     "lon": 42.7357,
+     "lat": 18.3132,
+     "governorate": "Khamis Mushayt",
+     "added_visits": 1066740,
+     "added_population": 490167,
+     "selection_frequency": 1.0,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 2,
+     "lon": 42.6101,
+     "lat": 19.9973,
+     "governorate": "Bishah",
+     "added_visits": 271611,
+     "added_population": 115839,
+     "selection_frequency": 0.875,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 3,
+     "lon": 42.0448,
+     "lat": 18.5505,
+     "governorate": "Muhayil",
+     "added_visits": 265708,
+     "added_population": 111860,
+     "selection_frequency": 0.583,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 4,
+     "lon": 42.8244,
+     "lat": 18.1922,
+     "governorate": "Ahad Rufaydah",
+     "added_visits": 164071,
+     "added_population": 69503,
+     "selection_frequency": 0.25,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 5,
+     "lon": 41.9289,
+     "lat": 19.0989,
+     "governorate": "Bariq",
+     "added_visits": 126598,
+     "added_population": 51756,
+     "selection_frequency": 1.0,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 6,
+     "lon": 42.6165,
+     "lat": 18.3112,
+     "governorate": "Khamis Mushayt",
+     "added_visits": 63048,
+     "added_population": 28449,
+     "selection_frequency": 0.875,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 7,
+     "lon": 42.8857,
+     "lat": 18.7083,
+     "governorate": "Khamis Mushayt",
+     "added_visits": 79221,
+     "added_population": 36614,
+     "selection_frequency": 0.833,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 8,
+     "lon": 42.6984,
+     "lat": 18.4654,
+     "governorate": "Abha",
+     "added_visits": 60853,
+     "added_population": 28057,
+     "selection_frequency": 0.792,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 9,
+     "lon": 42.2354,
+     "lat": 18.2854,
+     "governorate": "Rijal Al Ma",
+     "added_visits": 60054,
+     "added_population": 23979,
+     "selection_frequency": 0.5,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 10,
+     "lon": 42.4682,
+     "lat": 18.403,
+     "governorate": "Abha",
+     "added_visits": 68672,
+     "added_population": 30682,
+     "selection_frequency": 0.167,
+     "in_nominal_plan": false
+    }
+   ],
+   "robust_visits_nominal_scenario": 2226576,
+   "share_of_uncovered_closed": 0.5492,
+   "seconds": 0.5
+  }
+ },
+ "phc/tabuk": {
+  "1": {
+   "region": "tabuk",
+   "service": "phc",
+   "standard_min": 15,
+   "k": 1,
+   "uncovered_visits": 1978636,
+   "uncovered_population": 866929,
+   "candidates": 350,
+   "greedy_visits": 1272749,
+   "robust": {
+    "scenarios": 24,
+    "expected_visits_nominal_plan": 1207726,
+    "expected_visits_robust_plan": 1217359,
+    "p05_visits_nominal_plan": 1071462,
+    "p05_visits_robust_plan": 1091101,
+    "mean_regret_nominal": 0.0107,
+    "mean_regret_robust": 0.0024,
+    "max_regret_robust": 0.0234
+   },
+   "sites": [
+    {
+     "rank": 1,
+     "lon": 36.5557,
+     "lat": 28.3946,
+     "governorate": "Tabuk",
+     "added_visits": 1235952,
+     "added_population": 542531,
+     "selection_frequency": 0.875,
+     "in_nominal_plan": false
+    }
+   ],
+   "robust_visits_nominal_scenario": 1235952,
+   "share_of_uncovered_closed": 0.6246,
+   "seconds": 0.1
+  },
+  "3": {
+   "region": "tabuk",
+   "service": "phc",
+   "standard_min": 15,
+   "k": 3,
+   "uncovered_visits": 1978636,
+   "uncovered_population": 866929,
+   "candidates": 350,
+   "greedy_visits": 1439744,
+   "robust": {
+    "scenarios": 24,
+    "expected_visits_nominal_plan": 1372264,
+    "expected_visits_robust_plan": 1406592,
+    "p05_visits_nominal_plan": 1228160,
+    "p05_visits_robust_plan": 1276212,
+    "mean_regret_nominal": 0.0294,
+    "mean_regret_robust": 0.0044,
+    "max_regret_robust": 0.033
+   },
+   "sites": [
+    {
+     "rank": 1,
+     "lon": 36.5557,
+     "lat": 28.3946,
+     "governorate": "Tabuk",
+     "added_visits": 1235952,
+     "added_population": 542531,
+     "selection_frequency": 0.875,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 2,
+     "lon": 36.643,
+     "lat": 28.4248,
+     "governorate": "Tabuk",
+     "added_visits": 63492,
+     "added_population": 27870,
+     "selection_frequency": 0.708,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 3,
+     "lon": 37.2661,
+     "lat": 25.0893,
+     "governorate": "Umluj",
+     "added_visits": 89536,
+     "added_population": 38421,
+     "selection_frequency": 0.75,
+     "in_nominal_plan": true
+    }
+   ],
+   "robust_visits_nominal_scenario": 1388980,
+   "share_of_uncovered_closed": 0.702,
+   "seconds": 0.1
+  },
+  "5": {
+   "region": "tabuk",
+   "service": "phc",
+   "standard_min": 15,
+   "k": 5,
+   "uncovered_visits": 1978636,
+   "uncovered_population": 866929,
+   "candidates": 350,
+   "greedy_visits": 1548420,
+   "exact_visits": 1548420,
+   "exact_status": "Optimal",
+   "greedy_gap": 0.0,
+   "robust": {
+    "scenarios": 24,
+    "expected_visits_nominal_plan": 1471305,
+    "expected_visits_robust_plan": 1542096,
+    "p05_visits_nominal_plan": 1331835,
+    "p05_visits_robust_plan": 1413279,
+    "mean_regret_nominal": 0.0478,
+    "mean_regret_robust": 0.0015,
+    "max_regret_robust": 0.0133
+   },
+   "sites": [
+    {
+     "rank": 1,
+     "lon": 36.5557,
+     "lat": 28.3946,
+     "governorate": "Tabuk",
+     "added_visits": 1235952,
+     "added_population": 542531,
+     "selection_frequency": 0.875,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 2,
+     "lon": 36.643,
+     "lat": 28.4248,
+     "governorate": "Tabuk",
+     "added_visits": 63492,
+     "added_population": 27870,
+     "selection_frequency": 0.708,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 3,
+     "lon": 37.2661,
+     "lat": 25.0893,
+     "governorate": "Umluj",
+     "added_visits": 89536,
+     "added_population": 38421,
+     "selection_frequency": 1.0,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 4,
+     "lon": 38.5636,
+     "lat": 27.5905,
+     "governorate": "Tayma",
+     "added_visits": 77459,
+     "added_population": 32913,
+     "selection_frequency": 0.583,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 5,
+     "lon": 34.9428,
+     "lat": 29.239,
+     "governorate": "Haqil",
+     "added_visits": 55465,
+     "added_population": 24109,
+     "selection_frequency": 0.583,
+     "in_nominal_plan": true
+    }
+   ],
+   "robust_visits_nominal_scenario": 1521904,
+   "share_of_uncovered_closed": 0.7692,
+   "seconds": 1.1
+  },
+  "10": {
+   "region": "tabuk",
+   "service": "phc",
+   "standard_min": 15,
+   "k": 10,
+   "uncovered_visits": 1978636,
+   "uncovered_population": 866929,
+   "candidates": 350,
+   "greedy_visits": 1662980,
+   "exact_visits": 1667426,
+   "exact_status": "Optimal",
+   "greedy_gap": 0.0027,
+   "robust": {
+    "scenarios": 24,
+    "expected_visits_nominal_plan": 1611714,
+    "expected_visits_robust_plan": 1677853,
+    "p05_visits_nominal_plan": 1468533,
+    "p05_visits_robust_plan": 1558687,
+    "mean_regret_nominal": 0.0443,
+    "mean_regret_robust": 0.0046,
+    "max_regret_robust": 0.0156
+   },
+   "sites": [
+    {
+     "rank": 1,
+     "lon": 36.5557,
+     "lat": 28.3946,
+     "governorate": "Tabuk",
+     "added_visits": 1235952,
+     "added_population": 542531,
+     "selection_frequency": 0.875,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 2,
+     "lon": 36.643,
+     "lat": 28.4248,
+     "governorate": "Tabuk",
+     "added_visits": 63492,
+     "added_population": 27870,
+     "selection_frequency": 0.708,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 3,
+     "lon": 37.2661,
+     "lat": 25.0893,
+     "governorate": "Umluj",
+     "added_visits": 89536,
+     "added_population": 38421,
+     "selection_frequency": 1.0,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 4,
+     "lon": 38.5636,
+     "lat": 27.5905,
+     "governorate": "Tayma",
+     "added_visits": 77459,
+     "added_population": 32913,
+     "selection_frequency": 0.583,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 5,
+     "lon": 34.9428,
+     "lat": 29.239,
+     "governorate": "Haqil",
+     "added_visits": 55465,
+     "added_population": 24109,
+     "selection_frequency": 0.75,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 6,
+     "lon": 36.4631,
+     "lat": 26.2567,
+     "governorate": "Al Wajh",
+     "added_visits": 50625,
+     "added_population": 21569,
+     "selection_frequency": 0.792,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 7,
+     "lon": 36.4608,
+     "lat": 28.433,
+     "governorate": "Tabuk",
+     "added_visits": 2333,
+     "added_population": 1024,
+     "selection_frequency": 0.417,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 8,
+     "lon": 35.766,
+     "lat": 27.3072,
+     "governorate": "Duba",
+     "added_visits": 30399,
+     "added_population": 14372,
+     "selection_frequency": 0.458,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 9,
+     "lon": 34.9985,
+     "lat": 28.4558,
+     "governorate": "Al Bad",
+     "added_visits": 18486,
+     "added_population": 7909,
+     "selection_frequency": 0.542,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 10,
+     "lon": 36.6791,
+     "lat": 28.2052,
+     "governorate": "Tabuk",
+     "added_visits": 17146,
+     "added_population": 7526,
+     "selection_frequency": 0.542,
+     "in_nominal_plan": true
+    }
+   ],
+   "robust_visits_nominal_scenario": 1640893,
+   "share_of_uncovered_closed": 0.8293,
+   "seconds": 0.4
+  }
+ },
+ "phc/hail": {
+  "1": {
+   "region": "hail",
+   "service": "phc",
+   "standard_min": 15,
+   "k": 1,
+   "uncovered_visits": 851315,
+   "uncovered_population": 365847,
+   "candidates": 350,
+   "greedy_visits": 83841,
+   "robust": {
+    "scenarios": 24,
+    "expected_visits_nominal_plan": 81051,
+    "expected_visits_robust_plan": 82133,
+    "p05_visits_nominal_plan": 72618,
+    "p05_visits_robust_plan": 73528,
+    "mean_regret_nominal": 0.0163,
+    "mean_regret_robust": 0.0028,
+    "max_regret_robust": 0.0339
+   },
+   "sites": [
+    {
+     "rank": 1,
+     "lon": 40.9598,
+     "lat": 28.0079,
+     "governorate": "Hail",
+     "added_visits": 83394,
+     "added_population": 37811,
+     "selection_frequency": 0.833,
+     "in_nominal_plan": false
+    }
+   ],
+   "robust_visits_nominal_scenario": 83394,
+   "share_of_uncovered_closed": 0.098,
+   "seconds": 0.1
+  },
+  "3": {
+   "region": "hail",
+   "service": "phc",
+   "standard_min": 15,
+   "k": 3,
+   "uncovered_visits": 851315,
+   "uncovered_population": 365847,
+   "candidates": 350,
+   "greedy_visits": 226506,
+   "robust": {
+    "scenarios": 24,
+    "expected_visits_nominal_plan": 206713,
+    "expected_visits_robust_plan": 214424,
+    "p05_visits_nominal_plan": 178229,
+    "p05_visits_robust_plan": 197461,
+    "mean_regret_nominal": 0.0576,
+    "mean_regret_robust": 0.0203,
+    "max_regret_robust": 0.1002
+   },
+   "sites": [
+    {
+     "rank": 1,
+     "lon": 40.9598,
+     "lat": 28.0079,
+     "governorate": "Hail",
+     "added_visits": 83394,
+     "added_population": 37811,
+     "selection_frequency": 0.917,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 2,
+     "lon": 41.5914,
+     "lat": 27.4071,
+     "governorate": "Hail",
+     "added_visits": 74760,
+     "added_population": 33896,
+     "selection_frequency": 1.0,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 3,
+     "lon": 40.8099,
+     "lat": 25.9945,
+     "governorate": "Al Hait",
+     "added_visits": 55336,
+     "added_population": 21890,
+     "selection_frequency": 0.0,
+     "in_nominal_plan": false
+    }
+   ],
+   "robust_visits_nominal_scenario": 213490,
+   "share_of_uncovered_closed": 0.2508,
+   "seconds": 0.1
+  },
+  "5": {
+   "region": "hail",
+   "service": "phc",
+   "standard_min": 15,
+   "k": 5,
+   "uncovered_visits": 851315,
+   "uncovered_population": 365847,
+   "candidates": 350,
+   "greedy_visits": 333328,
+   "exact_visits": 333328,
+   "exact_status": "Optimal",
+   "greedy_gap": 0.0,
+   "robust": {
+    "scenarios": 24,
+    "expected_visits_nominal_plan": 314726,
+    "expected_visits_robust_plan": 315808,
+    "p05_visits_nominal_plan": 281188,
+    "p05_visits_robust_plan": 284624,
+    "mean_regret_nominal": 0.0162,
+    "mean_regret_robust": 0.0126,
+    "max_regret_robust": 0.0388
+   },
+   "sites": [
+    {
+     "rank": 1,
+     "lon": 40.9598,
+     "lat": 28.0079,
+     "governorate": "Hail",
+     "added_visits": 83394,
+     "added_population": 37811,
+     "selection_frequency": 0.917,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 2,
+     "lon": 41.5914,
+     "lat": 27.4071,
+     "governorate": "Hail",
+     "added_visits": 74760,
+     "added_population": 33896,
+     "selection_frequency": 1.0,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 3,
+     "lon": 40.8099,
+     "lat": 25.9945,
+     "governorate": "Al Hait",
+     "added_visits": 55336,
+     "added_population": 21890,
+     "selection_frequency": 0.042,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 4,
+     "lon": 40.4776,
+     "lat": 26.0146,
+     "governorate": "Al Hait",
+     "added_visits": 51487,
+     "added_population": 20368,
+     "selection_frequency": 0.25,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 5,
+     "lon": 42.2514,
+     "lat": 27.9478,
+     "governorate": "Baqa",
+     "added_visits": 67905,
+     "added_population": 30349,
+     "selection_frequency": 0.542,
+     "in_nominal_plan": true
+    }
+   ],
+   "robust_visits_nominal_scenario": 332882,
+   "share_of_uncovered_closed": 0.391,
+   "seconds": 0.6
+  },
+  "10": {
+   "region": "hail",
+   "service": "phc",
+   "standard_min": 15,
+   "k": 10,
+   "uncovered_visits": 851315,
+   "uncovered_population": 365847,
+   "candidates": 350,
+   "greedy_visits": 495443,
+   "exact_visits": 495443,
+   "exact_status": "Optimal",
+   "greedy_gap": 0.0,
+   "robust": {
+    "scenarios": 24,
+    "expected_visits_nominal_plan": 448441,
+    "expected_visits_robust_plan": 463836,
+    "p05_visits_nominal_plan": 379673,
+    "p05_visits_robust_plan": 424934,
+    "mean_regret_nominal": 0.0586,
+    "mean_regret_robust": 0.024,
+    "max_regret_robust": 0.0432
+   },
+   "sites": [
+    {
+     "rank": 1,
+     "lon": 40.9598,
+     "lat": 28.0079,
+     "governorate": "Hail",
+     "added_visits": 83394,
+     "added_population": 37811,
+     "selection_frequency": 0.917,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 2,
+     "lon": 41.5914,
+     "lat": 27.4071,
+     "governorate": "Hail",
+     "added_visits": 74760,
+     "added_population": 33896,
+     "selection_frequency": 1.0,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 3,
+     "lon": 40.8099,
+     "lat": 25.9945,
+     "governorate": "Al Hait",
+     "added_visits": 55336,
+     "added_population": 21890,
+     "selection_frequency": 0.042,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 4,
+     "lon": 40.4776,
+     "lat": 26.0146,
+     "governorate": "Al Hait",
+     "added_visits": 51487,
+     "added_population": 20368,
+     "selection_frequency": 0.25,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 5,
+     "lon": 42.2514,
+     "lat": 27.9478,
+     "governorate": "Baqa",
+     "added_visits": 67905,
+     "added_population": 30349,
+     "selection_frequency": 0.542,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 6,
+     "lon": 41.8084,
+     "lat": 27.4686,
+     "governorate": "Hail",
+     "added_visits": 42897,
+     "added_population": 19448,
+     "selection_frequency": 0.542,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 7,
+     "lon": 40.3281,
+     "lat": 26.863,
+     "governorate": "Ash Shamli",
+     "added_visits": 37739,
+     "added_population": 15679,
+     "selection_frequency": 0.542,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 8,
+     "lon": 42.401,
+     "lat": 27.9105,
+     "governorate": "Baqa",
+     "added_visits": 12222,
+     "added_population": 5462,
+     "selection_frequency": 0.083,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 9,
+     "lon": 42.4653,
+     "lat": 27.1648,
+     "governorate": "Ash Shinan",
+     "added_visits": 22903,
+     "added_population": 10362,
+     "selection_frequency": 0.333,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 10,
+     "lon": 41.6154,
+     "lat": 27.7055,
+     "governorate": "Hail",
+     "added_visits": 28536,
+     "added_population": 12938,
+     "selection_frequency": 0.333,
+     "in_nominal_plan": false
+    }
+   ],
+   "robust_visits_nominal_scenario": 477178,
+   "share_of_uncovered_closed": 0.5605,
+   "seconds": 0.3
+  }
+ },
+ "phc/northern": {
+  "1": {
+   "region": "northern",
+   "service": "phc",
+   "standard_min": 15,
+   "k": 1,
+   "uncovered_visits": 796200,
+   "uncovered_population": 346189,
+   "candidates": 309,
+   "greedy_visits": 423988,
+   "robust": {
+    "scenarios": 24,
+    "expected_visits_nominal_plan": 419931,
+    "expected_visits_robust_plan": 430710,
+    "p05_visits_nominal_plan": 347972,
+    "p05_visits_robust_plan": 382563,
+    "mean_regret_nominal": 0.0355,
+    "mean_regret_robust": 0.0088,
+    "max_regret_robust": 0.0312
+   },
+   "sites": [
+    {
+     "rank": 1,
+     "lon": 41.0258,
+     "lat": 30.9748,
+     "governorate": "Arar",
+     "added_visits": 411526,
+     "added_population": 179207,
+     "selection_frequency": 0.333,
+     "in_nominal_plan": false
+    }
+   ],
+   "robust_visits_nominal_scenario": 411526,
+   "share_of_uncovered_closed": 0.5169,
+   "seconds": 0.0
+  },
+  "3": {
+   "region": "northern",
+   "service": "phc",
+   "standard_min": 15,
+   "k": 3,
+   "uncovered_visits": 796200,
+   "uncovered_population": 346189,
+   "candidates": 309,
+   "greedy_visits": 574799,
+   "robust": {
+    "scenarios": 24,
+    "expected_visits_nominal_plan": 570820,
+    "expected_visits_robust_plan": 584592,
+    "p05_visits_nominal_plan": 487840,
+    "p05_visits_robust_plan": 527591,
+    "mean_regret_nominal": 0.0321,
+    "mean_regret_robust": 0.0075,
+    "max_regret_robust": 0.0262
+   },
+   "sites": [
+    {
+     "rank": 1,
+     "lon": 41.0258,
+     "lat": 30.9748,
+     "governorate": "Arar",
+     "added_visits": 411526,
+     "added_population": 179207,
+     "selection_frequency": 0.333,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 2,
+     "lon": 43.5721,
+     "lat": 29.5972,
+     "governorate": "Rafha",
+     "added_visits": 107821,
+     "added_population": 45330,
+     "selection_frequency": 0.417,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 3,
+     "lon": 42.232,
+     "lat": 30.3694,
+     "governorate": "Al Uwayqilah",
+     "added_visits": 40263,
+     "added_population": 17013,
+     "selection_frequency": 1.0,
+     "in_nominal_plan": true
+    }
+   ],
+   "robust_visits_nominal_scenario": 559609,
+   "share_of_uncovered_closed": 0.7028,
+   "seconds": 0.1
+  },
+  "5": {
+   "region": "northern",
+   "service": "phc",
+   "standard_min": 15,
+   "k": 5,
+   "uncovered_visits": 796200,
+   "uncovered_population": 346189,
+   "candidates": 309,
+   "greedy_visits": 620472,
+   "exact_visits": 624419,
+   "exact_status": "Optimal",
+   "greedy_gap": 0.0063,
+   "robust": {
+    "scenarios": 24,
+    "expected_visits_nominal_plan": 611959,
+    "expected_visits_robust_plan": 630969,
+    "p05_visits_nominal_plan": 520860,
+    "p05_visits_robust_plan": 567236,
+    "mean_regret_nominal": 0.035,
+    "mean_regret_robust": 0.0039,
+    "max_regret_robust": 0.0147
+   },
+   "sites": [
+    {
+     "rank": 1,
+     "lon": 41.0258,
+     "lat": 30.9748,
+     "governorate": "Arar",
+     "added_visits": 411526,
+     "added_population": 179207,
+     "selection_frequency": 0.333,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 2,
+     "lon": 43.5721,
+     "lat": 29.5972,
+     "governorate": "Rafha",
+     "added_visits": 107821,
+     "added_population": 45330,
+     "selection_frequency": 0.417,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 3,
+     "lon": 42.232,
+     "lat": 30.3694,
+     "governorate": "Al Uwayqilah",
+     "added_visits": 40263,
+     "added_population": 17013,
+     "selection_frequency": 1.0,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 4,
+     "lon": 38.6549,
+     "lat": 31.6937,
+     "governorate": "Turayf",
+     "added_visits": 29891,
+     "added_population": 13491,
+     "selection_frequency": 0.708,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 5,
+     "lon": 41.1354,
+     "lat": 30.8946,
+     "governorate": "Arar",
+     "added_visits": 23651,
+     "added_population": 10299,
+     "selection_frequency": 0.042,
+     "in_nominal_plan": false
+    }
+   ],
+   "robust_visits_nominal_scenario": 613150,
+   "share_of_uncovered_closed": 0.7701,
+   "seconds": 0.6
+  },
+  "10": {
+   "region": "northern",
+   "service": "phc",
+   "standard_min": 15,
+   "k": 10,
+   "uncovered_visits": 796200,
+   "uncovered_population": 346189,
+   "candidates": 309,
+   "greedy_visits": 669402,
+   "exact_visits": 676124,
+   "exact_status": "Optimal",
+   "greedy_gap": 0.0099,
+   "robust": {
+    "scenarios": 24,
+    "expected_visits_nominal_plan": 670865,
+    "expected_visits_robust_plan": 688134,
+    "p05_visits_nominal_plan": 593875,
+    "p05_visits_robust_plan": 619898,
+    "mean_regret_nominal": 0.0259,
+    "mean_regret_robust": 0.0002,
+    "max_regret_robust": 0.0062
+   },
+   "sites": [
+    {
+     "rank": 1,
+     "lon": 41.0258,
+     "lat": 30.9748,
+     "governorate": "Arar",
+     "added_visits": 411526,
+     "added_population": 179207,
+     "selection_frequency": 0.333,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 2,
+     "lon": 43.5721,
+     "lat": 29.5972,
+     "governorate": "Rafha",
+     "added_visits": 107821,
+     "added_population": 45330,
+     "selection_frequency": 0.417,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 3,
+     "lon": 42.232,
+     "lat": 30.3694,
+     "governorate": "Al Uwayqilah",
+     "added_visits": 40263,
+     "added_population": 17013,
+     "selection_frequency": 1.0,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 4,
+     "lon": 38.6549,
+     "lat": 31.6937,
+     "governorate": "Turayf",
+     "added_visits": 29891,
+     "added_population": 13491,
+     "selection_frequency": 0.708,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 5,
+     "lon": 41.1354,
+     "lat": 30.8946,
+     "governorate": "Arar",
+     "added_visits": 23651,
+     "added_population": 10299,
+     "selection_frequency": 0.458,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 6,
+     "lon": 44.7254,
+     "lat": 28.8968,
+     "governorate": "Rafha",
+     "added_visits": 15782,
+     "added_population": 6635,
+     "selection_frequency": 0.125,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 7,
+     "lon": 43.1341,
+     "lat": 29.8446,
+     "governorate": "Rafha",
+     "added_visits": 16120,
+     "added_population": 6777,
+     "selection_frequency": 0.25,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 8,
+     "lon": 40.8854,
+     "lat": 31.0346,
+     "governorate": "Arar",
+     "added_visits": 10248,
+     "added_population": 4463,
+     "selection_frequency": 0.417,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 9,
+     "lon": 39.922,
+     "lat": 31.4887,
+     "governorate": "Arar",
+     "added_visits": 8128,
+     "added_population": 3540,
+     "selection_frequency": 1.0,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 10,
+     "lon": 38.6845,
+     "lat": 31.4232,
+     "governorate": "Turayf",
+     "added_visits": 8331,
+     "added_population": 3760,
+     "selection_frequency": 0.792,
+     "in_nominal_plan": true
+    }
+   ],
+   "robust_visits_nominal_scenario": 671759,
+   "share_of_uncovered_closed": 0.8437,
+   "seconds": 0.3
+  }
+ },
+ "phc/jazan": {
+  "1": {
+   "region": "jazan",
+   "service": "phc",
+   "standard_min": 15,
+   "k": 1,
+   "uncovered_visits": 234996,
+   "uncovered_population": 101109,
+   "candidates": 156,
+   "greedy_visits": 43482,
+   "robust": {
+    "scenarios": 24,
+    "expected_visits_nominal_plan": 37868,
+    "expected_visits_robust_plan": 37868,
+    "p05_visits_nominal_plan": 29893,
+    "p05_visits_robust_plan": 29893,
+    "mean_regret_nominal": 0.0016,
+    "mean_regret_robust": 0.0016,
+    "max_regret_robust": 0.0386
+   },
+   "sites": [
+    {
+     "rank": 1,
+     "lon": 42.3801,
+     "lat": 17.3346,
+     "governorate": "Baysh",
+     "added_visits": 43482,
+     "added_population": 19396,
+     "selection_frequency": 0.958,
+     "in_nominal_plan": true
+    }
+   ],
+   "robust_visits_nominal_scenario": 43482,
+   "share_of_uncovered_closed": 0.185,
+   "seconds": 0.0
+  },
+  "3": {
+   "region": "jazan",
+   "service": "phc",
+   "standard_min": 15,
+   "k": 3,
+   "uncovered_visits": 234996,
+   "uncovered_population": 101109,
+   "candidates": 156,
+   "greedy_visits": 96898,
+   "robust": {
+    "scenarios": 24,
+    "expected_visits_nominal_plan": 87014,
+    "expected_visits_robust_plan": 87236,
+    "p05_visits_nominal_plan": 71720,
+    "p05_visits_robust_plan": 72220,
+    "mean_regret_nominal": 0.0145,
+    "mean_regret_robust": 0.0106,
+    "max_regret_robust": 0.0419
+   },
+   "sites": [
+    {
+     "rank": 1,
+     "lon": 42.3801,
+     "lat": 17.3346,
+     "governorate": "Baysh",
+     "added_visits": 43482,
+     "added_population": 19396,
+     "selection_frequency": 0.958,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 2,
+     "lon": 42.3654,
+     "lat": 17.8246,
+     "governorate": "Jazan",
+     "added_visits": 32487,
+     "added_population": 14375,
+     "selection_frequency": 0.625,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 3,
+     "lon": 42.374,
+     "lat": 17.2852,
+     "governorate": "Baysh",
+     "added_visits": 18505,
+     "added_population": 8255,
+     "selection_frequency": 0.667,
+     "in_nominal_plan": true
+    }
+   ],
+   "robust_visits_nominal_scenario": 94474,
+   "share_of_uncovered_closed": 0.402,
+   "seconds": 0.0
+  },
+  "5": {
+   "region": "jazan",
+   "service": "phc",
+   "standard_min": 15,
+   "k": 5,
+   "uncovered_visits": 234996,
+   "uncovered_population": 101109,
+   "candidates": 156,
+   "greedy_visits": 115680,
+   "exact_visits": 115680,
+   "exact_status": "Optimal",
+   "greedy_gap": 0.0,
+   "robust": {
+    "scenarios": 24,
+    "expected_visits_nominal_plan": 101030,
+    "expected_visits_robust_plan": 105165,
+    "p05_visits_nominal_plan": 80847,
+    "p05_visits_robust_plan": 88311,
+    "mean_regret_nominal": 0.054,
+    "mean_regret_robust": 0.0117,
+    "max_regret_robust": 0.0631
+   },
+   "sites": [
+    {
+     "rank": 1,
+     "lon": 42.3801,
+     "lat": 17.3346,
+     "governorate": "Baysh",
+     "added_visits": 43482,
+     "added_population": 19396,
+     "selection_frequency": 0.958,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 2,
+     "lon": 42.3654,
+     "lat": 17.8246,
+     "governorate": "Jazan",
+     "added_visits": 32487,
+     "added_population": 14375,
+     "selection_frequency": 0.625,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 3,
+     "lon": 42.374,
+     "lat": 17.2852,
+     "governorate": "Baysh",
+     "added_visits": 18505,
+     "added_population": 8255,
+     "selection_frequency": 0.667,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 4,
+     "lon": 43.0054,
+     "lat": 17.5446,
+     "governorate": "Harub",
+     "added_visits": 11527,
+     "added_population": 4523,
+     "selection_frequency": 1.0,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 5,
+     "lon": 42.126,
+     "lat": 17.6328,
+     "governorate": "Ad Darb",
+     "added_visits": 7035,
+     "added_population": 3000,
+     "selection_frequency": 0.75,
+     "in_nominal_plan": false
+    }
+   ],
+   "robust_visits_nominal_scenario": 113036,
+   "share_of_uncovered_closed": 0.481,
+   "seconds": 0.5
+  },
+  "10": {
+   "region": "jazan",
+   "service": "phc",
+   "standard_min": 15,
+   "k": 10,
+   "uncovered_visits": 234996,
+   "uncovered_population": 101109,
+   "candidates": 156,
+   "greedy_visits": 133430,
+   "exact_visits": 133430,
+   "exact_status": "Optimal",
+   "greedy_gap": 0.0,
+   "robust": {
+    "scenarios": 24,
+    "expected_visits_nominal_plan": 117477,
+    "expected_visits_robust_plan": 123421,
+    "p05_visits_nominal_plan": 94435,
+    "p05_visits_robust_plan": 106135,
+    "mean_regret_nominal": 0.0768,
+    "mean_regret_robust": 0.0267,
+    "max_regret_robust": 0.0651
+   },
+   "sites": [
+    {
+     "rank": 1,
+     "lon": 42.3801,
+     "lat": 17.3346,
+     "governorate": "Baysh",
+     "added_visits": 43482,
+     "added_population": 19396,
+     "selection_frequency": 0.958,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 2,
+     "lon": 42.3654,
+     "lat": 17.8246,
+     "governorate": "Jazan",
+     "added_visits": 32487,
+     "added_population": 14375,
+     "selection_frequency": 0.625,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 3,
+     "lon": 42.374,
+     "lat": 17.2852,
+     "governorate": "Baysh",
+     "added_visits": 18505,
+     "added_population": 8255,
+     "selection_frequency": 0.667,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 4,
+     "lon": 43.0054,
+     "lat": 17.5446,
+     "governorate": "Harub",
+     "added_visits": 11527,
+     "added_population": 4523,
+     "selection_frequency": 1.0,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 5,
+     "lon": 42.126,
+     "lat": 17.6328,
+     "governorate": "Ad Darb",
+     "added_visits": 7035,
+     "added_population": 3000,
+     "selection_frequency": 0.875,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 6,
+     "lon": 42.3426,
+     "lat": 17.7189,
+     "governorate": "Ad Darb",
+     "added_visits": 3119,
+     "added_population": 1355,
+     "selection_frequency": 0.083,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 7,
+     "lon": 42.4034,
+     "lat": 17.2846,
+     "governorate": "Baysh",
+     "added_visits": 0,
+     "added_population": 0,
+     "selection_frequency": 0.583,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 8,
+     "lon": 42.5454,
+     "lat": 16.8946,
+     "governorate": "Jazan",
+     "added_visits": 7255,
+     "added_population": 3439,
+     "selection_frequency": 0.458,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 9,
+     "lon": 42.3354,
+     "lat": 17.3646,
+     "governorate": "Baysh",
+     "added_visits": 1314,
+     "added_population": 586,
+     "selection_frequency": 0.708,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 10,
+     "lon": 42.2827,
+     "lat": 17.5292,
+     "governorate": "Ad Darb",
+     "added_visits": 3093,
+     "added_population": 1319,
+     "selection_frequency": 0.833,
+     "in_nominal_plan": true
+    }
+   ],
+   "robust_visits_nominal_scenario": 127817,
+   "share_of_uncovered_closed": 0.5439,
+   "seconds": 0.1
+  }
+ },
+ "phc/najran": {
+  "1": {
+   "region": "najran",
+   "service": "phc",
+   "standard_min": 15,
+   "k": 1,
+   "uncovered_visits": 1313625,
+   "uncovered_population": 587579,
+   "candidates": 350,
+   "greedy_visits": 522588,
+   "robust": {
+    "scenarios": 24,
+    "expected_visits_nominal_plan": 377168,
+    "expected_visits_robust_plan": 377168,
+    "p05_visits_nominal_plan": 295383,
+    "p05_visits_robust_plan": 295383,
+    "mean_regret_nominal": 0.0064,
+    "mean_regret_robust": 0.0064,
+    "max_regret_robust": 0.0516
+   },
+   "sites": [
+    {
+     "rank": 1,
+     "lon": 44.2061,
+     "lat": 17.5328,
+     "governorate": "Najran",
+     "added_visits": 522588,
+     "added_population": 237347,
+     "selection_frequency": 0.708,
+     "in_nominal_plan": true
+    }
+   ],
+   "robust_visits_nominal_scenario": 522588,
+   "share_of_uncovered_closed": 0.3978,
+   "seconds": 0.0
+  },
+  "3": {
+   "region": "najran",
+   "service": "phc",
+   "standard_min": 15,
+   "k": 3,
+   "uncovered_visits": 1313625,
+   "uncovered_population": 587579,
+   "candidates": 350,
+   "greedy_visits": 884647,
+   "robust": {
+    "scenarios": 24,
+    "expected_visits_nominal_plan": 762022,
+    "expected_visits_robust_plan": 762022,
+    "p05_visits_nominal_plan": 690172,
+    "p05_visits_robust_plan": 690172,
+    "mean_regret_nominal": 0.0046,
+    "mean_regret_robust": 0.0046,
+    "max_regret_robust": 0.0422
+   },
+   "sites": [
+    {
+     "rank": 1,
+     "lon": 44.2061,
+     "lat": 17.5328,
+     "governorate": "Najran",
+     "added_visits": 522588,
+     "added_population": 237347,
+     "selection_frequency": 0.708,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 2,
+     "lon": 44.1155,
+     "lat": 17.4754,
+     "governorate": "Najran",
+     "added_visits": 178442,
+     "added_population": 81044,
+     "selection_frequency": 0.708,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 3,
+     "lon": 47.1151,
+     "lat": 17.4816,
+     "governorate": "Sharurah",
+     "added_visits": 183616,
+     "added_population": 80913,
+     "selection_frequency": 0.5,
+     "in_nominal_plan": true
+    }
+   ],
+   "robust_visits_nominal_scenario": 884647,
+   "share_of_uncovered_closed": 0.6734,
+   "seconds": 0.1
+  },
+  "5": {
+   "region": "najran",
+   "service": "phc",
+   "standard_min": 15,
+   "k": 5,
+   "uncovered_visits": 1313625,
+   "uncovered_population": 587579,
+   "candidates": 350,
+   "greedy_visits": 1008659,
+   "exact_visits": 1024889,
+   "exact_status": "Optimal",
+   "greedy_gap": 0.0158,
+   "robust": {
+    "scenarios": 24,
+    "expected_visits_nominal_plan": 924070,
+    "expected_visits_robust_plan": 945194,
+    "p05_visits_nominal_plan": 851548,
+    "p05_visits_robust_plan": 879120,
+    "mean_regret_nominal": 0.0235,
+    "mean_regret_robust": 0.0004,
+    "max_regret_robust": 0.013
+   },
+   "sites": [
+    {
+     "rank": 1,
+     "lon": 44.2061,
+     "lat": 17.5328,
+     "governorate": "Najran",
+     "added_visits": 522588,
+     "added_population": 237347,
+     "selection_frequency": 0.708,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 2,
+     "lon": 44.1155,
+     "lat": 17.4754,
+     "governorate": "Najran",
+     "added_visits": 178442,
+     "added_population": 81044,
+     "selection_frequency": 0.792,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 3,
+     "lon": 47.1151,
+     "lat": 17.4816,
+     "governorate": "Sharurah",
+     "added_visits": 183616,
+     "added_population": 80913,
+     "selection_frequency": 0.5,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 4,
+     "lon": 44.3267,
+     "lat": 17.5672,
+     "governorate": "Najran",
+     "added_visits": 86255,
+     "added_population": 39086,
+     "selection_frequency": 0.583,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 5,
+     "lon": 44.2341,
+     "lat": 17.5034,
+     "governorate": "Najran",
+     "added_visits": 24576,
+     "added_population": 11162,
+     "selection_frequency": 0.583,
+     "in_nominal_plan": false
+    }
+   ],
+   "robust_visits_nominal_scenario": 995478,
+   "share_of_uncovered_closed": 0.7578,
+   "seconds": 0.3
+  },
+  "10": {
+   "region": "najran",
+   "service": "phc",
+   "standard_min": 15,
+   "k": 10,
+   "uncovered_visits": 1313625,
+   "uncovered_population": 587579,
+   "candidates": 350,
+   "greedy_visits": 1135640,
+   "exact_visits": 1147820,
+   "exact_status": "Optimal",
+   "greedy_gap": 0.0106,
+   "robust": {
+    "scenarios": 24,
+    "expected_visits_nominal_plan": 1080324,
+    "expected_visits_robust_plan": 1093377,
+    "p05_visits_nominal_plan": 1007850,
+    "p05_visits_robust_plan": 1031279,
+    "mean_regret_nominal": 0.0165,
+    "mean_regret_robust": 0.0043,
+    "max_regret_robust": 0.0199
+   },
+   "sites": [
+    {
+     "rank": 1,
+     "lon": 44.2061,
+     "lat": 17.5328,
+     "governorate": "Najran",
+     "added_visits": 522588,
+     "added_population": 237347,
+     "selection_frequency": 0.75,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 2,
+     "lon": 44.1155,
+     "lat": 17.4754,
+     "governorate": "Najran",
+     "added_visits": 178442,
+     "added_population": 81044,
+     "selection_frequency": 0.792,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 3,
+     "lon": 47.1151,
+     "lat": 17.4816,
+     "governorate": "Sharurah",
+     "added_visits": 183616,
+     "added_population": 80913,
+     "selection_frequency": 0.5,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 4,
+     "lon": 44.3267,
+     "lat": 17.5672,
+     "governorate": "Najran",
+     "added_visits": 86255,
+     "added_population": 39086,
+     "selection_frequency": 0.583,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 5,
+     "lon": 44.2341,
+     "lat": 17.5034,
+     "governorate": "Najran",
+     "added_visits": 24576,
+     "added_population": 11162,
+     "selection_frequency": 0.958,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 6,
+     "lon": 44.0859,
+     "lat": 17.5883,
+     "governorate": "Najran",
+     "added_visits": 37757,
+     "added_population": 17148,
+     "selection_frequency": 0.875,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 7,
+     "lon": 44.4745,
+     "lat": 17.6188,
+     "governorate": "Najran",
+     "added_visits": 29354,
+     "added_population": 13332,
+     "selection_frequency": 0.458,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 8,
+     "lon": 44.2074,
+     "lat": 18.5292,
+     "governorate": "Yadamah",
+     "added_visits": 25228,
+     "added_population": 10266,
+     "selection_frequency": 0.667,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 9,
+     "lon": 43.9985,
+     "lat": 17.8091,
+     "governorate": "Hubuna",
+     "added_visits": 22456,
+     "added_population": 9752,
+     "selection_frequency": 0.75,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 10,
+     "lon": 44.0612,
+     "lat": 17.4432,
+     "governorate": "Najran",
+     "added_visits": 4637,
+     "added_population": 2106,
+     "selection_frequency": 0.583,
+     "in_nominal_plan": false
+    }
+   ],
+   "robust_visits_nominal_scenario": 1114911,
+   "share_of_uncovered_closed": 0.8487,
+   "seconds": 0.3
+  }
+ },
+ "phc/bahah": {
+  "1": {
+   "region": "bahah",
+   "service": "phc",
+   "standard_min": 15,
+   "k": 1,
+   "uncovered_visits": 698703,
+   "uncovered_population": 298977,
+   "candidates": 332,
+   "greedy_visits": 181748,
+   "robust": {
+    "scenarios": 24,
+    "expected_visits_nominal_plan": 161122,
+    "expected_visits_robust_plan": 163003,
+    "p05_visits_nominal_plan": 134988,
+    "p05_visits_robust_plan": 141478,
+    "mean_regret_nominal": 0.0284,
+    "mean_regret_robust": 0.0153,
+    "max_regret_robust": 0.0448
+   },
+   "sites": [
+    {
+     "rank": 1,
+     "lon": 41.4493,
+     "lat": 20.0516,
+     "governorate": "Al Bahah",
+     "added_visits": 174352,
+     "added_population": 80999,
+     "selection_frequency": 0.375,
+     "in_nominal_plan": false
+    }
+   ],
+   "robust_visits_nominal_scenario": 174352,
+   "share_of_uncovered_closed": 0.2495,
+   "seconds": 0.0
+  },
+  "3": {
+   "region": "bahah",
+   "service": "phc",
+   "standard_min": 15,
+   "k": 3,
+   "uncovered_visits": 698703,
+   "uncovered_population": 298977,
+   "candidates": 332,
+   "greedy_visits": 372174,
+   "robust": {
+    "scenarios": 24,
+    "expected_visits_nominal_plan": 324828,
+    "expected_visits_robust_plan": 326709,
+    "p05_visits_nominal_plan": 278438,
+    "p05_visits_robust_plan": 285076,
+    "mean_regret_nominal": 0.0182,
+    "mean_regret_robust": 0.0114,
+    "max_regret_robust": 0.0538
+   },
+   "sites": [
+    {
+     "rank": 1,
+     "lon": 41.4493,
+     "lat": 20.0516,
+     "governorate": "Al Bahah",
+     "added_visits": 174352,
+     "added_population": 80999,
+     "selection_frequency": 0.375,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 2,
+     "lon": 41.4372,
+     "lat": 19.7524,
+     "governorate": "Al Mukhwah",
+     "added_visits": 101624,
+     "added_population": 41540,
+     "selection_frequency": 0.875,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 3,
+     "lon": 41.655,
+     "lat": 19.8413,
+     "governorate": "Biljurashi",
+     "added_visits": 88801,
+     "added_population": 39095,
+     "selection_frequency": 0.708,
+     "in_nominal_plan": true
+    }
+   ],
+   "robust_visits_nominal_scenario": 364777,
+   "share_of_uncovered_closed": 0.5221,
+   "seconds": 0.1
+  },
+  "5": {
+   "region": "bahah",
+   "service": "phc",
+   "standard_min": 15,
+   "k": 5,
+   "uncovered_visits": 698703,
+   "uncovered_population": 298977,
+   "candidates": 332,
+   "greedy_visits": 490374,
+   "exact_visits": 490374,
+   "exact_status": "Optimal",
+   "greedy_gap": 0.0,
+   "robust": {
+    "scenarios": 24,
+    "expected_visits_nominal_plan": 422388,
+    "expected_visits_robust_plan": 436787,
+    "p05_visits_nominal_plan": 355648,
+    "p05_visits_robust_plan": 386855,
+    "mean_regret_nominal": 0.0454,
+    "mean_regret_robust": 0.0097,
+    "max_regret_robust": 0.0287
+   },
+   "sites": [
+    {
+     "rank": 1,
+     "lon": 41.4493,
+     "lat": 20.0516,
+     "governorate": "Al Bahah",
+     "added_visits": 174352,
+     "added_population": 80999,
+     "selection_frequency": 0.375,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 2,
+     "lon": 41.4372,
+     "lat": 19.7524,
+     "governorate": "Al Mukhwah",
+     "added_visits": 101624,
+     "added_population": 41540,
+     "selection_frequency": 0.875,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 3,
+     "lon": 41.655,
+     "lat": 19.8413,
+     "governorate": "Biljurashi",
+     "added_visits": 88801,
+     "added_population": 39095,
+     "selection_frequency": 0.792,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 4,
+     "lon": 41.6552,
+     "lat": 20.2425,
+     "governorate": "Al Aqiq",
+     "added_visits": 63087,
+     "added_population": 26131,
+     "selection_frequency": 0.625,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 5,
+     "lon": 41.2742,
+     "lat": 19.9146,
+     "governorate": "Qilwah",
+     "added_visits": 49584,
+     "added_population": 20166,
+     "selection_frequency": 0.375,
+     "in_nominal_plan": false
+    }
+   ],
+   "robust_visits_nominal_scenario": 477448,
+   "share_of_uncovered_closed": 0.6833,
+   "seconds": 0.8
+  },
+  "10": {
+   "region": "bahah",
+   "service": "phc",
+   "standard_min": 15,
+   "k": 10,
+   "uncovered_visits": 698703,
+   "uncovered_population": 298977,
+   "candidates": 332,
+   "greedy_visits": 593306,
+   "exact_visits": 597663,
+   "exact_status": "Optimal",
+   "greedy_gap": 0.0073,
+   "robust": {
+    "scenarios": 24,
+    "expected_visits_nominal_plan": 523563,
+    "expected_visits_robust_plan": 543972,
+    "p05_visits_nominal_plan": 442638,
+    "p05_visits_robust_plan": 493382,
+    "mean_regret_nominal": 0.0524,
+    "mean_regret_robust": 0.0129,
+    "max_regret_robust": 0.0283
+   },
+   "sites": [
+    {
+     "rank": 1,
+     "lon": 41.4493,
+     "lat": 20.0516,
+     "governorate": "Al Bahah",
+     "added_visits": 174352,
+     "added_population": 80999,
+     "selection_frequency": 0.375,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 2,
+     "lon": 41.4372,
+     "lat": 19.7524,
+     "governorate": "Al Mukhwah",
+     "added_visits": 101624,
+     "added_population": 41540,
+     "selection_frequency": 0.875,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 3,
+     "lon": 41.655,
+     "lat": 19.8413,
+     "governorate": "Biljurashi",
+     "added_visits": 88801,
+     "added_population": 39095,
+     "selection_frequency": 0.792,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 4,
+     "lon": 41.6552,
+     "lat": 20.2425,
+     "governorate": "Al Aqiq",
+     "added_visits": 63087,
+     "added_population": 26131,
+     "selection_frequency": 0.625,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 5,
+     "lon": 41.2742,
+     "lat": 19.9146,
+     "governorate": "Qilwah",
+     "added_visits": 49584,
+     "added_population": 20166,
+     "selection_frequency": 0.375,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 6,
+     "lon": 41.5679,
+     "lat": 19.9046,
+     "governorate": "Biljurashi",
+     "added_visits": 21895,
+     "added_population": 9731,
+     "selection_frequency": 0.333,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 7,
+     "lon": 41.2452,
+     "lat": 20.1846,
+     "governorate": "Al Mandaq",
+     "added_visits": 27983,
+     "added_population": 11636,
+     "selection_frequency": 1.0,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 8,
+     "lon": 41.0777,
+     "lat": 20.2013,
+     "governorate": "Al Hajrah",
+     "added_visits": 20370,
+     "added_population": 7993,
+     "selection_frequency": 0.583,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 9,
+     "lon": 41.359,
+     "lat": 20.2325,
+     "governorate": "Al Qara",
+     "added_visits": 20914,
+     "added_population": 8479,
+     "selection_frequency": 0.542,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 10,
+     "lon": 41.5345,
+     "lat": 19.9877,
+     "governorate": "Al Bahah",
+     "added_visits": 12632,
+     "added_population": 5405,
+     "selection_frequency": 0.625,
+     "in_nominal_plan": true
+    }
+   ],
+   "robust_visits_nominal_scenario": 581241,
+   "share_of_uncovered_closed": 0.8319,
+   "seconds": 0.3
+  }
+ },
+ "phc/jawf": {
+  "1": {
+   "region": "jawf",
+   "service": "phc",
+   "standard_min": 15,
+   "k": 1,
+   "uncovered_visits": 892089,
+   "uncovered_population": 379750,
+   "candidates": 265,
+   "greedy_visits": 284536,
+   "robust": {
+    "scenarios": 24,
+    "expected_visits_nominal_plan": 266442,
+    "expected_visits_robust_plan": 266701,
+    "p05_visits_nominal_plan": 219488,
+    "p05_visits_robust_plan": 232653,
+    "mean_regret_nominal": 0.0219,
+    "mean_regret_robust": 0.0179,
+    "max_regret_robust": 0.0521
+   },
+   "sites": [
+    {
+     "rank": 1,
+     "lon": 37.3899,
+     "lat": 31.3372,
+     "governorate": "Al Qurayyat",
+     "added_visits": 275500,
+     "added_population": 117451,
+     "selection_frequency": 0.458,
+     "in_nominal_plan": false
+    }
+   ],
+   "robust_visits_nominal_scenario": 275500,
+   "share_of_uncovered_closed": 0.3088,
+   "seconds": 0.0
+  },
+  "3": {
+   "region": "jawf",
+   "service": "phc",
+   "standard_min": 15,
+   "k": 3,
+   "uncovered_visits": 892089,
+   "uncovered_population": 379750,
+   "candidates": 265,
+   "greedy_visits": 525072,
+   "robust": {
+    "scenarios": 24,
+    "expected_visits_nominal_plan": 473222,
+    "expected_visits_robust_plan": 485269,
+    "p05_visits_nominal_plan": 380925,
+    "p05_visits_robust_plan": 412951,
+    "mean_regret_nominal": 0.0487,
+    "mean_regret_robust": 0.0213,
+    "max_regret_robust": 0.0421
+   },
+   "sites": [
+    {
+     "rank": 1,
+     "lon": 37.3899,
+     "lat": 31.3372,
+     "governorate": "Al Qurayyat",
+     "added_visits": 275500,
+     "added_population": 117451,
+     "selection_frequency": 0.458,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 2,
+     "lon": 38.1854,
+     "lat": 30.5214,
+     "governorate": "Tubarjal",
+     "added_visits": 159872,
+     "added_population": 65994,
+     "selection_frequency": 0.375,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 3,
+     "lon": 40.3725,
+     "lat": 30.131,
+     "governorate": "Sakaka",
+     "added_visits": 71534,
+     "added_population": 32046,
+     "selection_frequency": 0.375,
+     "in_nominal_plan": false
+    }
+   ],
+   "robust_visits_nominal_scenario": 506906,
+   "share_of_uncovered_closed": 0.5682,
+   "seconds": 0.1
+  },
+  "5": {
+   "region": "jawf",
+   "service": "phc",
+   "standard_min": 15,
+   "k": 5,
+   "uncovered_visits": 892089,
+   "uncovered_population": 379750,
+   "candidates": 265,
+   "greedy_visits": 647729,
+   "exact_visits": 650689,
+   "exact_status": "Optimal",
+   "greedy_gap": 0.0045,
+   "robust": {
+    "scenarios": 24,
+    "expected_visits_nominal_plan": 589787,
+    "expected_visits_robust_plan": 601414,
+    "p05_visits_nominal_plan": 488556,
+    "p05_visits_robust_plan": 519508,
+    "mean_regret_nominal": 0.0395,
+    "mean_regret_robust": 0.018,
+    "max_regret_robust": 0.0422
+   },
+   "sites": [
+    {
+     "rank": 1,
+     "lon": 37.3899,
+     "lat": 31.3372,
+     "governorate": "Al Qurayyat",
+     "added_visits": 275500,
+     "added_population": 117451,
+     "selection_frequency": 0.458,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 2,
+     "lon": 38.1854,
+     "lat": 30.5214,
+     "governorate": "Tubarjal",
+     "added_visits": 159872,
+     "added_population": 65994,
+     "selection_frequency": 0.375,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 3,
+     "lon": 40.3725,
+     "lat": 30.131,
+     "governorate": "Sakaka",
+     "added_visits": 71534,
+     "added_population": 32046,
+     "selection_frequency": 0.5,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 4,
+     "lon": 39.8543,
+     "lat": 29.8083,
+     "governorate": "Dawamat Al Jandal",
+     "added_visits": 63912,
+     "added_population": 27703,
+     "selection_frequency": 1.0,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 5,
+     "lon": 37.9678,
+     "lat": 30.7289,
+     "governorate": "Al Qurayyat",
+     "added_visits": 56855,
+     "added_population": 24237,
+     "selection_frequency": 0.583,
+     "in_nominal_plan": true
+    }
+   ],
+   "robust_visits_nominal_scenario": 627673,
+   "share_of_uncovered_closed": 0.7036,
+   "seconds": 0.6
+  },
+  "10": {
+   "region": "jawf",
+   "service": "phc",
+   "standard_min": 15,
+   "k": 10,
+   "uncovered_visits": 892089,
+   "uncovered_population": 379750,
+   "candidates": 265,
+   "greedy_visits": 793072,
+   "exact_visits": 793381,
+   "exact_status": "Optimal",
+   "greedy_gap": 0.0004,
+   "robust": {
+    "scenarios": 24,
+    "expected_visits_nominal_plan": 752018,
+    "expected_visits_robust_plan": 762464,
+    "p05_visits_nominal_plan": 653070,
+    "p05_visits_robust_plan": 684959,
+    "mean_regret_nominal": 0.0333,
+    "mean_regret_robust": 0.0191,
+    "max_regret_robust": 0.0736
+   },
+   "sites": [
+    {
+     "rank": 1,
+     "lon": 37.3899,
+     "lat": 31.3372,
+     "governorate": "Al Qurayyat",
+     "added_visits": 275500,
+     "added_population": 117451,
+     "selection_frequency": 0.458,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 2,
+     "lon": 38.1854,
+     "lat": 30.5214,
+     "governorate": "Tubarjal",
+     "added_visits": 159872,
+     "added_population": 65994,
+     "selection_frequency": 0.375,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 3,
+     "lon": 40.3725,
+     "lat": 30.131,
+     "governorate": "Sakaka",
+     "added_visits": 71534,
+     "added_population": 32046,
+     "selection_frequency": 0.5,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 4,
+     "lon": 39.8543,
+     "lat": 29.8083,
+     "governorate": "Dawamat Al Jandal",
+     "added_visits": 63912,
+     "added_population": 27703,
+     "selection_frequency": 1.0,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 5,
+     "lon": 37.9678,
+     "lat": 30.7289,
+     "governorate": "Al Qurayyat",
+     "added_visits": 56855,
+     "added_population": 24237,
+     "selection_frequency": 0.75,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 6,
+     "lon": 38.8954,
+     "lat": 29.7846,
+     "governorate": "Tubarjal",
+     "added_visits": 45802,
+     "added_population": 18907,
+     "selection_frequency": 0.708,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 7,
+     "lon": 37.1852,
+     "lat": 31.4341,
+     "governorate": "Al Qurayyat",
+     "added_visits": 36779,
+     "added_population": 15679,
+     "selection_frequency": 0.833,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 8,
+     "lon": 37.5161,
+     "lat": 31.1855,
+     "governorate": "Al Qurayyat",
+     "added_visits": 37784,
+     "added_population": 16108,
+     "selection_frequency": 0.083,
+     "in_nominal_plan": false
+    },
+    {
+     "rank": 9,
+     "lon": 38.2972,
+     "lat": 30.4628,
+     "governorate": "Tubarjal",
+     "added_visits": 26178,
+     "added_population": 10806,
+     "selection_frequency": 0.667,
+     "in_nominal_plan": true
+    },
+    {
+     "rank": 10,
+     "lon": 40.5554,
+     "lat": 30.6524,
+     "governorate": "Sakaka",
+     "added_visits": 13661,
+     "added_population": 6120,
+     "selection_frequency": 0.417,
+     "in_nominal_plan": true
+    }
+   ],
+   "robust_visits_nominal_scenario": 787877,
+   "share_of_uncovered_closed": 0.8832,
+   "seconds": 0.3
+  }
+ }
+}

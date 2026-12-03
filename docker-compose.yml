@@ -1,0 +1,7 @@
+services:
+  wusool:
+    build: .
+    ports: ["8000:8000"]
+    environment:
+      WUSOOL_API_KEY: ${WUSOOL_API_KEY:-}
+    restart: unless-stopped

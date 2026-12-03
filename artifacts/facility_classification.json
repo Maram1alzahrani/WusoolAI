@@ -1,0 +1,174 @@
+{
+  "weak_label_train_records": 1477,
+  "rule_coverage_all_osm": 0.812,
+  "development": {
+    "records": 300,
+    "verifiable": 263,
+    "raw_osm_tags": {
+      "accuracy": 0.734,
+      "macro_f1": 0.498,
+      "hospital_f1": 0.745,
+      "phc_f1": 0.63
+    },
+    "keyword_rules": {
+      "accuracy": 0.954,
+      "macro_f1": 0.938,
+      "hospital_f1": 0.94,
+      "phc_f1": 0.989
+    },
+    "weakly_supervised_classifier": {
+      "accuracy": 0.928,
+      "macro_f1": 0.893,
+      "hospital_f1": 0.897,
+      "phc_f1": 0.941
+    },
+    "hybrid_rules_then_classifier": {
+      "accuracy": 0.958,
+      "macro_f1": 0.942,
+      "hospital_f1": 0.941,
+      "phc_f1": 0.977
+    },
+    "hybrid_report": {
+      "hospital": {
+        "precision": 0.9795918367346939,
+        "recall": 0.9056603773584906,
+        "f1-score": 0.9411764705882353,
+        "support": 53.0
+      },
+      "phc": {
+        "precision": 0.9555555555555556,
+        "recall": 1.0,
+        "f1-score": 0.9772727272727273,
+        "support": 43.0
+      },
+      "private_clinic": {
+        "precision": 0.8461538461538461,
+        "recall": 0.8918918918918919,
+        "f1-score": 0.868421052631579,
+        "support": 37.0
+      },
+      "pharmacy": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 102.0
+      },
+      "ems": {
+        "precision": 0.9166666666666666,
+        "recall": 1.0,
+        "f1-score": 0.9565217391304348,
+        "support": 11.0
+      },
+      "other": {
+        "precision": 0.9375,
+        "recall": 0.8823529411764706,
+        "f1-score": 0.9090909090909091,
+        "support": 17.0
+      },
+      "accuracy": 0.9581749049429658,
+      "macro avg": {
+        "precision": 0.9392446508517938,
+        "recall": 0.9466508684044754,
+        "f1-score": 0.942080483118981,
+        "support": 263.0
+      },
+      "weighted avg": {
+        "precision": 0.9594516421173129,
+        "recall": 0.9581749049429658,
+        "f1-score": 0.9582241207081841,
+        "support": 263.0
+      }
+    }
+  },
+  "holdout": {
+    "records": 150,
+    "verifiable": 135,
+    "raw_osm_tags": {
+      "accuracy": 0.748,
+      "macro_f1": 0.502,
+      "hospital_f1": 0.771,
+      "phc_f1": 0.667
+    },
+    "keyword_rules": {
+      "accuracy": 0.911,
+      "macro_f1": 0.892,
+      "hospital_f1": 1.0,
+      "phc_f1": 0.947
+    },
+    "weakly_supervised_classifier": {
+      "accuracy": 0.956,
+      "macro_f1": 0.93,
+      "hospital_f1": 0.982,
+      "phc_f1": 0.984
+    },
+    "hybrid_rules_then_classifier": {
+      "accuracy": 0.956,
+      "macro_f1": 0.93,
+      "hospital_f1": 0.982,
+      "phc_f1": 0.984
+    },
+    "hybrid_report": {
+      "hospital": {
+        "precision": 0.9655172413793104,
+        "recall": 1.0,
+        "f1-score": 0.9824561403508771,
+        "support": 28.0
+      },
+      "phc": {
+        "precision": 0.967741935483871,
+        "recall": 1.0,
+        "f1-score": 0.9836065573770492,
+        "support": 30.0
+      },
+      "private_clinic": {
+        "precision": 0.8888888888888888,
+        "recall": 0.8888888888888888,
+        "f1-score": 0.8888888888888888,
+        "support": 18.0
+      },
+      "pharmacy": {
+        "precision": 0.9791666666666666,
+        "recall": 1.0,
+        "f1-score": 0.9894736842105263,
+        "support": 47.0
+      },
+      "ems": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 1.0
+      },
+      "other": {
+        "precision": 0.875,
+        "recall": 0.6363636363636364,
+        "f1-score": 0.7368421052631579,
+        "support": 11.0
+      },
+      "accuracy": 0.9555555555555556,
+      "macro avg": {
+        "precision": 0.9460524554031228,
+        "recall": 0.920875420875421,
+        "f1-score": 0.9302112293484166,
+        "support": 135.0
+      },
+      "weighted avg": {
+        "precision": 0.9534264752331124,
+        "recall": 0.9555555555555556,
+        "f1-score": 0.9527962590142631,
+        "support": 135.0
+      }
+    }
+  },
+  "osm_records": 2284,
+  "after_dedupe": 2102,
+  "raw_amenity_hospital": 774,
+  "category_counts": {
+    "pharmacy": 738,
+    "hospital": 445,
+    "phc": 389,
+    "private_clinic": 364,
+    "other": 110,
+    "ems": 56
+  },
+  "reclassified_share": 0.296
+}

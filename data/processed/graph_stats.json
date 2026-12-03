@@ -1,0 +1,8 @@
+{
+  "nodes": 1397461,
+  "edges": 2009728,
+  "components_dropped": 2832,
+  "node_share_in_main_component": 0.9838586358093704,
+  "road_km": 530507.375,
+  "seconds": 137
+}

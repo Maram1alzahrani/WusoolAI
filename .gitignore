@@ -1,0 +1,18 @@
+.venv/
+__pycache__/
+*.pyc
+data/raw/osm/
+data/raw/worldpop/
+data/raw/geo/
+data/raw/boundaries/
+data/processed/graph.npz
+artifacts/audit.log
+artifacts/*.log
+.DS_Store
+.pytest_cache/
+
+# Local secrets and downloaded reference material
+.env
+.env.*
+!.env.example
+data/raw/gastat/

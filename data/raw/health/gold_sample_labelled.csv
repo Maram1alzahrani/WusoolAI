@@ -1,0 +1,301 @@
+id,name,name_en,amenity,healthcare,healthcare_speciality,label
+node/14189473711,صيدلية المجتمع الرائدة,,pharmacy,pharmacy,,pharmacy
+node/4223730120,مجمع عيادات هجر الطبي,,clinic,,,private_clinic
+way/964289384,مستشفى الولادة والاطفال بنجران,,hospital,hospital,paediatrics,hospital
+way/597101064,,,hospital,hospital,,unverifiable
+node/4547232393,,Muhammad sales Basharahil hospital (648 patient ),hospital,,,hospital
+node/11871539774,الصفا 2,AsSafaIthnan,hospital,hospital,,unverifiable
+way/1485073546,,,clinic,,,unverifiable
+node/10780582651,صيدلية النهدي,Nahdi,pharmacy,pharmacy,,pharmacy
+node/672714897,,,pharmacy,,,unverifiable
+node/3283507122,Al Mashfa Hospital,,hospital,,,hospital
+node/8917075534,صيدلية النهدي,Nahdi,pharmacy,pharmacy,,pharmacy
+node/12188777401,صيدلية غايا,Pharmacy Gaya,pharmacy,,,pharmacy
+node/5077515872,صيدلية النهدي,Nahdi,pharmacy,pharmacy,,pharmacy
+way/629790038,,,hospital,hospital,,unverifiable
+node/9499880009,مركز صحي الوسيع,,clinic,,,phc
+way/204717658,مستوصف البطي,Albati hospital,hospital,hospital,,private_clinic
+node/11151086916,مركز الرعاية الصحية الأولية,Primary Healthcare Center,clinic,clinic,رعاية_أولية,phc
+node/13531493078,Aster Pharmacy,,pharmacy,pharmacy,,pharmacy
+node/4312627390,مستوصف سلامات,Salamat polyclinic (470 patient ),hospital,,,private_clinic
+node/4790600121,وائل عبدالله السلمي,Wael abdallah elselmy,dentist,,,other
+node/7042778985,مستشفى مغربي للعيون,Magrabi Eye Hospital,hospital,,,hospital
+way/1030755424,مستشفى حريملاء العام,,hospital,hospital,,hospital
+node/8949537793,صيدلية النهدي,,pharmacy,pharmacy,,pharmacy
+node/7865095180,صيدلية,,pharmacy,,,pharmacy
+node/4038363801,"University Clinic, King Abdulaziz University",,clinic,,,private_clinic
+node/4908449421,,,hospital,,,unverifiable
+node/8926968122,صيدلية النهدي,Nahdi,pharmacy,pharmacy,,pharmacy
+way/846703051,مستشفى الصحة النفسية بالأحساء,Psychiatric Hospital,hospital,hospital,,hospital
+node/6899659685,مجمع الأمل للصحة النفسية بالقصيم,,hospital,,,hospital
+way/1544621089,المستشفى السعودي الألماني,Saudi German hospital,hospital,hospital,,hospital
+node/13469920899,,Al Amal Pharmacy 1,pharmacy,pharmacy,,pharmacy
+way/512717666,صيدلية القصر الطبي,,pharmacy,,,pharmacy
+node/7440135189,صيدلية الدواء,,pharmacy,,,pharmacy
+node/6744534962,Red Crescent Ambulance Station - 17,,doctors,doctor,,ems
+node/11275483328,مستشفى الملك1,,hospital,hospital,,hospital
+node/10236806830,مستشفى الاسنان التخصصي,,dentist,dentist,,other
+node/7655438465,عيادات الصبحي,Alsubhi Clinic,clinic,clinic,paediatrics;gynaecology;general;dentist;dermatology;clinic,private_clinic
+way/1060408065,,,hospital,hospital,,unverifiable
+way/722048384,Clinic 44 - Health Care Center,,clinic,clinic,,phc
+node/11151093212,مركز الرعاية الصحية الأولية,Primary Healthcare Center,clinic,clinic,رعاية_أولية,phc
+node/4303405893,عيادة أنفنتي,,clinic,,,private_clinic
+way/133219649,مستشفى منى الشارع الجديد,Mina Al-Share’a Al-Jadeed Hospital,hospital,hospital,,hospital
+node/4642439709,صيدلية العطاء الحديثة,,pharmacy,,,pharmacy
+way/757077907,Nahdi Pharmacy,,pharmacy,pharmacy,,pharmacy
+node/10855936180,,al-dawaa pharmacy,pharmacy,pharmacy,,pharmacy
+node/4365467389,صيدلية النهدي,AL-NAHDI pharmacy,pharmacy,,,pharmacy
+way/1082552050,Advanced Medical Center,,clinic,clinic,,private_clinic
+way/1195671125,مستشفى جازان العام,Jazan General Hospital,hospital,hospital,,hospital
+node/4350631631,Nahda Pharmacy,,pharmacy,pharmacy,,pharmacy
+node/3233271236,صيدلية الإمام,,pharmacy,,,pharmacy
+node/8152228391,مركز الرعاية الصحية الاولية,,hospital,,,phc
+node/4370423789,مركز صحي حي النصر,,hospital,,,phc
+way/907639358,,,hospital,hospital,,unverifiable
+node/5799060134,صيدلية المتحدة,,pharmacy,pharmacy,,pharmacy
+node/7394317838,صيدلية,,pharmacy,,,pharmacy
+node/14016099068,Al-Dawaa Pharmacy,,pharmacy,pharmacy,,pharmacy
+node/6283475050,صيدلية النهدي,Nahdi,pharmacy,pharmacy,,pharmacy
+way/457319394,الهلال الاحمر,Hilal Ahmar,hospital,,,ems
+way/975232224,,,pharmacy,pharmacy,,unverifiable
+node/11005547787,مجمع طب العائلة المتخصص,Family Medicine Speciality Center,hospital,hospital,,private_clinic
+node/13461991089,طوارئ النساء والولادة,,clinic,clinic,gynaecology;paediatrics,other
+node/8356860893,King Salman heart Center,,,hospice,,hospital
+node/12556977284,صيدلية النهدي,Nahdi,pharmacy,pharmacy,,pharmacy
+node/9485346533,الهلال الاحمر السعودي,,hospital,hospital,,ems
+node/6336211360,Al Nahdi Pharmacy - 1st Floor,,pharmacy,pharmacy,,pharmacy
+way/243991636,مستشفى الكامل العام,General Hospital,hospital,,,hospital
+way/705252542,مجمع الأمل للصحة النفسية بالقصيم,,hospital,hospital,,hospital
+node/10593768264,أي براند,iBRAND,pharmacy,pharmacy,,unverifiable
+node/6770538393,Red Crescent Center - Ambulence Station 4,,doctors,doctor,,ems
+node/11989819819,صيدلية النهدي,Nahdi,pharmacy,pharmacy,,pharmacy
+way/1507435803,مستشفى الملك عبدالله بن عبدالعزيز التخصصي للأطفال,King Abdullah bin Abdulaziz Specialized Children’s Hospital,hospital,hospital,paediatrics,hospital
+node/11151093229,مركز الرعاية الصحية الأولية,Primary Healthcare Center,clinic,clinic,رعاية_أولية,phc
+node/6770640705,Red Crescent Center - Ambulence Station 9,,doctors,doctor,,ems
+node/6333127354,Pharmacy Hekmah,,pharmacy,pharmacy,,pharmacy
+node/4231062541,KKAFH Work,,hospital,,,unverifiable
+way/154558588,,,hospital,,,unverifiable
+node/3298084039,مستشفي الأمل,Al Amal Hospital,hospital,,,hospital
+way/711134208,مستشفى الملك فيصل التخصصي الجناح الشرقي,,hospital,hospital,,hospital
+way/1207667347,,,hospital,,,unverifiable
+way/948787472,,,hospital,hospital,,unverifiable
+way/337067068,مستشفى الملك فيصل,King Faisal Hospital,hospital,hospital,,hospital
+node/7535819590,مستشفى الدوادمي العام,,hospital,,,hospital
+way/457991013,مستشفى الولادة و الأطفال,Maternity and Children Hospital,hospital,,,hospital
+node/4513813889,,Saqaf,pharmacy,,,unverifiable
+node/13382798101,صيدليه النهدى,Nahdi Pharmacy,pharmacy,,,pharmacy
+node/1704781789,صيدلية أنور,,pharmacy,,,pharmacy
+node/8919490898,صيدلية النهدي,,pharmacy,pharmacy,,pharmacy
+way/1303651756,,,hospital,hospital,,unverifiable
+node/4212531789,مستشفى الملك خالد,,hospital,,,hospital
+node/4286816790,صيدلية  النهدي,,pharmacy,,,pharmacy
+node/11169230809,مجمع تداوي الجديد الطبي,New Tadawi Medical Complex‭,clinic,clinic,,private_clinic
+node/6333864197,الدواء,,pharmacy,pharmacy,,pharmacy
+node/12456094856,Specialist Dental,,dentist,dentist,,other
+node/14125443524,مستشفى الحياة الوطني بيش,Hayat National Hospital Baish,,yes,,hospital
+node/11151086917,مركز الرعاية الصحية الأولية,Primary Healthcare Center,clinic,clinic,رعاية_أولية,phc
+way/204680942,Tarout pharmacy,,pharmacy,pharmacy,,pharmacy
+node/2699804434,Al Mana Hospital,,hospital,,,hospital
+node/12291920728,النحاس,alnahhas,pharmacy,pharmacy,,unverifiable
+node/12020439688,مركز طب الأسرة,Family Medicine center,clinic,clinic,,phc
+way/722048385,Clinic 46 - Health Care Center,,clinic,clinic,,phc
+node/5077671912,Nahdi Pharmacy,Nahdi Pharmacy,pharmacy,,,pharmacy
+node/4541333218,صيدلية الشافي,,pharmacy,,,pharmacy
+node/12584340714,صيدلية الدواء,,pharmacy,pharmacy,,pharmacy
+node/8975195661,صيدلية النهدي,,pharmacy,pharmacy,,pharmacy
+way/335767537,مغربي للبصريات,Magrabi Hospital,hospital,,,other
+node/13154170706,zahrat alrawdah pharmacy,,pharmacy,pharmacy,,pharmacy
+node/13477071779,صيدلية النهدي,Nahdi,pharmacy,pharmacy,,pharmacy
+way/1159257406,مستشفى العبير,Al Abeer Hospital,hospital,hospital,,hospital
+node/8909920957,صيدلية النهدي,Nahdi,pharmacy,pharmacy,,pharmacy
+node/5077587417,Nahdi Pharmacy,,pharmacy,,,pharmacy
+node/8975177785,صيدلية النهدي,,pharmacy,pharmacy,,pharmacy
+way/958203179,مركز الحليلة للصحة العامة,,clinic,clinic,,phc
+node/4253137795,صيدلية الكيرستال,,pharmacy,,,pharmacy
+node/4547254090,,Khanany Medical Clinic (327 Patient ),hospital,,,private_clinic
+node/2513474790,Primary Care Unit / مستوصف الغريف,,hospital,,,private_clinic
+node/8939683118,صيدلية النهدي,,pharmacy,pharmacy,,pharmacy
+node/13473418411,ليمون,Lemon,pharmacy,pharmacy,,pharmacy
+node/4643716268,صيدلية روضة جدة 7,,pharmacy,,,pharmacy
+node/6853408179,صيدلية الزلفي,,pharmacy,,,pharmacy
+node/7533176189,مستشفى عقلة الصقور,,hospital,,,hospital
+node/7353402399,صيدلية الدواء,,pharmacy,pharmacy,,pharmacy
+node/9599026934,عيادات روز الطبية,Rose Medical Clinics,clinic,,,private_clinic
+node/11151093210,مركز الرعاية الصحية الأولية,Primary Healthcare Center,clinic,clinic,رعاية_أولية,phc
+node/6333121485,مستوصف رماح,small hospital,clinic,,,private_clinic
+node/12075574025,صيدلية النهدي,Nahdi,pharmacy,pharmacy,,pharmacy
+node/14245277117,وايتس,Whites,pharmacy,pharmacy,,pharmacy
+way/78287386,مستشفى الزلفي العام,,hospital,,,hospital
+node/13626140403,مركز الرعياة الصحية الأولية (درة المدينة),,clinic,,,phc
+node/7490880176,مستشفى نفي العام,,hospital,,,hospital
+way/1258160051,مستشفى جامعة الملك فيصل,,hospital,hospital,,hospital
+node/13154007620,zahrat alrawdah pharmacy,,pharmacy,pharmacy,,pharmacy
+node/7022888749,المبارك للنظارات,,,optometrist,,other
+node/7236262103,مستشفى البجادية العام,,hospital,,,hospital
+node/11151086951,مركز الرعاية الصحية الأولية,Primary Healthcare Center,clinic,clinic,رعاية_أولية,phc
+way/1133922229,مجمع حكمة البيروني الطبي العام,,hospital,hospital,,private_clinic
+node/8957928313,صيدلية النهدي,,pharmacy,pharmacy,,pharmacy
+node/6744500748,Clinic - 15 Health Care Center,,clinic,clinic,,phc
+node/7361759891,مركز صحي القاعد,,,yes,,phc
+node/8975181680,صيدلية النهدي,,pharmacy,pharmacy,,pharmacy
+node/4696115093,الحياة,Alhayat,pharmacy,,,unverifiable
+node/11151086965,مركز الرعاية الصحية الأولية,Primary Healthcare Center,clinic,clinic,رعاية_أولية,phc
+node/13462017249,صيدلية دواء السلامة,Dawaa Al Salama,pharmacy,,,pharmacy
+node/7412574085,عيادات أصداء الصحة الطبي,,clinic,,,private_clinic
+way/1476536575,مستشفى الجبيل العام,Jubail General Hospital,hospital,hospital,,hospital
+node/8909981195,صيدلية  النهدي,,pharmacy,pharmacy,,pharmacy
+way/849104037,,,hospital,hospital,,unverifiable
+way/953935577,مستشفى البطحاء العام,,hospital,hospital,,hospital
+way/331445773,مستشفى النقاهة,,hospital,,,hospital
+node/4883439121,مستوصف الخليجي الطبي بشبرا,,hospital,,,private_clinic
+way/310568032,المركز الطبي الجامعي,University Medical Center,hospital,hospital,,hospital
+node/11300480090,مركز صحي النمرية,Annemreyah hospital,hospital,,,phc
+node/11151093237,مركز الرعاية الصحية الأولية,Primary Healthcare Center,clinic,clinic,رعاية_أولية,phc
+node/7350383723,صيدلية,,pharmacy,,,pharmacy
+way/65542010,مركز صحي قباء,Quba Primary Health Care Center,,centre,,phc
+node/5469688322,مركز طب الأسنان بحائل,,dentist,,,other
+way/618773365,مركز الرعاية الصحية الأولية,,,yes,,phc
+node/4416302589,المواساة,"Mouwasat (2,206 patient )",hospital,hospital,,hospital
+node/6047258976,Pharmacy Mansor,,pharmacy,pharmacy,,pharmacy
+node/3836045258,,,pharmacy,,,unverifiable
+node/8975156108,صيدلية النهدي,,pharmacy,pharmacy,,pharmacy
+way/850919277,مستشفى سبت العلاية العام,Sabt Al ‘Alayyah General Hospital,hospital,hospital,general,hospital
+way/975973416,مستشفى بريده العام,,hospital,hospital,,hospital
+node/7500897262,مركز صحي لينه,,,yes,,phc
+node/4544632891,دواء الصفوة,,pharmacy,pharmacy,,pharmacy
+node/12584340638,مركز صحي الجريف,Al-Juraif Medical Center,hospital,hospital,,phc
+node/7798231550,صيدلية اورنج,,pharmacy,pharmacy,,pharmacy
+node/11151086988,مركز الرعاية الصحية الأولية,Primary Healthcare Center,clinic,clinic,رعاية_أولية,phc
+node/6747086869,Red Crescent Ambulance Station - 26,,doctors,doctor,,ems
+node/12091658081,صيدلية النهدي,Nahdi,pharmacy,pharmacy,,pharmacy
+node/7686337490,مركز صحي النخيل,,clinic,,,phc
+node/12061437339,صيدلية فيدرا,phaedra pharmacy,pharmacy,pharmacy,,pharmacy
+node/4223730121,صيدلية هجر,,pharmacy,,,pharmacy
+way/573711970,,,hospital,hospital,,unverifiable
+node/1718083454,صيدلية النهدي,,pharmacy,pharmacy,,pharmacy
+node/7497460634,صيدلية,,pharmacy,,,pharmacy
+node/8919631740,صيدلية النهدي,,pharmacy,pharmacy,,pharmacy
+node/11151086947,مركز الرعاية الصحية الأولية,Primary Healthcare Center,clinic,clinic,رعاية_أولية,phc
+node/8927171082,صيدلية النهدي,Nahdi,pharmacy,pharmacy,,pharmacy
+node/12595018907,مجمع الرعاية الراقية الطبي,,hospital,hospital,,private_clinic
+node/1242612369,,,hospital,,,unverifiable
+node/683970769,,,pharmacy,pharmacy,,unverifiable
+node/4562290635,مجمع د.وفاء طلبه الطبي,,hospital,,,private_clinic
+node/13694035001,,,hospital,,,unverifiable
+way/230102866,مستشفى البكيرية العام,Albukairyah General Hospital,hospital,,,hospital
+way/1304867545,صيدلية النهدي,Nahdi,pharmacy,pharmacy,,pharmacy
+way/1305903162,مجمع عيادات دنت الطبي للاسنان والجلدية,,clinic,clinic,,private_clinic
+way/1194374142,مجمع الدمام الطبي,Dammam Medical Complex,hospital,hospital,,hospital
+node/4551352390,مختبر البرج الطبي,,clinic,clinic,,other
+node/5412565575,صيدلية الفجر السامي,,pharmacy,pharmacy,,pharmacy
+node/8957993818,صيدلية النهدي,Nahdi Pharmacy,pharmacy,pharmacy,,pharmacy
+way/1064376575,,,hospital,hospital,,unverifiable
+node/8917081152,صيدلية النهدي,,pharmacy,pharmacy,,pharmacy
+way/159013250,الهلال الاحمر,,hospital,,,ems
+node/11056117330,صيدلية الحكمي,,pharmacy,pharmacy,,pharmacy
+node/4666787189,عيادة عيد,Eid clinic,clinic,,,private_clinic
+node/4486811097,,AlJazira,hospital,hospital,,unverifiable
+node/5124261358,مركز صحي باب جبريل,Bab Jebreel Health Center,doctors,doctor,,phc
+node/4905649024,,Nasser,pharmacy,pharmacy,,unverifiable
+way/991350324,,,hospital,hospital,,unverifiable
+node/11151093218,مركز الرعاية الصحية الأولية,Primary Healthcare Center,clinic,clinic,رعاية_أولية,phc
+node/4183796897,مجمع نون الطبي Noon Medical Clinic,,clinic,,,private_clinic
+node/4906015137,,Adwa,pharmacy,pharmacy,,unverifiable
+node/8955025541,صيدلية النهدي,,pharmacy,pharmacy,,pharmacy
+node/13473828514,عيادات الصفوة البلاتينية,,hospital,hospital,dermatology;dental_oral_maxillo_facial_surgery,private_clinic
+way/222185048,مستشفى الملك سعود,,hospital,hospital,,hospital
+node/12630286704,,Parking Spot,hospital,,,other
+node/11151087001,مركز الرعاية الصحية الأولية,Primary Healthcare Center,clinic,clinic,رعاية_أولية,phc
+way/1469118209,مستشفى جامعة الملك خالد,King Khalid University Hospital,hospital,hospital,,hospital
+node/7093354393,مركز الرعاية الصحيه بسامودة,,hospital,,,phc
+node/4547254890,مستشفى المانع,"Al mana general hospital (14,224 patient )",hospital,hospital,,hospital
+node/6535378685,المدلوح سيهات,,hospital,,,unverifiable
+way/1133922230,مجمع الوطن الطبي العام,Alwatan Clinics,hospital,hospital,,private_clinic
+way/409332378,مستوصف بلغصون,,hospital,,,private_clinic
+node/13477071783,الدواء,Al-Dawaa,pharmacy,,,pharmacy
+way/1238858039,مجمع المها الطبي للبشرة المشرقة,,hospital,hospital,,private_clinic
+node/13476322489,,,pharmacy,,,unverifiable
+node/8958002469,صيدلية النهدي,,pharmacy,pharmacy,,pharmacy
+way/407175627,مركز صحي السيلمانية,,hospital,hospital,,phc
+way/1184809468,عيادات سكاي التخصصية,,hospital,hospital,,private_clinic
+node/8939638146,صيدلية النهدي,,pharmacy,pharmacy,,pharmacy
+node/11076891669,صيدلية الدوا,Al-Dawaa,pharmacy,pharmacy,,pharmacy
+way/360203124,مستشفى الولادة والأطفال,,hospital,hospital,,hospital
+node/10754838710,صيدلية بدور,,pharmacy,pharmacy,,pharmacy
+way/974827522,مستشفى بريدة المركزي,Buraydah Central Hospital,hospital,hospital,,hospital
+node/4905980327,,Rabwah Areej Dental Center,dentist,dentist,,other
+node/6845311865,مستوصف الصديق,,,centre,,private_clinic
+node/10220394618,مركز صحي المخطط,,,yes,,phc
+node/4270706791,مستشفي السعودي الالماني حائل,,hospital,,,hospital
+node/6335608486,مركز صحي المزاحمية,,clinic,clinic,,phc
+node/8927233848,صيدلية النهدي,Nahdi,pharmacy,pharmacy,,pharmacy
+way/899600644,,,,hospice,,unverifiable
+node/11151086975,مركز الرعاية الصحية الأولية,Primary Healthcare Center,clinic,clinic,رعاية_أولية,phc
+way/488326333,Alwajh General Hospital,,hospital,,,hospital
+node/5086238980,المتحدة,United Pharmacy,pharmacy,,,pharmacy
+node/7081771114,مستشفى وثيلان,,hospital,,,hospital
+node/12592980038,صيدلية زهرة الروضة,,pharmacy,pharmacy,,pharmacy
+node/7856002645,صيدلية الخيال السعودي للأدوية,,pharmacy,,,pharmacy
+way/1175832504,,,clinic,clinic,,unverifiable
+node/12564150568,صيدلية الرازي,Alrazi Pharmacy,pharmacy,pharmacy,,pharmacy
+node/12094903373,صيدلية ليمون,,pharmacy,pharmacy,,pharmacy
+node/7997291530,المركز التخصصي للعيون,,hospital,,,private_clinic
+way/1159296893,مجمع العبير الطبي,Abeer Medical Center,hospital,hospital,,private_clinic
+node/670281904,,,pharmacy,pharmacy,,unverifiable
+way/1247263918,صيدلية النهدي,Nahdi,pharmacy,pharmacy,,pharmacy
+node/6747119109,Red Crescent Ambulance Station - 7,,doctors,doctor,,ems
+node/11870047973,مستشفى رابية الطبي,MustashfaRabiyahatTibbi,hospital,hospital,,hospital
+node/4547232198,مستشفى العميس,Al Emeis hospital (258 patient ),hospital,,,hospital
+node/8955012890,صيدلية النهدي,,pharmacy,pharmacy,,pharmacy
+node/8954981296,صيدلية النهدي,Nahdi,pharmacy,pharmacy,,pharmacy
+way/382738125,مركز أمراض الكلي,Nephrology & Haemodialysis unit,hospital,,,other
+node/7533557967,مستشفى المهد العام,,hospital,,,hospital
+node/8917056035,صيدلية النهدي,,pharmacy,pharmacy,,pharmacy
+node/7022847542,صيدلية الحزيمي,,pharmacy,,,pharmacy
+node/4964232123,مستشفى تيماء العام,,hospital,,,hospital
+node/4661329199,,,dentist,,,unverifiable
+node/4418671191,مختبر البرج الطبي,,clinic,clinic,,other
+node/7481859181,مركز صحي مبايض,,,yes,,phc
+node/10577761210,صيدلية النهدي,Nahdi,pharmacy,pharmacy,,pharmacy
+node/10264809283,HAMC,,hospital,hospital,dentist;dermatology;plastic_surgery,private_clinic
+node/5076889972,صيدلية وائل,Wael Pharmacy,pharmacy,,,pharmacy
+node/8960947315,صيدلية النهدي,Nahdi,pharmacy,pharmacy,,pharmacy
+node/11916603391,مجمع برج نايا الطبي,Naya Medical Tower,hospital,hospital,,private_clinic
+node/7343432552,صيدلية النهدي,,pharmacy,,,pharmacy
+node/11151086912,مركز الرعاية الصحية الأولية,Primary Healthcare Center,clinic,clinic,رعاية_أولية,phc
+node/11151086999,مركز الرعاية الصحية الأولية,Primary Healthcare Center,clinic,clinic,رعاية_أولية,phc
+node/11151087004,مركز الرعاية الصحية الأولية,Primary Healthcare Center,clinic,clinic,رعاية_أولية,phc
+node/5067602924,الهلال الأحمر,,doctors,,,ems
+node/10187823098,مستشفى الامير متعب بن عبدالعزيز,,hospital,hospital,,hospital
+node/12091658099,الدواء,al dawaa,pharmacy,pharmacy,,pharmacy
+way/701074385,مركز الرعاية الصحية الأولية حي الاسكان,,,hospice,,phc
+way/1184230443,,,clinic,clinic,,unverifiable
+node/12185387106,صيدلية ليمون,Pharmacy Lemon,pharmacy,pharmacy,,pharmacy
+node/9670789403,مركز المهارات والمحاكاة الصحي,,,alternative,,other
+way/713784777,مجمع نسمة عافية الطبي بضليع رشيد,,clinic,clinic,,private_clinic
+node/8939705921,صيدلية النهدي,,pharmacy,pharmacy,,pharmacy
+way/205104244,مستشفى المواساة,Muwasat Hospital,hospital,hospital,,hospital
+node/11151086941,مركز الرعاية الصحية الأولية,Primary Healthcare Center,clinic,clinic,رعاية_أولية,phc
+way/1064906072,,,hospital,hospital,,unverifiable
+node/4950162418,مركز الرعاية الصحية الأولية,,clinic,clinic,clinic,phc
+node/4484048810,صيدلية يوم الدواء,,pharmacy,,,pharmacy
+node/4129960497,مجمع طب الاسرة 2,,hospital,,,private_clinic
+node/8968835818,صيدلية النهدي,Nahdi,pharmacy,pharmacy,,pharmacy
+node/12035810925,Spa Massge for men,,,physiotherapist,,other
+node/4345126291,Badruddin Polyclinic,,clinic,,,private_clinic
+way/715072278,مركز صحي منى 3,,clinic,clinic,,phc
+node/11055172119,Nahdi,,pharmacy,,,pharmacy
+node/7801372908,المسواك لطب الأسنان,,dentist,dentist,,other
+node/6796058713,Ambulance Station 3 - Red Crescent Center,,doctors,doctor,,ems
+node/5077601152,Nahdi Pharmacy,,pharmacy,,,pharmacy
+way/1307270227,مجموعة هاو الطبية,,clinic,clinic,,private_clinic
+node/10820535499,,KKT orthopedic spine center,doctors,doctor,orthopaedics,private_clinic
+node/8949525959,صيدلية النهدي,,pharmacy,pharmacy,,pharmacy
+node/2000732534,مركز الرعاية الأولية بالربيعية,Rabiyiah Primary Healthcare,hospital,hospital,,phc
+node/8363046777,مختبرات الفا الطبية,Alfa Lab,,laboratory,,other
+node/10676547705,مغربي,Magrabi,clinic,,,other
+node/4807816123,صيدلية النهدي,Nahdi Pharmacy,pharmacy,,,pharmacy
+node/7076075274,مستشفى النساء والولادة بجازان,,hospital,hospital,,hospital
+node/5077689942,Nahdi Pharmacy,,pharmacy,,,pharmacy
+way/701879182,مجمع الحبيب - النساء والولادة,,hospital,hospital,,private_clinic
+node/5070367192,مركز صحي منى 16,Red Crescent Ambulance Station 16,doctors,doctor,,ems

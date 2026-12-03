@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>وصول | ذكاء الوصول للرعاية الصحية</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+<div class="app">
+  <aside class="side">
+    <div class="logo">
+      <svg viewBox="0 0 40 40" aria-hidden="true">
+        <defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1b8a99"/><stop offset="1" stop-color="#084753"/></linearGradient></defs>
+        <path d="M20 2.5c-7.2 0-13 5.6-13 12.6C7 24.4 20 37.5 20 37.5S33 24.4 33 15.1C33 8.1 27.2 2.5 20 2.5z" fill="url(#lg)"/>
+        <path d="M17.6 9.2h4.8v4.4h4.4v4.8h-4.4v4.4h-4.8v-4.4h-4.4v-4.8h4.4z" fill="#fff"/>
+      </svg>
+      <div><div class="name" data-i18n="brand">وصول</div><div class="tag" data-i18n="tagline"></div></div>
+    </div>
+    <nav class="nav" id="nav"></nav>
+    <div class="side-foot">
+      <button class="lang" id="langBtn"></button>
+      <div class="side-note" data-i18n="side_note"></div>
+    </div>
+  </aside>
+
+  <div class="main">
+    <header class="top"><h1 id="pageTitle"></h1><div class="aside" id="topAside"></div></header>
+
+    <!-- OVERVIEW -->
+    <section class="page" id="p-overview">
+      <div class="kpis four" id="kpis"></div>
+      <div class="ov-grid">
+        <div class="card map-card"><div class="map-wrap" id="ovMap"></div></div>
+        <div class="card">
+          <div class="card-h"><div><h2 data-i18n="reg_title"></h2><p class="sub" data-i18n="reg_sub"></p></div></div>
+          <div class="prio scroll" id="regList"></div>
+        </div>
+      </div>
+      <div class="card" style="margin-top:20px">
+        <div class="card-h"><div><h2 data-i18n="alloc_title"></h2><p class="sub" data-i18n="alloc_sub"></p></div></div>
+        <div class="alloc">
+          <div class="map-wrap" id="allocMap"></div>
+          <div>
+            <label class="sub" data-i18n="alloc_n"></label>
+            <div class="slider-row"><input type="range" id="allocN" min="1" max="40" value="12" aria-label="n"><b id="allocNLbl" class="tnum"></b></div>
+            <div class="hero-n tnum" id="allocAdded"></div>
+            <div class="sub" id="allocAddedSub"></div>
+            <h4 style="margin:18px 0 6px" data-i18n="alloc_by_region"></h4>
+            <ul class="alloc-list" id="allocList"></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ACCESS MAP -->
+    <section class="page" id="p-access">
+      <div class="toolbar">
+        <div class="seg" id="svcSeg"></div>
+        <select class="select" id="regionSel" aria-label="region"></select>
+      </div>
+      <div class="card bigmap"><div class="map-wrap" id="accMap"></div></div>
+      <div class="note-box warn" id="accNote" style="display:none"></div>
+    </section>
+
+    <!-- PLANNER -->
+    <section class="page" id="p-planner">
+      <div class="pl-grid">
+        <div class="card form">
+          <h2 style="margin:0" data-i18n="pl_title"></h2>
+          <p class="sub" style="margin:6px 0 0" data-i18n="pl_sub"></p>
+          <label data-i18n="region"></label>
+          <select class="select" id="plRegion" aria-label="region"></select>
+          <label data-i18n="service"></label>
+          <div class="seg" id="plSvc"></div>
+          <label><span data-i18n="pl_k"></span>: <b id="plKLbl" class="tnum"></b></label>
+          <input type="range" id="plK" min="1" max="15" value="5" style="width:100%;accent-color:var(--brand)" aria-label="k">
+          <label><span data-i18n="pl_s"></span>: <b id="plSLbl" class="tnum"></b></label>
+          <input type="range" id="plS" min="8" max="48" step="8" value="24" style="width:100%;accent-color:var(--brand)" aria-label="scenarios">
+          <label class="check"><input type="checkbox" id="plExact"><span data-i18n="pl_exact"></span></label>
+          <button class="btn" id="plRun"></button>
+          <div class="hint" data-i18n="pl_hint"></div>
+        </div>
+        <div class="stack">
+          <div class="card"><div class="res-kpis" id="plKpis"></div><div class="map-wrap planmap" id="plMap"></div></div>
+        </div>
+      </div>
+      <div class="grid-2 pl-below">
+        <div class="card">
+          <div class="card-h"><div><h2 data-i18n="rob_title"></h2><p class="sub" data-i18n="rob_sub"></p></div></div>
+          <div class="chart" id="robChart"></div><div class="legend" id="robLegend"></div>
+          <div class="note-box" id="robNote"></div>
+        </div>
+        <div class="card">
+          <div class="card-h"><div><h2 data-i18n="sites_title"></h2><p class="sub" data-i18n="sites_sub"></p></div></div>
+          <div class="tbl"><table id="sitesTbl"></table></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DATA QUALITY -->
+    <section class="page" id="p-quality">
+      <div class="mk" id="qKpis"></div>
+      <div class="grid-2">
+        <div class="card">
+          <div class="card-h"><div><h2 data-i18n="q_cls_title"></h2><p class="sub" data-i18n="q_cls_sub"></p></div></div>
+          <div class="tbl"><table id="clsTbl"></table></div>
+          <div class="note-box" data-i18n="q_cls_note"></div>
+        </div>
+        <div class="card">
+          <div class="card-h"><div><h2 data-i18n="q_comp_title"></h2><p class="sub" data-i18n="q_comp_sub"></p></div></div>
+          <div class="chart" id="compChart"></div><div class="legend" id="compLegend"></div>
+        </div>
+      </div>
+      <div class="card" style="margin-top:20px">
+        <div class="card-h"><div><h2 data-i18n="q_ex_title"></h2><p class="sub" data-i18n="q_ex_sub"></p></div></div>
+        <ul class="ex-list" id="exList"></ul>
+      </div>
+    </section>
+
+    <!-- METHOD & GOVERNANCE -->
+    <section class="page" id="p-gov">
+      <div class="grid-2">
+        <div class="card"><div class="card-h"><h2 data-i18n="arch"></h2></div><ol class="arch" id="archList"></ol></div>
+        <div class="card"><div class="card-h"><h2 data-i18n="pdpl"></h2></div><ul class="checks" id="pdplList"></ul></div>
+      </div>
+      <div class="card" style="margin-top:20px"><div class="card-h"><h2 data-i18n="sources"></h2></div><div class="tbl"><table id="srcTbl"></table></div></div>
+      <div class="card" style="margin-top:20px"><div class="card-h"><h2 data-i18n="limits"></h2></div><ul class="checks" id="limitsList"></ul></div>
+    </section>
+  </div>
+</div>
+<script src="/static/app.js"></script>
+</body>
+</html>

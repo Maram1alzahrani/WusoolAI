@@ -1,0 +1,57 @@
+{
+  "summary": {
+    "hospital_k5": {
+      "problems": 13,
+      "exact_optimal_share": 1.0,
+      "greedy_share_of_optimum_mean": 0.9955,
+      "greedy_share_of_optimum_min": 0.9667,
+      "robust_share_of_optimum_nominal_scenario": 0.9716,
+      "largest_gap_first_share_of_optimum": 0.483,
+      "random_share_of_optimum": 0.2678,
+      "oos_mean_uplift_robust_vs_nominal": 0.0653,
+      "oos_p05_uplift_robust_vs_nominal": 0.1789,
+      "oos_robust_better_or_equal_share_of_scenarios": 0.8054,
+      "uncovered_share_closed_by_optimum": 0.5969
+    },
+    "hospital_k10": {
+      "problems": 13,
+      "exact_optimal_share": 1.0,
+      "greedy_share_of_optimum_mean": 0.9935,
+      "greedy_share_of_optimum_min": 0.9692,
+      "robust_share_of_optimum_nominal_scenario": 0.9764,
+      "largest_gap_first_share_of_optimum": 0.4915,
+      "random_share_of_optimum": 0.4148,
+      "oos_mean_uplift_robust_vs_nominal": 0.0556,
+      "oos_p05_uplift_robust_vs_nominal": 0.1441,
+      "oos_robust_better_or_equal_share_of_scenarios": 0.7877,
+      "uncovered_share_closed_by_optimum": 0.7492
+    },
+    "phc_k5": {
+      "problems": 13,
+      "exact_optimal_share": 1.0,
+      "greedy_share_of_optimum_mean": 0.9942,
+      "greedy_share_of_optimum_min": 0.963,
+      "robust_share_of_optimum_nominal_scenario": 0.9786,
+      "largest_gap_first_share_of_optimum": 0.5557,
+      "random_share_of_optimum": 0.2446,
+      "oos_mean_uplift_robust_vs_nominal": 0.0331,
+      "oos_p05_uplift_robust_vs_nominal": 0.0858,
+      "oos_robust_better_or_equal_share_of_scenarios": 0.7662,
+      "uncovered_share_closed_by_optimum": 0.5554
+    },
+    "phc_k10": {
+      "problems": 13,
+      "exact_optimal_share": 1.0,
+      "greedy_share_of_optimum_mean": 0.9937,
+      "greedy_share_of_optimum_min": 0.9843,
+      "robust_share_of_optimum_nominal_scenario": 0.9787,
+      "largest_gap_first_share_of_optimum": 0.4973,
+      "random_share_of_optimum": 0.4395,
+      "oos_mean_uplift_robust_vs_nominal": 0.0343,
+      "oos_p05_uplift_robust_vs_nominal": 0.0938,
+      "oos_robust_better_or_equal_share_of_scenarios": 0.8085,
+      "uncovered_share_closed_by_optimum": 0.6703
+    }
+  },
+  "notes": "shares are relative to the exact MILP optimum on the nominal scenario; oos = 200 fresh scenarios (seed 2027) not used in optimisation"
+}
