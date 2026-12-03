@@ -6,7 +6,7 @@ For every region and service (26 problems) and k in {5, 10}:
   candidates (mean of 30 draws);
 * out-of-sample robustness: both the nominal plan and the robust plan (optimised on 24 scenarios,
   seed 7) are re-scored on 200 *fresh* scenarios (seed 2027) that the optimiser never saw.
-Writes artifacts/evaluation.json, artifacts/results.md and docs/img/*.png.
+Writes artifacts/evaluation.json, artifacts/results.md and docs/img/evaluation/*.png.
 """
 from __future__ import annotations
 
@@ -24,14 +24,13 @@ from wusool.config import ARTIFACTS, DATA_PROCESSED, REGIONS, ROOT  # noqa: E402
 from wusool.optimize.siting import coverage, exact, greedy, greedy_saa, load_model, scenarios  # noqa: E402
 
 log = logging.getLogger(__name__)
-IMG = ROOT / "docs" / "img"
-INK = "#203044"
-TEAL = "#187D79"
-PLUM = "#76559B"
-SLATE = "#7788A0"
-MUTED = "#465972"
-GRID = "#DCE4EE"
-PAPER = "#F8FAFD"
+IMG = ROOT / "docs" / "img" / "evaluation"
+INK = "#501D36"
+ROSE = "#A06A7B"
+TAUPE = "#B4A79A"
+MUTED = "#694D56"
+GRID = "#D7C9B6"
+PAPER = "#FBF7F2"
 
 
 def evaluate_problem(m, cells, k, S_train=24, S_test=200):
@@ -150,8 +149,8 @@ def figures(df):
         h = 0.24
         ax.grid(axis="x")
         ax.barh(y + h, g.exact / 1e3, h, color=INK, label="Exact MILP")
-        ax.barh(y, g.greedy / 1e3, h, color=TEAL, label="Lazy greedy")
-        ax.barh(y - h, g.largest_gap_first / 1e3, h, color=SLATE,
+        ax.barh(y, g.greedy / 1e3, h, color=ROSE, label="Lazy greedy")
+        ax.barh(y - h, g.largest_gap_first / 1e3, h, color=TAUPE,
                 edgecolor=PAPER, hatch="///", linewidth=0.2, label="Largest gap first")
         ax.set_yticks(y, g.name)
         ax.set_xlabel("Additional annual visits covered (thousands)", labelpad=9)
@@ -171,13 +170,13 @@ def figures(df):
         )
         x = np.arange(len(d))
         ax.grid(axis="y")
-        avg = ax.bar(x - 0.18, d["mean"], 0.31, color=TEAL, label="Scenario mean")
-        tail = ax.bar(x + 0.18, d["p05"], 0.31, color=PLUM,
+        avg = ax.bar(x - 0.18, d["mean"], 0.31, color=ROSE, label="Scenario mean")
+        tail = ax.bar(x + 0.18, d["p05"], 0.31, color=INK,
                       edgecolor=PAPER, hatch="///", linewidth=0.2, label="Worst 5% of scenarios")
         for bars in (avg, tail):
             ax.bar_label(bars, fmt="%+.1f%%", padding=4, color=INK, fontsize=9)
         ax.margins(y=0.16)
-        ax.axhline(0, color=SLATE, lw=0.8)
+        ax.axhline(0, color=TAUPE, lw=0.8)
         ax.set_xticks(x, labels)
         ax.set_ylabel("Gain in visits covered (%)", labelpad=10)
         ax.legend(frameon=False, ncols=2, loc="upper left", bbox_to_anchor=(0, -0.19), borderaxespad=0)
@@ -192,7 +191,7 @@ def figures(df):
             (8.8, 5.4),
         )
         ax.grid(axis="x")
-        bars = ax.barh(r.name_en, values, height=0.58, color=TEAL)
+        bars = ax.barh(r.name_en, values, height=0.58, color=INK)
         ax.bar_label(bars, fmt="%.1f%%", padding=6, color=INK, fontsize=9)
         ax.set_xlim(0, values.max() * 1.16)
         ax.set_xlabel("Share of residents (%)", labelpad=9)
@@ -227,7 +226,7 @@ def write_results(out):
           "|---|---|---:|---:|---:|---:|---:|"]
     for key, s in out["summary"].items():
         L.append(f"| {key} ({s['problems']}) | {s['greedy_share_of_optimum_mean']:.3f}, {s['greedy_share_of_optimum_min']:.3f} | {s['largest_gap_first_share_of_optimum']:.3f} | {s['random_share_of_optimum']:.3f} | {s['oos_mean_uplift_robust_vs_nominal']:+.1%} | {s['oos_p05_uplift_robust_vs_nominal']:+.1%} | {s['oos_robust_better_or_equal_share_of_scenarios']:.0%} |")
-    L += ["", "![](../docs/img/siting_vs_baselines.png)", "", "![](../docs/img/robustness_oos.png)", ""]
+    L += ["", "![](../docs/img/evaluation/siting_vs_baselines.png)", "", "![](../docs/img/evaluation/robustness_oos.png)", ""]
     (ARTIFACTS / "results.md").write_text("\n".join(L))
 
 

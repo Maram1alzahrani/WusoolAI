@@ -102,9 +102,9 @@ Full tables are in [`artifacts/results.md`](artifacts/results.md).
 | PHC, k = 5 | 0.994 | 0.556 | 0.245 | +3.3% | +8.6% |
 | PHC, k = 10 | 0.994 | 0.497 | 0.440 | +3.4% | +9.4% |
 
-![Siting quality vs baselines](docs/img/siting_vs_baselines.png)
-![Out-of-sample robustness](docs/img/robustness_oos.png)
-![Access gap by region](docs/img/access_gap_by_region.png)
+![Siting quality vs baselines](docs/img/evaluation/siting_vs_baselines.png)
+![Out-of-sample robustness](docs/img/evaluation/robustness_oos.png)
+![Access gap by region](docs/img/evaluation/access_gap_by_region.png)
 
 ### Findings, stated plainly
 

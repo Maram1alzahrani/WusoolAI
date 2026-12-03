@@ -46,6 +46,6 @@ Coverage is relative to the exact MILP optimum in the nominal scenario. Out-of-s
 | phc_k5 (13) | 0.994, 0.963 | 0.556 | 0.245 | +3.3% | +8.6% | 77% |
 | phc_k10 (13) | 0.994, 0.984 | 0.497 | 0.440 | +3.4% | +9.4% | 81% |
 
-![](../docs/img/siting_vs_baselines.png)
+![](../docs/img/evaluation/siting_vs_baselines.png)
 
-![](../docs/img/robustness_oos.png)
+![](../docs/img/evaluation/robustness_oos.png)
