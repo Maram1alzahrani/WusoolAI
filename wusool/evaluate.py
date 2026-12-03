@@ -25,7 +25,13 @@ from wusool.optimize.siting import coverage, exact, greedy, greedy_saa, load_mod
 
 log = logging.getLogger(__name__)
 IMG = ROOT / "docs" / "img"
-BLUE, ORANGE, GRAY = "#2a78d6", "#eb6834", "#898781"
+INK = "#203044"
+TEAL = "#187D79"
+PLUM = "#76559B"
+SLATE = "#7788A0"
+MUTED = "#465972"
+GRID = "#DCE4EE"
+PAPER = "#F8FAFD"
 
 
 def evaluate_problem(m, cells, k, S_train=24, S_test=200):
@@ -97,47 +103,100 @@ def run():
     return out
 
 
+def _figure(title, subtitle, size):
+    fig, ax = plt.subplots(figsize=size, layout="constrained")
+    fig.patch.set_facecolor(PAPER)
+    fig.get_layout_engine().set(w_pad=0.25, h_pad=0.22)
+    fig.suptitle(title, x=0.035, ha="left", color=INK, fontsize=17, fontweight="bold")
+    ax.set_title(subtitle, loc="left", pad=14, color=MUTED, fontsize=10)
+    ax.set_facecolor(PAPER)
+    ax.set_axisbelow(True)
+    return fig, ax
+
+
+def _save(fig, name):
+    fig.savefig(IMG / name, dpi=160, facecolor=fig.get_facecolor())
+    plt.close(fig)
+
+
 def figures(df):
     IMG.mkdir(parents=True, exist_ok=True)
-    plt.rcParams.update({"font.size": 10, "axes.spines.top": False, "axes.spines.right": False})
-    g = df[(df.service == "hospital") & (df.k == 5)].copy()
-    g["name"] = g.region.map(lambda r: REGIONS[r][0])
-    g = g.sort_values("exact", ascending=True)
-    fig, ax = plt.subplots(figsize=(8, 5))
-    y = np.arange(len(g))
-    h = 0.26
-    ax.barh(y + h, g.largest_gap_first / 1e3, h, color=GRAY, label="Largest-gap-first heuristic")
-    ax.barh(y, g.greedy / 1e3, h, color=ORANGE, label="Lazy greedy")
-    ax.barh(y - h, g.exact / 1e3, h, color=BLUE, label="Exact MILP optimum")
-    ax.set_yticks(y, g.name)
-    ax.set_xlabel("Annual visits brought within 30 min by 5 new hospitals (thousands)")
-    ax.legend(frameon=False, loc="lower right")
-    ax.set_title("Siting quality by region (hospitals, k = 5)", loc="left", fontweight="bold")
-    fig.tight_layout(); fig.savefig(IMG / "siting_vs_baselines.png", dpi=160); plt.close(fig)
+    with plt.rc_context({
+        "font.size": 10,
+        "axes.labelcolor": MUTED,
+        "axes.spines.top": False,
+        "axes.spines.right": False,
+        "axes.spines.left": False,
+        "axes.spines.bottom": False,
+        "xtick.color": MUTED,
+        "ytick.color": INK,
+        "xtick.major.size": 0,
+        "ytick.major.size": 0,
+        "xtick.major.pad": 7,
+        "ytick.major.pad": 7,
+        "grid.color": GRID,
+        "text.color": INK,
+        "hatch.linewidth": 0.55,
+    }):
+        g = df[(df.service == "hospital") & (df.k == 5)].copy()
+        g["name"] = g.region.map(lambda r: REGIONS[r][0])
+        g = g.sort_values("exact")
+        fig, ax = _figure(
+            "How the hospital siting methods compare",
+            "Five proposed hospitals per region · Modelled visits brought within a 30-minute drive",
+            (8.8, 5.8),
+        )
+        y = np.arange(len(g))
+        h = 0.24
+        ax.grid(axis="x")
+        ax.barh(y + h, g.exact / 1e3, h, color=INK, label="Exact MILP")
+        ax.barh(y, g.greedy / 1e3, h, color=TEAL, label="Lazy greedy")
+        ax.barh(y - h, g.largest_gap_first / 1e3, h, color=SLATE,
+                edgecolor=PAPER, hatch="///", linewidth=0.2, label="Largest gap first")
+        ax.set_yticks(y, g.name)
+        ax.set_xlabel("Additional annual visits covered (thousands)", labelpad=9)
+        ax.legend(frameon=False, ncols=3, loc="upper left", bbox_to_anchor=(0, -0.15), borderaxespad=0)
+        _save(fig, "siting_vs_baselines.png")
 
-    fig, ax = plt.subplots(figsize=(8, 4.2))
-    d = df.groupby(["service", "k"]).apply(lambda x: pd.Series({
-        "mean": (x.oos_mean_robust / x.oos_mean_nominal - 1).mean() * 100,
-        "p05": (x.oos_p05_robust / x.oos_p05_nominal - 1).mean() * 100})).reset_index()
-    lab = [f"{s} k={k}" for s, k in zip(d.service, d.k)]
-    x = np.arange(len(d))
-    ax.bar(x - 0.18, d["mean"], 0.34, color=BLUE, label="Scenario mean")
-    ax.bar(x + 0.18, d["p05"], 0.34, color=ORANGE, label="Worst 5% of scenarios")
-    ax.axhline(0, color="#c9cbc5", lw=1)
-    ax.set_xticks(x, lab); ax.set_ylabel("Robust vs nominal plan, % more visits covered")
-    ax.set_title("Out-of-sample robustness (200 unseen scenarios)", loc="left", fontweight="bold")
-    ax.legend(frameon=False)
-    fig.tight_layout(); fig.savefig(IMG / "robustness_oos.png", dpi=160); plt.close(fig)
+        d = (df.assign(
+            mean=(df.oos_mean_robust / df.oos_mean_nominal - 1) * 100,
+            p05=(df.oos_p05_robust / df.oos_p05_nominal - 1) * 100,
+        ).groupby(["service", "k"], as_index=False)[["mean", "p05"]].mean())
+        labels = [f"{'Hospitals' if s == 'hospital' else 'PHC centres'}\n{k} new sites"
+                  for s, k in zip(d.service, d.k)]
+        fig, ax = _figure(
+            "Does the robust plan hold up?",
+            "Coverage gains over the nominal plan across 200 previously unseen scenarios",
+            (8.8, 4.7),
+        )
+        x = np.arange(len(d))
+        ax.grid(axis="y")
+        avg = ax.bar(x - 0.18, d["mean"], 0.31, color=TEAL, label="Scenario mean")
+        tail = ax.bar(x + 0.18, d["p05"], 0.31, color=PLUM,
+                      edgecolor=PAPER, hatch="///", linewidth=0.2, label="Worst 5% of scenarios")
+        for bars in (avg, tail):
+            ax.bar_label(bars, fmt="%+.1f%%", padding=4, color=INK, fontsize=9)
+        ax.margins(y=0.16)
+        ax.axhline(0, color=SLATE, lw=0.8)
+        ax.set_xticks(x, labels)
+        ax.set_ylabel("Gain in visits covered (%)", labelpad=10)
+        ax.legend(frameon=False, ncols=2, loc="upper left", bbox_to_anchor=(0, -0.19), borderaxespad=0)
+        _save(fig, "robustness_oos.png")
 
-    base = json.loads((ARTIFACTS / "access_baseline.json").read_text())["regions"]
-    r = pd.DataFrame(base).sort_values("share_beyond_30_hospital")
-    fig, ax = plt.subplots(figsize=(8, 4.8))
-    ax.barh(r.name_en, r.share_beyond_30_hospital * 100, color=BLUE)
-    ax.set_xlabel("% of residents more than 30 min drive from the nearest hospital")
-    ax.set_title("Hospital access gap by region (baseline)", loc="left", fontweight="bold")
-    for i, v in enumerate(r.share_beyond_30_hospital * 100):
-        ax.text(v + 0.4, i, f"{v:.1f}%", va="center", fontsize=9, color="#4c5650")
-    fig.tight_layout(); fig.savefig(IMG / "access_gap_by_region.png", dpi=160); plt.close(fig)
+        base = json.loads((ARTIFACTS / "access_baseline.json").read_text())
+        r = pd.DataFrame(base["regions"]).sort_values("share_beyond_30_hospital")
+        values = r.share_beyond_30_hospital * 100
+        fig, ax = _figure(
+            "Where hospital access gaps are largest",
+            "Estimated share of residents more than a 30-minute drive from the nearest hospital",
+            (8.8, 5.4),
+        )
+        ax.grid(axis="x")
+        bars = ax.barh(r.name_en, values, height=0.58, color=TEAL)
+        ax.bar_label(bars, fmt="%.1f%%", padding=6, color=INK, fontsize=9)
+        ax.set_xlim(0, values.max() * 1.16)
+        ax.set_xlabel("Share of residents (%)", labelpad=9)
+        _save(fig, "access_gap_by_region.png")
 
 
 def write_results(out):
